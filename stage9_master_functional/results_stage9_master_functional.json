@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "numpy_version": "2.5.4",
+    "python_version": "3.15.2",
+    "stage": "Stage 9 \u2014 Unified VCWG v1.0 Master Functional Symbolic Verification",
+    "sympy_version": "1.14.0"
+  },
+  "proof1_dimensional_closure": {
+    "all_6_sectors_exact_action_dimension": true,
+    "ratios_to_hbar": {
+      "S_Standard_Model_over_hbar": 1,
+      "S_grav_BSW_over_hbar": 1,
+      "S_particle_Jacobi_over_hbar": 1,
+      "S_superfluid_wave_over_hbar": 1,
+      "S_two_boundary_GHY_over_hbar": 1,
+      "S_vacuum_floor_over_hbar": 1
+    }
+  },
+  "proofs23_timeless_bsw_and_emergent_C": {
+    "BSW_elimination_residual": 0,
+    "BSW_reparametrization_residual": 0,
+    "Matter_SM_Wave_reparametrization_residual": 0,
+    "emergent_C_formula": "sqrt(T_kin)/(sqrt(V_eff)*c0)",
+    "exact_timeless_invariance_proved": true
+  },
+  "proofs45_plebanski_and_dual_phase_superfluid": {
+    "Plebanski_c_light_over_c0": "C**2",
+    "Plebanski_eps_EM": "C**(-2)",
+    "Plebanski_impedance_Z": 1,
+    "Plebanski_mu_EM": "C**(-2)",
+    "RAR_Euler_Lagrange_residual": 0,
+    "Superfluid_phonon_g_ph": "sqrt(G)*sqrt(Mb)*sqrt(a0)/r",
+    "exact_dual_phase_unification_proved": true
+  }
+}

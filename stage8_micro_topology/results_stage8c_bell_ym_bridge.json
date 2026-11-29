@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "numpy_version": "2.5.4",
+    "python_version": "3.15.2",
+    "scipy_version": "1.18.1",
+    "stage": "Stage 8C \u2014 Two-Boundary Timeless Bell (A3+A4) & 4D SU(3) Balaban-Tomboulis Crossover Bridge",
+    "sympy_version": "1.14.0"
+  },
+  "part1_two_boundary_bell": {
+    "CHSH_S_two_boundary": 2.8284271247461916,
+    "CHSH_Tsirelson_exact": 2.8284271247461903,
+    "CHSH_rel_err_vs_Tsirelson": 4.710277376051325e-16,
+    "SymPy_ABC_Beltrami_helicity_dH_dt_exact_zero": true,
+    "local_two_boundary_I_bits": 0.046273846853406894,
+    "no_signaling_max_err_Alice": 2.220446049250313e-16,
+    "no_signaling_max_err_Bob": 2.220446049250313e-16,
+    "propagation_speed_strictly_le_c0": true,
+    "quasar_DPI_bits_transported": 0.0,
+    "quasar_DPI_scattering_loss": 0.0,
+    "singlet_curve_max_abs_err": 5.551115123125783e-16,
+    "strictly_nonnegative_min_rho": 0.010814868011709272
+  },
+  "part2_su3_balaban_tomboulis_bridge": {
+    "OS2_positive_across_entire_bridge": true,
+    "crossover_beta_center": 5.000000000000001,
+    "crossover_width_dbeta": 0.8137820547871106,
+    "first_order_discontinuity_absent": true,
+    "heat_kernel_OS2_min_c_fund_positive": 4.5399929762484854e-05,
+    "plaquette_bridge_RMS_vs_lattice": 0.008425185386595058,
+    "remaining_pure_math_lemma": "Uniform-in-a analytical bound proving absence of phase transition across beta in [5.4, 6.2] in Balaban multiscale RG (for r_0 == 0 idealization only; physically closed at a = r_0 > 0 in Stage 7)",
+    "specific_heat_finite_peak_CV": 6.01795832442887,
+    "specific_heat_peak_beta": 5.48796992481203,
+    "string_tension_NeccoSommer_rel_RMS_pct": 4.1420339586602175,
+    "tadpole_2loop_C_sigma": 6.321320990336535
+  }
+}

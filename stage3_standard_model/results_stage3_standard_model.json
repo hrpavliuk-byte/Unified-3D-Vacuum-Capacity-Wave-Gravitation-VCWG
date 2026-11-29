@@ -1,0 +1,286 @@
+{
+  "inputs": {
+    "M_H_GeV": 125.2,
+    "M_H_sigma_GeV": 0.11,
+    "M_Pl_GeV": 1.22089e+19,
+    "M_W_GeV": 80.3692,
+    "M_Z_GeV": 91.1876,
+    "M_t_GeV": 172.69,
+    "M_t_sigma_GeV": 0.3,
+    "alpha_EM_inv_MZ": 127.951,
+    "alpha_s_MZ": 0.118,
+    "alpha_s_MZ_sigma": 0.0009,
+    "dm21_sq_eV2": 7.41e-05,
+    "dm31_sq_NO_eV2": 0.002511,
+    "dm32_sq_IO_eV2": 0.002498,
+    "glueball_0pp_Chen2006_GeV": 1.71,
+    "glueball_0pp_Chen2006_sig": 0.09433981132056604,
+    "glueball_0pp_MP1999_GeV": 1.73,
+    "glueball_0pp_MP1999_sig": 0.09433981132056604,
+    "muon_g2_WP25_diff_1e11": 38.0,
+    "muon_g2_WP25_sigma_1e11": 63.0,
+    "nEDM_upper_e_cm": 1.8e-26,
+    "sin2_thetaW_MZ": 0.23122,
+    "sqrt_sigma_QCD_GeV": 0.44,
+    "v_EW_GeV": 246.21965
+  },
+  "metadata": {
+    "numpy_version": "2.5.4",
+    "python_version": "3.15.2",
+    "scipy_version": "1.18.1",
+    "stage": "Stage 3 \u2014 Standard Model Universal Coupling, Anomalies, 2-Loop RGEs, SU(3) OS2 & Parameter Audit",
+    "sympy_version": "1.14.0"
+  },
+  "test1_universal_coupling_sakharov": {
+    "A0_SM_plus_3nuR": -68,
+    "A0_minimal_SM": -62,
+    "A1_SM_plus_3nuR_xi0": 4,
+    "A1_minimal_SM_conformal_xi_1_6": -3,
+    "A1_minimal_SM_xi0": 1,
+    "c_light_from_Maxwell": "C**2*c0",
+    "eps_EM_eff": "C**(-2)",
+    "impedance_matched_zero_backscatter": true,
+    "mu_EM_eff": "C**(-2)",
+    "vacuum_impedance_ratio": "1"
+  },
+  "test2_anomalies": {
+    "Grav_Grav_U1": 0,
+    "SU2_SU2_U1": 0,
+    "SU3_SU3_U1": 0,
+    "SU3_cubed": 0,
+    "U1_cubed": 0,
+    "Witten_SU2_doublets_per_gen": 4,
+    "Witten_SU2_even_pass": true,
+    "all_6_anomalies_cancel_exact": true,
+    "derived_charges": {
+      "Q_H_atom": "0",
+      "Q_d": "-1/3",
+      "Q_e": "-1",
+      "Q_nu": "0",
+      "Q_proton": "1",
+      "Q_u": "2/3"
+    }
+  },
+  "test3_2loop_rge": {
+    "central": {
+      "SM_exact_unification_miss_decades": 3.389394949563119,
+      "alpha_s_MZ": 0.118,
+      "bounce_action_SE": 2177.970720103165,
+      "g_at_MPl": {
+        "g1": 0.6151454397747369,
+        "g2": 0.5053694171765521,
+        "g3": 0.48718138079619583,
+        "lam": -0.011771119821963803,
+        "yt": 0.3810428970512243
+      },
+      "g_init_Mt": {
+        "g1": 0.4624748262225228,
+        "g2": 0.647762372,
+        "g3": 1.1651047142857143,
+        "lam": 0.126169,
+        "yt": 0.933526
+      },
+      "gauge_crossings_alpha_inv": {
+        "1_2": 42.29829656041438,
+        "1_3": 40.50458837953791,
+        "2_3": 46.19017463654282
+      },
+      "gauge_crossings_log10_GeV": {
+        "1_2": 13.076592233271793,
+        "1_3": 14.262192883786515,
+        "2_3": 16.465987182834912
+      },
+      "lambda_min": -0.012084159271124158,
+      "log10_mu_instability_GeV": 10.332573256580668,
+      "log10_vacuum_lifetime_over_tU": 709.8806654876563,
+      "mh_pole_GeV": 125.2,
+      "mt_absolute_stability_boundary_GeV": 170.82687182101736,
+      "mt_pole_GeV": 172.69,
+      "vacuum_status": "METASTABLE (tau >> t_U)"
+    },
+    "mt_minus_2sig": {
+      "SM_exact_unification_miss_decades": 3.38664017022276,
+      "alpha_s_MZ": 0.118,
+      "bounce_action_SE": 3224.7387724818545,
+      "g_at_MPl": {
+        "g1": 0.6149684865640954,
+        "g2": 0.5053504081393521,
+        "g3": 0.4871843688999316,
+        "lam": -0.00788896667173999,
+        "yt": 0.3780245373787833
+      },
+      "g_init_Mt": {
+        "g1": 0.4623896205889062,
+        "g2": 0.647738372,
+        "g3": 1.1653807142857142,
+        "lam": 0.126193,
+        "yt": 0.93019
+      },
+      "gauge_crossings_alpha_inv": {
+        "1_2": 42.30869676187659,
+        "1_3": 40.51644459841308,
+        "2_3": 46.197388866807685
+      },
+      "gauge_crossings_log10_GeV": {
+        "1_2": 13.082385852492868,
+        "1_3": 14.2670174299327,
+        "2_3": 16.469026022715628
+      },
+      "lambda_min": -0.008161574293757686,
+      "log10_mu_instability_GeV": 11.290808156361559,
+      "log10_vacuum_lifetime_over_tU": 1164.4862544683351,
+      "mh_pole_GeV": 125.2,
+      "mt_pole_GeV": 172.09,
+      "vacuum_status": "METASTABLE (tau >> t_U)"
+    },
+    "mt_plus_2sig": {
+      "SM_exact_unification_miss_decades": 3.3921427780637874,
+      "alpha_s_MZ": 0.118,
+      "bounce_action_SE": 1641.1162251262172,
+      "g_at_MPl": {
+        "g1": 0.6153224810158604,
+        "g2": 0.5053883827033604,
+        "g3": 0.4871783004860767,
+        "lam": -0.015673462368270833,
+        "yt": 0.38409967592216815
+      },
+      "g_init_Mt": {
+        "g1": 0.46256003185613936,
+        "g2": 0.647786372,
+        "g3": 1.1648287142857143,
+        "lam": 0.126145,
+        "yt": 0.9368619999999999
+      },
+      "gauge_crossings_alpha_inv": {
+        "1_2": 42.28790320158435,
+        "1_3": 40.4927428896727,
+        "2_3": 46.182959929353686
+      },
+      "gauge_crossings_log10_GeV": {
+        "1_2": 13.070797852083993,
+        "1_3": 14.257365181793617,
+        "2_3": 16.46294063014778
+      },
+      "lambda_min": -0.016037221902152267,
+      "log10_mu_instability_GeV": 9.610616710658496,
+      "log10_vacuum_lifetime_over_tU": 476.72772073421083,
+      "mh_pole_GeV": 125.2,
+      "mt_pole_GeV": 173.29,
+      "vacuum_status": "METASTABLE (tau >> t_U)"
+    },
+    "mt_stability_boundary": {
+      "SM_exact_unification_miss_decades": 3.380772026274016,
+      "alpha_s_MZ": 0.118,
+      "bounce_action_SE": null,
+      "g_at_MPl": {
+        "g1": 0.6145933086734926,
+        "g2": 0.5053099293583455,
+        "g3": 0.4871904033256319,
+        "lam": 0.00028127744473037766,
+        "yt": 0.37174302704386947
+      },
+      "g_init_Mt": {
+        "g1": 0.4622088244336307,
+        "g2": 0.6476874468728406,
+        "g3": 1.1659663532480462,
+        "lam": 0.12624392512715932,
+        "yt": 0.9231114073248565
+      },
+      "gauge_crossings_alpha_inv": {
+        "1_2": 42.33078734853355,
+        "1_3": 40.54163747952,
+        "2_3": 46.2126951548274
+      },
+      "gauge_crossings_log10_GeV": {
+        "1_2": 13.094676534579403,
+        "1_3": 14.277243958985725,
+        "2_3": 16.47544856085342
+      },
+      "lambda_min": 6.410177693818965e-05,
+      "log10_mu_instability_GeV": null,
+      "log10_vacuum_lifetime_over_tU": null,
+      "mh_pole_GeV": 125.2,
+      "mt_pole_GeV": 170.81687182101737,
+      "vacuum_status": "ABSOLUTE STABILITY"
+    }
+  },
+  "test4_su3_strong_sector": {
+    "all_heat_kernel_coeffs_strictly_positive": true,
+    "continuum_4D_sigma_gt_0_status": "[OPEN]",
+    "flux_tube_M_0pp_GeV": 1.559759388796854,
+    "flux_tube_R_star_fm": 0.12651116692569578,
+    "irreps_sample": [
+      {
+        "C2": 0.0,
+        "c_heat_kernel_beta6": 1.0,
+        "dim": 1,
+        "p": 0,
+        "positive": true,
+        "q": 0
+      },
+      {
+        "C2": 1.3333333333333333,
+        "c_heat_kernel_beta6": 2.149593931721368,
+        "dim": 3,
+        "p": 0,
+        "positive": true,
+        "q": 1
+      },
+      {
+        "C2": 3.3333333333333335,
+        "c_heat_kernel_beta6": 2.6075892510424694,
+        "dim": 6,
+        "p": 0,
+        "positive": true,
+        "q": 2
+      },
+      {
+        "C2": 6.0,
+        "c_heat_kernel_beta6": 2.231301601484298,
+        "dim": 10,
+        "p": 0,
+        "positive": true,
+        "q": 3
+      },
+      {
+        "C2": 1.3333333333333333,
+        "c_heat_kernel_beta6": 2.149593931721368,
+        "dim": 3,
+        "p": 1,
+        "positive": true,
+        "q": 0
+      },
+      {
+        "C2": 3.0,
+        "c_heat_kernel_beta6": 3.7789324219281175,
+        "dim": 8,
+        "p": 1,
+        "positive": true,
+        "q": 1
+      }
+    ],
+    "n_SU3_irreps_checked": 16,
+    "pull_vs_Chen2006_sigma": -1.5925472936619456,
+    "pull_vs_MP1999_sigma": -1.8045468696632176,
+    "pure_SU3_g2_1loop_MPl": 0.1583301091562509,
+    "pure_SU3_g2_2loop_MPl": 0.15169536547744433
+  },
+  "test5_sm_open_audit": {
+    "Muon_g2_SM_WP25_pull_sigma": 0.6031746031746031,
+    "SM_free_parameters_minimal": 19,
+    "SM_plus_neutrino_parameters": 26,
+    "Strong_CP_dynamical_relaxation": "[OPEN]",
+    "Strong_CP_theta_bar_upper": 7.5e-11,
+    "Weinberg_dim5_seesaw_scale_GeV": 604911815142782.4,
+    "honest_open_microphysics": [
+      "Origin of Planck constant hbar & interaction-induced wave localization (Axiom A4)",
+      "19 SM Yukawa/gauge/Higgs input parameters (mass hierarchy & CKM/PMNS angles)",
+      "4D continuum Yang-Mills existence proof with sigma > 0",
+      "Dynamical Strong-CP relaxation of arg det(M_q) (beyond Vafa-Witten theta_QCD minimum)",
+      "UV threshold for absolute Higgs stability (if m_t = 172.69 GeV exact; currently metastable tau >> t_U)"
+    ],
+    "neutrino_m3_NO_eV": 0.0501098792654702,
+    "neutrino_sum_min_IO_eV": 0.09921311493271007,
+    "neutrino_sum_min_NO_eV": 0.058718014952133135
+  }
+}

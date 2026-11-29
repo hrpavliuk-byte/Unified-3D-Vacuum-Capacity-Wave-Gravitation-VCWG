@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+title: "Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)"
+message: "If you use this monograph, axiomatic specification, or deterministic Python verification suite, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-11-29"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24663245"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24663245"
+    description: "Permanent Zenodo Concept DOI (always resolves to the latest version)"
+repository-code: "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG"
+url: "https://hrpavliuk-byte.github.io/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG/"
+authors:
+  - family-names: "Pavliuk"
+    given-names: "Hryhorii"
+    name-particle: ""
+    orcid: "https://orcid.org/0009-0000-0899-3463"
+    affiliation: "Independent Researcher"
+abstract: >-
+  Complete first-principles theoretical monograph (64 pages, 10 chapters, 97 numbered
+  equations, 17 figures, 3 appendices) and deterministic 17-engine Python verification
+  suite for the Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework
+  (VCWG v1.0). Built deductively from seven physical axioms on a smooth, inviscid 3D
+  energetic continuum with baseline free vacuum energy density epsilon_0, floor scale
+  r_0 = 2 l_P, and limiting linear wave speed c_0, the framework derives G and hbar
+  dimensionally, reproduces weak- and strong-field gravitational precision tests,
+  resolves black-hole singularities and Cauchy mass inflation via Closure III-SE
+  (kappa_- = 0 with exact WEC/NEC/DEC and unitary Page curve), couples the Standard
+  Model universally (exact Plebanski-Dicke EM, 6/6 anomaly cancellation, 4D SU(3)_c
+  OS2 positivity, zero-axion Strong CP via Hermitian 3D flavor vortices, electroweak
+  sphaleron baryogenesis, and critical Higgs inflation), proves 1-loop Ward-Takahashi
+  WEP and relational LPI, and resolves galactic RAR, KiDS-1000, RC100 constant a_0,
+  4-cluster mergers, 6-peak Planck CMB, zero-Lambda Buchert DESI DR2 BAO, H_0, S_8,
+  JWST cosmic dawn, BBN 7Li, Fermilab 2025 muon (g-2), and cryogenic Meissner
+  Faraday-shielded BMV optomechanics under strict python -I isolation.
+keywords:
+  - theoretical physics
+  - gravitation
+  - quantum gravity
+  - regular black holes
+  - Cauchy horizon stability
+  - timeless Baierlein-Sharp-Wheeler gravity
+  - superfluid vacuum continuum
+  - zero-Lambda cosmology
+  - DESI DR2 BAO
+  - Hubble tension
+  - S8 tension
+  - Strong CP problem
+  - electroweak baryogenesis
+  - cryogenic Meissner optomechanics
+  - BMV gravitational entanglement
+  - computational verification
+preferred-citation:
+  type: book
+  title: "Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)"
+  authors:
+    - family-names: "Pavliuk"
+      given-names: "Hryhorii"
+      orcid: "https://orcid.org/0009-0000-0899-3463"
+      affiliation: "Independent Researcher"
+  year: 2026
+  version: "1.0.0"
+  license: CC-BY-4.0
+  doi: "10.5281/zenodo.24663245"
+  url: "https://doi.org/10.5281/zenodo.24663245"
+  publisher:
+    name: "Zenodo"
+  notes: "Permanent Zenodo Concept DOI (always resolves to the latest version)."

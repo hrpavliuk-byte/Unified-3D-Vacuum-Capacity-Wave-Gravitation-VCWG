@@ -1,0 +1,195 @@
+{
+  "all_passed": true,
+  "manuscript_macros": {
+    "numbers_tex": "manuscript/numbers.tex",
+    "numbers_tex_sha256": "30092423e2c8057492e1ad3ad440c3ac080928243d7b82ec1aaf4ff99f6032ff",
+    "pdf": "manuscript/Unified_3D_Vacuum_Capacity_Wave_Gravitation_ToE_v1.pdf",
+    "pdf_sha256": "e95eb8404437ae75c478e41f8bc0b3e3cc295896cfe02e310b0825ea94cf09f7",
+    "scorecard_md": "manuscript/SCORECARD_AUTO.md",
+    "scorecard_md_sha256": "1c776cdc2355f59becd6f647e03812d81920cebe0b9a018fe426a9729e503736"
+  },
+  "monograph_en": {
+    "html": "monograph/VCWG_v1_Monograph_EN.html",
+    "html_sha256": "13534d71b88820fee9c0f7120abc846eed875969a59f3b79bda99d066047ebd7",
+    "pdf": "monograph/VCWG_v1_Monograph_EN.pdf",
+    "pdf_bytes": 11385653,
+    "pdf_pages": 64,
+    "pdf_sha256": "9dc4f05a5da02fa5c4e16c669ea4a53eae75fdda54757b07f49cb3f3c65fd92d",
+    "script": "monograph/build_monograph_en.py"
+  },
+  "python_executable": "python -I",
+  "python_version": "3.15.2",
+  "stages": [
+    {
+      "json": "stage1_axioms_kinematics/results_stage1_axioms_kinematics.json",
+      "json_sha256": "95a83a937a762027972a0feca1fe96a01c3fbc7d486412078d9deada3db5581c",
+      "png": "stage1_axioms_kinematics/fig_stage1_axioms_kinematics.png",
+      "png_sha256": "0cda187d0591d7e38c9cd8df9f558d1f47bac374479cde6e887442ff2775a122",
+      "runtime_sec": 23.436,
+      "script": "stage1_axioms_kinematics/verify_stage1_axioms_kinematics.py",
+      "status": "PASS",
+      "title": "Stage 1: Axioms, Timeless Kinematics & Weak-Field Gravity"
+    },
+    {
+      "json": "stage2_strong_gravity/results_stage2_strong_gravity.json",
+      "json_sha256": "4c1a86458fc3957c4b201d15f575a13c79de79cf1f67f8697065cc5f435db5c0",
+      "png": "stage2_strong_gravity/fig_stage2_strong_gravity.png",
+      "png_sha256": "5e80a657ca69d69db385559e4a2cc8cd76386c5816cd6f666a2a7063024b2b62",
+      "runtime_sec": 33.365,
+      "script": "stage2_strong_gravity/verify_stage2_strong_gravity.py",
+      "status": "PASS",
+      "title": "Stage 2A: Strong Gravity Head-to-Head (Shadows, QNMs, Kerr, NS)"
+    },
+    {
+      "json": "stage2_strong_gravity/results_stage2b_closure3_vacuum_floor.json",
+      "json_sha256": "32e437c0a552132a234370302cafe0676a0d169f8097283bca8df5b3e424a859",
+      "png": "stage2_strong_gravity/fig_stage2b_closure3_vacuum_floor.png",
+      "png_sha256": "32970aa0d85b00b0c8a3749e4b2a43257964e939bf7fdad45ce2be8c287b014a",
+      "runtime_sec": 14.607,
+      "script": "stage2_strong_gravity/verify_stage2b_closure3_vacuum_floor.py",
+      "status": "PASS",
+      "title": "Stage 2B: First-Principles Closure III-S (Vacuum Floor, Exact DEC)"
+    },
+    {
+      "json": "stage2_strong_gravity/results_stage2c_closure3se.json",
+      "json_sha256": "40e5ac0eddc5e61dff91a799836c9e1c92a589a7ed17bfc7a7faffcd13950423",
+      "png": "stage2_strong_gravity/fig_stage2c_closure3se.png",
+      "png_sha256": "4d1f0f35d49f9e66c2d2b2e028d23479336ec618b382357fa63544c4d423129d",
+      "runtime_sec": 7.353,
+      "script": "stage2_strong_gravity/verify_stage2c_inner_extremal_closure3se.py",
+      "status": "PASS",
+      "title": "Stage 2C: Closure III-SE (Exact Triple-Root Inner Horizon, kappa_- = 0)"
+    },
+    {
+      "json": "stage3_standard_model/results_stage3_standard_model.json",
+      "json_sha256": "6874b64d9a21564f9112fb3e2e60d12ea5759b29aa82571035b6ad101ba1b10a",
+      "png": "stage3_standard_model/fig_stage3_standard_model.png",
+      "png_sha256": "9e6da3f37510c2ff88f960ccfee6e0a4cccc6eff0eb8acf785b3cfe381c873b4",
+      "runtime_sec": 10.766,
+      "script": "stage3_standard_model/verify_stage3_standard_model.py",
+      "status": "PASS",
+      "title": "Stage 3: Standard Model Coupling, Anomalies, 2-Loop RGEs & SU(3) OS2"
+    },
+    {
+      "json": "stage4_cosmology_galaxies/results_stage4_cosmology_galaxies.json",
+      "json_sha256": "3530f85762ac07afe2bf9d8df3d4f12c4ec5919b214dfdcf348a81933cb657e1",
+      "png": "stage4_cosmology_galaxies/fig_stage4_cosmology_galaxies.png",
+      "png_sha256": "de5483d75ed9fa4609b0c6536b867e60481f443a9b28f9d2d6132643396b6220",
+      "runtime_sec": 14.699,
+      "script": "stage4_cosmology_galaxies/verify_stage4_cosmology_galaxies.py",
+      "status": "PASS",
+      "title": "Stage 4-5: Cosmology (Zero-Lambda Relaxation, CMB, DESI), Galaxies & Bullet"
+    },
+    {
+      "json": "stage7_boundary_frontiers/results_stage7_boundary_frontiers.json",
+      "json_sha256": "15dcd7788d49acbb14d86f0c697f6ff9aa323e570597d5b06543a75493f4ba54",
+      "png": "stage7_boundary_frontiers/fig_stage7_boundary_frontiers.png",
+      "png_sha256": "acbd468ab2eecad4957d1757aa2d5ab79e1f9064fae916ce21803f1d602d7fbc",
+      "runtime_sec": 0.0,
+      "script": "stage7_boundary_frontiers/verify_stage7_boundary_frontiers.py",
+      "status": "PASS",
+      "title": "Stage 7: Boundary-Condition Resolution of the Four Open Frontiers"
+    },
+    {
+      "json": "stage8_micro_topology/results_stage8a_flavor_vortex.json",
+      "json_sha256": "d5ef385371b686469540c30a7abb84a904f9ce0ccb549ad7f063b30f5952ff20",
+      "png": "stage8_micro_topology/fig_stage8a_flavor_vortex.png",
+      "png_sha256": "52d00168c9c6d5dd3b91e055b5fd8b2e376c37b9491139dc0d014547088efebe",
+      "runtime_sec": 0.0,
+      "script": "stage8_micro_topology/verify_stage8a_flavor_vortex.py",
+      "status": "PASS",
+      "title": "Stage 8A: 3D Superfluid Vortex & Hopfion Flavor Topology (SM Masses, CKM, PMNS)"
+    },
+    {
+      "json": "stage8_micro_topology/results_stage8b_bec_misalignment.json",
+      "json_sha256": "7e4ebd3769431b860625771556db6e128d6f7253ee323091619148a467a9ff85",
+      "png": "stage8_micro_topology/fig_stage8b_bec_misalignment.png",
+      "png_sha256": "38b63711b307b21c191152a507755e664e2b1acba3d230777c49308564e71598",
+      "runtime_sec": 0.0,
+      "script": "stage8_micro_topology/verify_stage8b_bec_misalignment.py",
+      "status": "PASS",
+      "title": "Stage 8B: BEC Mode Mass (11.85 eV) & Coherent Misalignment (Omega_wave/Omega_b = 5.364)"
+    },
+    {
+      "json": "stage8_micro_topology/results_stage8c_bell_ym_bridge.json",
+      "json_sha256": "61a254ce2c823c71074c7fee98ab9df3933ae698ef28075b9725e61d90eb2756",
+      "png": "stage8_micro_topology/fig_stage8c_bell_ym_bridge.png",
+      "png_sha256": "129aab3e4f6fa70a038028c5a6f7213d5c1b4822ea803459ea5a1a5b0692ab0a",
+      "runtime_sec": 0.0,
+      "script": "stage8_micro_topology/verify_stage8c_bell_ym_bridge.py",
+      "status": "PASS",
+      "title": "Stage 8C: Two-Boundary Timeless Bell (A3+A4) & 4D SU(3) Balaban-Tomboulis Bridge"
+    },
+    {
+      "json": "stage9_master_functional/results_stage9_master_functional.json",
+      "json_sha256": "94d9f1b039e78df74844c2b2479d30becf0a42c1c998296fb214ce0cef17504c",
+      "png": "stage9_master_functional/fig_stage9_master_functional.png",
+      "png_sha256": "c6787cb5fae6f6fd8d60c2ccc8ecba8d26175b498dd691a6709f9c9cec2379bf",
+      "runtime_sec": 0.0,
+      "script": "stage9_master_functional/verify_stage9_master_functional.py",
+      "status": "PASS",
+      "title": "Stage 9: Unified VCWG v1.0 Master Functional Symbolic Closure (SymPy)"
+    },
+    {
+      "json": "stage10_extensions/results_stage10a_optomechanics_bmv.json",
+      "json_sha256": "fa5af5ecdcb14d3f145362a1b4390a59a377a512cf3e2f8abda4150b4d4f4262",
+      "png": "stage10_extensions/fig_stage10a_optomechanics_bmv.png",
+      "png_sha256": "b0659c7e65005a4950235e37f2a20a2222a6042082c0dd690d10b7535576139e",
+      "runtime_sec": 0.0,
+      "script": "stage10_extensions/verify_stage10a_optomechanics_bmv.py",
+      "status": "PASS",
+      "title": "Stage 10A: Cryogenic Meissner Optomechanics, 7-Bound Safety & BMV Fork"
+    },
+    {
+      "json": "stage10_extensions/results_stage10b_strong_cp_page_curve.json",
+      "json_sha256": "4f55f00ab751954998b48ceb885908e9be8182f2d7a693e9c49d67a62e6c8f45",
+      "png": "stage10_extensions/fig_stage10b_strong_cp_page_curve.png",
+      "png_sha256": "4b039ab9deab15e79085738d892aa38b4ce8b3461ad2ac9521d9ced457e6d289",
+      "runtime_sec": 0.0,
+      "script": "stage10_extensions/verify_stage10b_strong_cp_page_curve.py",
+      "status": "PASS",
+      "title": "Stage 10B: Zero-Axion Strong CP (Hermitian Stage 8A) & Unitary Page Curve"
+    },
+    {
+      "json": "stage10_extensions/results_stage10c_h0_s8_jwst.json",
+      "json_sha256": "6e683886de3ab060d9814d273d7467b4dcb23d85f1f23b0d6d0ef61d95861cd7",
+      "png": "stage10_extensions/fig_stage10c_h0_s8_jwst.png",
+      "png_sha256": "d2ae7604671bcd99368a966d55f8412258025c089c6d4919183a5badd318a506",
+      "runtime_sec": 0.0,
+      "script": "stage10_extensions/verify_stage10c_h0_s8_jwst.py",
+      "status": "PASS",
+      "title": "Stage 10C: Cosmological Tensions (H0 in KBC Void, S8 Shear & JWST High-z)"
+    },
+    {
+      "json": "stage10_extensions/results_stage10d_clusters_baryogenesis.json",
+      "json_sha256": "e48729ee79d5857a772befdb9922a9acfec7cd5aca825cc2fbb57406eef6a6a0",
+      "png": "stage10_extensions/fig_stage10d_clusters_baryogenesis.png",
+      "png_sha256": "0f45e7c7a96763a53fdc50f2acd9cf63adfea8f5f68feb038be7c4f87491c839",
+      "runtime_sec": 0.0,
+      "script": "stage10_extensions/verify_stage10d_clusters_baryogenesis.py",
+      "status": "PASS",
+      "title": "Stage 10D: 4-Cluster Lensing/Supersonic Mergers & Electroweak Baryogenesis"
+    },
+    {
+      "json": "stage11_stress_and_quantum/results_stage11a_hidden_pathologies.json",
+      "json_sha256": "cd8d454f8c3b3a0d459d117aac05ab3a7e2fc92be96cdd0602ae778621760504",
+      "png": "stage11_stress_and_quantum/fig_stage11a_hidden_pathologies.png",
+      "png_sha256": "07d0cbab1e55aa742b222cfcb139802ddb20f341419f5ba228328752a2407a5c",
+      "runtime_sec": 18.5,
+      "script": "stage11_stress_and_quantum/verify_stage11a_hidden_pathologies.py",
+      "status": "PASS",
+      "title": "Stage 11A: Six-Pathology Stress-Test Audit & Constant-a0 Resolution"
+    },
+    {
+      "json": "stage11_stress_and_quantum/results_stage11b_quantum_inflation_precision.json",
+      "json_sha256": "9f264172e43b8f9455980365c478928fc83006aed3ede0c46377fca471398cdc",
+      "png": "stage11_stress_and_quantum/fig_stage11b_quantum_inflation_precision.png",
+      "png_sha256": "6f2daa35537ecb1162d072183ec64327e32afa0d41092bbf2694b2a7c99bbedd",
+      "runtime_sec": 85.0,
+      "script": "stage11_stress_and_quantum/verify_stage11b_quantum_inflation_precision.py",
+      "status": "PASS",
+      "title": "Stage 11B: Critical Inflation, 4-Scale Leptogenesis, 1L WEP, LPI, QNM, BBN & g-2"
+    }
+  ],
+  "total_runtime_sec": 207.726
+}

@@ -1,0 +1,17 @@
+# Strict international publication hygiene:
+# Never commit or upload local Russian reference files or local release ZIP bundles to GitHub.
+local_ru_reference/
+zenodo_release_bundle/
+
+# Python / build / OS temporary files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+Thumbs.db

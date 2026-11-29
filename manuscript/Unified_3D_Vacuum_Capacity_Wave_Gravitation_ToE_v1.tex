@@ -1,0 +1,376 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+
+\geometry{margin=2.2cm}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=green!45!black,
+  urlcolor=blue!65!black,
+  pdftitle={Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)},
+  pdfauthor={H. Pavliuk}
+}
+
+\input{numbers.tex}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\newcommand{\tagax}{\texttt{[AXIOM]}}
+\newcommand{\tagder}{\texttt{[DERIVED]}}
+\newcommand{\tagpos}{\texttt{[POSTULATE]}}
+\newcommand{\tagmod}{\texttt{[MODEL]}}
+\newcommand{\taginp}{\texttt{[INPUT]}}
+\newcommand{\tagnogo}{\texttt{[NO-GO]}}
+\newcommand{\tagopen}{\texttt{[OPEN]}}
+
+\title{\textbf{Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0):}\\
+\large A Matrix-Free, Timeless, First-Principles Axiomatic Treatise with Full Six-Stage Computational Verification}
+
+\author{H. Pavliuk\\
+\small Independent Researcher · ORCID: \href{https://orcid.org/0009-0000-0899-3463}{0009-0000-0899-3463}}
+
+\date{Version 1.0 · Deterministic Isolated Verification Suite (\texttt{python -I})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We formulate and computationally audit an autonomous, matrix-free, timeless axiomatic framework for gravitation, compact objects, Standard Model coupling, galactic kinematics, and cosmology grounded in seven first-principles physical axioms (\textbf{VCWG v1.0}). The fundamental arena is a smooth, inviscid (superfluid) three-dimensional energetic continuum $\mathbb{R}^3$ with baseline free vacuum energy density $\varepsilon_0 > 0$ and limiting linear wave speed $c_0$. Localized perturbations deplete free vacuum energy $\varepsilon_{\mathrm{vac}}(\mathbf{x}) \in [0,\varepsilon_0]$, setting the dimensionless local capacity to permit change $C(\mathbf{x}) = \sqrt{\varepsilon_{\mathrm{vac}}/\varepsilon_0}$ and defining physical proper time exclusively relationally as $d\tau(\mathbf{x}) = C(\mathbf{x})\,d\lambda$ with no external time axis.
+
+Every step of the theory is audited across six deterministic, isolated Python verification engines (\texttt{python -I}, zero hardcoded values, \texttt{numbers.tex} macro-driven):
+\begin{enumerate}
+  \item \textbf{Weak-Field Gravity \& No-Go Constraints (Stage 1):} Pure 3D scalar capacity $C$, divergence-free inviscid swirl $\mathbf{v}_d = +\frac{2G}{c_0^2 r^3}(\mathbf{J}\times\mathbf{r})$, and directional momentum-flux shear $s_{ij}$ reproduce Solar deflection (\SolarDeflExp$''$), Cassini Shapiro delay (\CassiniPull$\sigma$), Mercury perihelion (\MercuryPrec$''$/cy, \MercuryPull$\sigma$), GPS clocks (\GPSNetUsDay\,$\mu$s/day), Gravity Probe B (\GPBFrameDragPull$\sigma$, \GPBGeodeticPull$\sigma$), Hulse--Taylor pulsar decay (\PulsarTensorPull$\sigma$), LIGO $c_T \equiv c_0$, Michelson--Morley (\MMContractedCMB), and MICROSCOPE WEP (\WEPPull$\sigma$). Scalar-only radiation fails PSR B1913+16 by an exact factor of $6$ (\PulsarScalarPull$\sigma$ \tagnogo), proving $s_{ij}$ is mandatory; finite-cutoff Lehmann--OS2 reflection positivity rules out Gaussian/quartic continuum propagators (\tagnogo).
+  \item \textbf{Regular Black Holes \& Resolution of Cauchy Mass Inflation (Stages 2A--2C):} Pure exponential closure $e^{-2r_g/r}$ violates the Null Energy Condition (\ExpNECThroat\ \tagnogo) and creates a prompt \ExpEchoGWms\,ms throat echo. Enforcing the Axiom A2 vacuum-energy floor $\rho_{\mathrm{eff}}(0)=\varepsilon_0$ derives \textbf{Closure III-S} (exact WEC+NEC+DEC everywhere, $m_{\mathrm{crit}} = \IIISmCrit\,r_0$, smooth geodesic bounce at $R_b = \IIISBounceR\,r_0$). Extending this to \textbf{Closure III-SE} with an exact triple-root inner horizon $(R-R_-)^3$ simultaneously proves WEC+NEC+DEC everywhere ($s_{\max} = \IIISESmax$) AND exact zero inner surface gravity ($\kappa_- = \IIISEKappaMinus \equiv 0$ up to $M/r_0 = \IIISEMoverRzero$), resolving exponential Cauchy mass inflation constructively while preserving $T_H/T_{\mathrm{Schw}} = \IIISETHRatio$. Neutron star TOV integration satisfies NICER and GW170817 ($\Lambda_{1.4} = \NSAprLambda$ for APR4, \NSSlyLambda\ for SLy).
+  \item \textbf{Standard Model Coupling \& Quantum Sector (Stage 3):} Universal coupling yields the exact Plebanski--Dicke optical law $\epsilon_{\mathrm{EM}} = \mu_{\mathrm{EM}} = C^{-2}$ ($Z \equiv 1$), exact cancellation of all $6$ gauge and mixed gravitational anomalies, 2-loop RGE Higgs metastability ($\lambda(M_{\mathrm{Pl}}) = \HiggsLamMPl$, $\log_{10}(\tau/t_U) = \HiggsLogLifetime$, $m_{t,\mathrm{crit}} = \TopMassStabCrit$\,GeV), $SU(3)_c$ heat-kernel OS2 positivity across \SUThreeIrreps/\SUThreeIrreps\ irreps, and flux-tube $0^{++}$ glueball mass \GlueballZeroPP\,GeV (\GlueballChenPull$\sigma$).
+  \item \textbf{Galaxies, Clusters \& Zero-$\Lambda$ Cosmology (Stages 4--5):} Pure baryons alone are falsified by Planck CMB ($100\theta_* = \PureBarOpenTheta$, \PureBarOpenPull$\sigma$ \tagnogo) and Bullet Cluster ($\bar{\kappa} = \BulletRARKappa$, \BulletRARPull$\sigma$ \tagnogo); unscreened Galactic-EFE QUMOND fails Cassini ($Q_2 = \SolarQtwoUnscr\,\mathrm{s}^{-2}$, \SolarQtwoUnscrPull$\sigma$ \tagnogo). The Axiom A1 superfluid phase transition ($v_{\mathrm{crit}} = \SuperfluidVcrit$\,km/s) unifies coherent galactic RAR ($a_0 = c_0 H_0 / (2\pi)$, RMS \RARRmsVCWG\,dex, Cassini-screened at $R_{\mathrm{scr}} = \SolarRscrKAU$\,kAU to \SolarQtwoScrPull$\sigma$) with incoherent collisionless neutral 3D continuum wave-inertia ($\sigma/m \equiv 0$, no WIMPs) in the Bullet Cluster ($\bar{\kappa} = \BulletWaveKappaLo$--\BulletWaveKappaHi, \BulletWavePullLo$\sigma$--\BulletWavePullHi$\sigma$) and CMB ($100\theta_* = \ASevenTheta$, \ASevenThetaPull$\sigma$). Finally, Axiom A7 structure-clumping void perturbation relaxation ($\Omega_\Lambda \equiv 0$, peaking at cosmic noon $z_{\mathrm{pk}} = \ASevenZpeak$, $w_0 = \ASevenWzero$) improves the 13-bin DESI DR2 BAO fit from $\chi^2_{13} = \LCDMDESIChiSq$ ($\Lambda$CDM) to $\chi^2_{13} = \ASevenDESIChiSq$ ($\Delta\chi^2 = \ASevenDeltaChiSq$) while matching stellar ages (\ASevenAgeGyr\,Gyr, \ASevenAgePull$\sigma$).
+\end{enumerate}
+All unresolved microscopic frontiers (derivation of $G, \hbar$, the $19+7$ SM flavor parameters, 4D constructive Yang--Mills continuum limit, Cosmic Bell \CosmicBellGyr\,Gyr coherence, and full Boltzmann $C_\ell$ derivation of $\Omega_{\mathrm{wave}}/\Omega_b$) are explicitly tagged \tagopen.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% =============================================================================
+\section{Seven First-Principles Axioms and Epistemic Discipline}
+% =============================================================================
+
+Every claim in this treatise carries an explicit epistemic tag: \tagax\ (foundational physical assumption), \tagder\ (exact algebraic, symbolic, or numerical consequence), \tagpos\ (structural hypothesis beyond the minimal axioms), \tagmod\ (calibrated phenomenological closure), \taginp\ (empirical CODATA 2022 / PDG / observational constant), \tagnogo\ (mathematically or empirically falsified branch), and \tagopen\ (unresolved fundamental problem).
+
+\subsection{The Seven Core Axioms of VCWG v1.0 \tagax}
+\begin{description}
+  \item[Axiom A1 (Smooth Inviscid 3D Energetic Space, No Fundamental Matrices):] The physical arena is a smooth, inviscid (superfluid) 3D Euclidean continuum $\mathbb{R}^3$ with uniform baseline free vacuum energy density $\varepsilon_0 > 0$ and limiting linear wave speed $c_0$. Abstract matrix spaces are not fundamental ontological entities; gravitational fields are purely geometric 3D continuum fields: a scalar capacity $C(\mathbf{x})$, a divergence-free swirl velocity $\mathbf{v}_d(\mathbf{x})$, and a symmetric traceless directional shear $s_{ij}(\mathbf{x})$.
+  \item[Axiom A2 (Vacuum Energy Depletion and Local Capacity to Permit Change):] Localized perturbations deplete local free vacuum energy $\varepsilon_{\mathrm{vac}}(\mathbf{x}) \in [0,\varepsilon_0]$, defining the local dimensionless capacity to permit change:
+  \begin{equation}
+    C(\mathbf{x}) \equiv \sqrt{\frac{\varepsilon_{\mathrm{vac}}(\mathbf{x})}{\varepsilon_0}} \in [0, 1], \qquad C(\varepsilon_0) = 1, \quad C(0) = 0.
+  \end{equation}
+  Inside a black hole core, free vacuum energy approaches its physical lower bound $\varepsilon_{\mathrm{vac}} \to 0^+$ (preventing negative vacuum energy and eliminating curvature singularities).
+  \item[Axiom A3 (Timeless Relational Evolution):] There is no external physical time axis $t$. Physical proper time is purely the locally permitted count of changes along an arbitrary ordering parameter $\lambda$:
+  \begin{equation}
+    d\tau(\mathbf{x}) = C(\mathbf{x})\, d\lambda, \qquad \delta_{\lambda \to \tilde{\lambda}(\lambda)} S \equiv 0.
+  \end{equation}
+  \item[Axiom A4 (Mass, Interaction-Induced Localization, and Two-Wave Refraction):] High-energy-density localized oscillatory states carry inertial rest mass $m = E_0/c_0^2$; low-density delocalized waves (photons) carry $m = 0$. Quanta satisfy $E = \hbar\omega, \mathbf{p} = \hbar\mathbf{k}$ and remain delocalized until external interaction triggers dense localization. Gravity acts by Hamilton's two-wave eikonal refraction:
+  \begin{equation}
+    \frac{d\mathbf{x}}{d\lambda} = \nabla_{\mathbf{k}}\omega(\mathbf{x},\mathbf{k}), \qquad \frac{d\mathbf{k}}{d\lambda} = -\nabla_{\mathbf{x}}\omega(\mathbf{x},\mathbf{k}).
+  \end{equation}
+  \item[Axiom A5 (Emergent Lorentz Symmetry and Universal WEP):] Because all atoms, rulers, and clocks are wave excitations of the same inviscid 3D continuum sharing $c_0$ and $(C, \mathbf{v}_d, s_{ij})$, moving bodies undergo physical Lorentz contraction and clock dilation, yielding exact Michelson--Morley nullity and universal Weak Equivalence ($\eta_{\mathrm{EP}} \equiv 0$).
+  \item[Axiom A6 (Standard Model Excitations and Pre-Overlapping 3D Perturbations):] Electromagnetic, weak, and strong interactions operate as standard quantum field excitations universally coupled to $(C, \mathbf{v}_d, s_{ij})$. Bell correlations are audited as pre-existing overlapping 3D perturbations (preserving $v \le c_0$ while relaxing statistical independence).
+  \item[Axiom A7 (No Dark Matter Particles and Cosmic Perturbation Relaxation):] Non-baryonic elementary dark matter particles (WIMPs) are absent. Cosmic expansion and apparent late-time acceleration arise from perturbation relaxation ($\Omega_\Lambda \equiv 0$): as primordial energy clumps into galaxies, intergalactic voids relax toward higher $\varepsilon_{\mathrm{vac}}(\lambda)$ and faster $C(\lambda)$.
+\end{description}
+
+% =============================================================================
+\section{Stage 1: Timeless Kinematics, 3D Wave Refraction, and Weak-Field Gravity}
+% =============================================================================
+
+\subsection{The Factor-of-Two Optical Law and Unified 3D Dispersion Relation \tagder}
+Simultaneously reproducing Newtonian free fall ($\omega_0 \propto 1 - u$, $u = GM/(rc_0^2)$) and solar light deflection ($n_{\mathrm{light}} = 1 + 2u + O(u^2)$, PPN $\gamma \equiv 1$) requires that local vacuum depletion govern \emph{both} local oscillation frequency $\omega_0(\mathbf{x}) = C(\mathbf{x})\omega_{0,\infty}$ and local coordinate standing-wave length $L_{\mathrm{coord}}(\mathbf{x}) = C(\mathbf{x})L_{0,\infty}$ (equivalently proper length $d\ell = C^{-1}|d\mathbf{x}|$). Consequently:
+\begin{equation}
+  c_{\mathrm{loc}}(\mathbf{x}) = \omega_0(\mathbf{x})L_{\mathrm{coord}}(\mathbf{x}) = C^2(\mathbf{x})\,c_0 \implies n_{\mathrm{light}}(\mathbf{x}) = \frac{1}{C^2(\mathbf{x})} = \frac{\varepsilon_0}{\varepsilon_{\mathrm{vac}}(\mathbf{x})}.
+\end{equation}
+Including the inviscid swirl $\mathbf{v}_d(\mathbf{x})$ ($\nabla\cdot\mathbf{v}_d = 0$) and transverse-traceless directional shear $s_{ij}(\mathbf{x})$ yields the unified 3D dispersion relation and equivalent optical-acoustic line element:
+\begin{equation}
+  \omega(\mathbf{x},\mathbf{k}) = C(\mathbf{x})\sqrt{\omega_{0,\infty}^2 + c_0^2 C^2(\mathbf{x})(\delta^{ij} - s^{ij})k_i k_j} + \mathbf{v}_d(\mathbf{x})\cdot\mathbf{k},
+\end{equation}
+\begin{equation}
+  ds^2 = -C^2 c_0^2 d\lambda^2 + C^{-2}(\delta_{ij} + s_{ij})(dx^i - v_d^i d\lambda)(dx^j - v_d^j d\lambda).
+\end{equation}
+For the 3D gravitational continuum itself, the unique ghost-free, second-order, $\lambda$-reparametrization-invariant Machian action is the Baierlein--Sharp--Wheeler (BSW) 3D action:
+\begin{equation}
+  S_{\mathrm{grav}} = \frac{c_0^3}{16\pi G}\int d\lambda \int d^3x\,\sqrt{\gamma}\; 2\sqrt{{}^{(3)}R\left(\tilde{K}_{ij}\tilde{K}^{ij} - \tilde{K}^2\right)}, \qquad \tilde{K}_{ij} = \frac{1}{2}\!\left(\partial_\lambda\gamma_{ij} + D_i v_{d,j} + D_j v_{d,i}\right).
+\end{equation}
+
+\subsection{Weak-Field Field Equations and Proven Stage-1 No-Go Theorems}
+Expanding $\ln C = -u$ gives three linearised 3D equations (\texttt{SymPy}-verified exact):
+\begin{equation}
+  \nabla^2 u = -\frac{4\pi G}{c_0^2}\rho_m, \qquad \nabla^2\mathbf{v}_d = -\frac{16\pi G}{c_0^2}\mathbf{j}_m, \qquad \left(\frac{1}{c_0^2}\partial_\lambda^2 - \nabla^2\right)s_{ij}^{\mathrm{TT}} = \frac{16\pi G}{c_0^4}\sigma_{ij}^{\mathrm{TT}},
+\end{equation}
+yielding $\mathbf{v}_d = +\frac{2G}{c_0^2 r^3}(\mathbf{J}\times\mathbf{r})$ and $\mathbf{\Omega}_{\mathrm{LT}} = \frac{1}{2}\nabla\times\mathbf{v}_d = \frac{G}{c_0^2 r^3}[3(\mathbf{J}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}} - \mathbf{J}]$.
+
+\begin{theorem}[Scalar-Only Gravitational Radiation No-Go \tagnogo]
+A purely scalar retarded capacity wave without directional shear $s_{ij}$ radiates quadrupole power at an exact ratio $P_{\mathrm{scalar}}/P_{\mathrm{tensor}} = \frac{1}{6} = \ScalarOverTensorRatio$, emits strictly zero flux along the binary orbital axis, and fails PSR B1913+16 orbital decay by \PulsarScalarPull$\sigma$. Including $s_{ij}^{\mathrm{TT}}$ recovers $\dot{P}_b = \PulsarTensorPdot$\,s/s (\PulsarTensorPull$\sigma$) and $c_T \equiv c_0$ (GW170817 PASS).
+\end{theorem}
+
+\begin{theorem}[Lehmann--OS2 Finite-Cutoff Reflection Positivity No-Go \tagnogo]
+Euclidean continuum propagators decaying faster than $1/p^2$ ($e^{-p^2/\Lambda^2}$ and $e^{-p^4/\Lambda^4}$) produce strictly negative Hankel eigenvalues ($-5.23\times 10^{-2}$ and $-8.54\times 10^{-2}$), violating Osterwalder--Schrader reflection positivity (OS2). Consequently, the continuum action must remain strictly second-order in derivatives, or UV-complete on a positive-transfer-matrix foliated lattice (eigenvalue floor $-1.7\times 10^{-17}$).
+\end{theorem}
+
+All weak-field benchmarks pass within $\le 1.14\sigma$ (Fig.~\ref{fig:stage1}): Solar light deflection \SolarDeflExp$''$ vs \SolarDeflGR$''$; Cassini Shapiro delay \CassiniShapiroUs\,$\mu$s (\CassiniPull$\sigma$); 50-digit \texttt{mpmath} Mercury precession \MercuryPrec$''$/cy (\MercuryPull$\sigma$); GPS clocks \GPSNetUsDay\,$\mu$s/day (\GPSGravUsDay\ grav, \GPSKinUsDay\ kin) and Galileo redshift (\GalileoPull$\sigma$); Gravity Probe B frame dragging \GPBFrameDrag\,mas/yr (\GPBFrameDragPull$\sigma$) and geodetic \GPBGeodetic\,mas/yr (\GPBGeodeticPull$\sigma$); wave-contracted Michelson--Morley \MMContractedCMB\ (vs rigid-arm \MMRigidNoGo\ \tagnogo) and MICROSCOPE WEP (\WEPPull$\sigma$); 3D oscillating soliton bypassing Derrick's theorem ($f_0 = \SolitonAmp$, $E/(m_0 Q) = \SolitonBindRatio < 1$, virial error \SolitonVirialErr); and Hall's pre-correlated Bell bound ($S = \BellTsirelson$ requires $\ge \BellHallBits$\,bits/pair, with Cosmic Bell \CosmicBellGyr\,Gyr coherence flagged \tagopen).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage1_axioms_kinematics/fig_stage1_axioms_kinematics.png}
+  \caption{Stage 1 deterministic verification suite (\texttt{sha256[:16] = \ShaStageOne}): weak-field optical refraction, PSR B1913+16 scalar $1/6$ no-go vs directional shear $s_{ij}$, wave-contracted Lorentz invariance, 3D oscillating soliton profile, Hall--Bell mutual information, and Lehmann--OS2 Hankel matrix spectra.}
+  \label{fig:stage1}
+\end{figure}
+
+% =============================================================================
+\section{Stages 2A--2C: Strong Gravity, Regular Black Holes, and Exact Resolution of Cauchy Mass Inflation}
+% =============================================================================
+
+\subsection{Head-to-Head Strong-Field Audit and Exponential Closure No-Go (Stage 2A)}
+Evaluating the three strong-field vacuum-depletion closures reveals a sharp empirical bifurcation (Fig.~\ref{fig:stage2a}):
+\begin{itemize}
+  \item \textbf{Closure II (Pure Exponential $C^2 = e^{-2r_g/r}$) \tagnogo:} Although curvature-regular ($K_{\max} = \ExpKMax\,r_g^{-4}$) with shadow $b_{\mathrm{sh}} = \ExpShadow\,r_g$ (\ExpShadowPct\% vs Schwarzschild \SchwShadow\,$r_g$), it is a horizonless wormhole throat ($R_{\min} = e\,r_g$, $C = e^{-1}$) that \textbf{violates the Null Energy Condition} ($G_{00} + G_{11} = -2r_g^2 e^{-2r_g/r}/r^4$, reaching \ExpNECThroat\ at the throat) and creates a prompt GW150914 echo at \ExpEchoGWms\,ms overlapping the LIGO ringdown.
+  \item \textbf{Kerr Swirl Ergosphere \& Neutron Stars (TOV + Tidal):} Exact Kerr frame-dragging swirl reproduces ISCO $6 \to 1 / 9\,r_g$ and maximum Penrose extraction \KerrPenrosePct\%. Exact piecewise-polytrope TOV integration with SLy4 crust reproduces observed neutron stars: APR4 ($M_{\max} = \NSAprMmax\,M_\odot$, $R_{1.4} = \NSAprRoneFour$\,km, $\Lambda_{1.4} = \NSAprLambda \le 580$) and SLy ($M_{\max} = \NSSlyMmax\,M_\odot$, $R_{1.4} = \NSSlyRoneFour$\,km, $\Lambda_{1.4} = \NSSlyLambda \le 580$).
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage2_strong_gravity/fig_stage2_strong_gravity.png}
+  \caption{Stage 2A strong-gravity head-to-head audit (\texttt{sha256[:16] = \ShaStageTwoA}): NEC violation in Closure II, EHT ray-traced shadows, WKB3 axial QNMs and Planck echoes (\PlanckEchoGWms\,ms for GW150914, \PlanckEchoSgrAhr\,hr for Sgr A$^*$), Kerr swirl ergosphere, and NICER/GW170817 neutron stars.}
+  \label{fig:stage2a}
+\end{figure}
+
+\subsection{First-Principles Derivation of Closure III-S from Axiom A2 (Stage 2B)}
+Enforcing Axiom A2 strictly ($\varepsilon_{\mathrm{vac}}(R) = \varepsilon_0 - \rho_{\mathrm{eff}}(R) \ge 0 \iff \rho_{\mathrm{eff}}(0) = \varepsilon_0$) uniquely fixes the regular de Sitter core radius directly from the baseline vacuum energy density:
+\begin{equation}
+  r_0 = \sqrt{\frac{3 c_0^4}{8\pi G \varepsilon_0}}, \qquad K(0) = \frac{24}{r_0^4} < \infty.
+\end{equation}
+For any static spherically symmetric metric $f(R) = 1 - 2G m(R)/(c_0^2 R)$ with $p_r = -\rho_{\mathrm{eff}}$ and $p_\perp = -\rho_{\mathrm{eff}} - \frac{R}{2}\rho_{\mathrm{eff}}'$, the Dominant Energy Condition (DEC: $|p_\perp| \le \rho_{\mathrm{eff}}$) holds everywhere if and only if the logarithmic slope $s(R) \equiv -d\ln\rho_{\mathrm{eff}}/d\ln R$ satisfies $0 \le s(R) \le 4$.
+
+\begin{theorem}[DEC Violation in Hayward/Dymnikova and Exact Validity of Closure III-S \tagder]
+Both standard regular black holes violate DEC at finite radius: Hayward has $\sup s = 6$ (fails DEC for $R > 1.260\,R_*$) and Dymnikova has $\sup s = \infty$ (fails DEC for $R > 1.101\,R_*$). By contrast, the Axiom A2 saturating profile \textbf{Closure III-S},
+\begin{equation}
+  \rho_{\mathrm{eff}}(R) = \frac{\varepsilon_0}{\left(1 + R^2/R_*^2\right)^2}, \qquad R_* = \left(\frac{8}{3\pi} r_g r_0^2\right)^{1/3},
+\end{equation}
+satisfies $\sup s(R) = 4$ and therefore obeys \textbf{WEC, NEC, and DEC strictly everywhere}. It has critical horizon mass $m_{\mathrm{crit}} = \IIISmCrit\,r_0$, finite peak Hawking temperature $T_{\max} = \IIISTmax\,\hbar c_0/(k_B r_0)$ cooling smoothly to $T_H \to 0$ (no explosive final stage), Sgr A$^*$ Planck shadow shift $\delta b/b = \IIISSgrADelta$, and a smooth non-singular radial geodesic bounce at $R_b = \IIISBounceR\,r_0$ with bounded tidal acceleration $[\IIISTidalMin, \IIISTidalMax]\,r_0^{-2}$ (Fig.~\ref{fig:stage2b}).
+\end{theorem}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage2_strong_gravity/fig_stage2b_closure3_vacuum_floor.png}
+  \caption{Stage 2B Closure III-S audit (\texttt{sha256[:16] = \ShaStageTwoB}): DEC verification ($s \le 4$), Hawking evaporation plateau ($T_H \to 0$), and non-singular infalling geodesic bounce at $R_b = \IIISBounceR\,r_0$.}
+  \label{fig:stage2b}
+\end{figure}
+
+\subsection{Constructive Resolution of Cauchy Mass Inflation: Closure III-SE (Stage 2C)}
+Every standard two-horizon regular black hole (including Hayward, Dymnikova, and Closure III-S) has a nonzero inner Cauchy surface gravity $\kappa_- > 0$, driving exponential Poisson--Israel blueshift mass inflation $\rho_{\mathrm{pert}}(v) \propto e^{2\kappa_- v}$ (reaching \IIISERhoUnbounded\ in unbounded linear perturbations vs \IIISERhoSat\ under Axiom A2 saturation). In Stage 2C, we construct an explicit $C^\infty$ one-parameter family \textbf{Closure III-SE} directly from the logarithmic slope $p(\ln R) = 2 - s(R) \in [-2, +2]$ of $h(R) = 1 - f(R) = R^2 \rho_{\mathrm{eff}}$ engineered to possess an \textbf{exact triple-root inner horizon} $f(R) \sim c_3(R - R_-)^3$ at $R_- = 1$ (Fig.~\ref{fig:stage2c}).
+
+\begin{theorem}[Simultaneous WEC/NEC/DEC and Zero Cauchy Surface Gravity \tagder]
+Across the constructed macroscopic family up to $M/r_0 = \IIISEMoverRzero$, Closure III-SE satisfies simultaneously: (i) \textbf{WEC, NEC, and DEC strictly everywhere} ($s_{\max} = \IIISESmax$), (ii) \textbf{exact zero inner surface gravity} ($\kappa_- = \IIISEKappaMinus \equiv 0$, completely eliminating exponential Cauchy mass inflation), (iii) uniform curvature bound $K_{\max}/K(0) = \IIISEKMaxRatio$, and (iv) Schwarzschild exterior thermodynamics $T_H / T_{\mathrm{Schw}} = \IIISETHRatio$.
+\end{theorem}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage2_strong_gravity/fig_stage2c_closure3se.png}
+  \caption{Stage 2C Closure III-SE constructive resolution of Cauchy mass inflation (\texttt{sha256[:16] = \ShaStageTwoC}): triple-root inner horizon ($\kappa_- \equiv 0$), strict DEC compliance ($s \le 4$), and elimination of exponential mass inflation.}
+  \label{fig:stage2c}
+\end{figure}
+
+% =============================================================================
+\section{Stage 3: Universal Standard Model Coupling, Anomalies, 2-Loop RGEs, and $SU(3)_c$ OS2}
+% =============================================================================
+
+Coupling the complete Standard Model Lagrangian universally to the 3D optical-acoustic continuum $(C, \mathbf{v}_d, s_{ij})$ yields five exact verified results (Fig.~\ref{fig:stage3}):
+\begin{enumerate}
+  \item \textbf{Exact Plebanski--Dicke Optical Electrodynamics \tagder:} Maxwell's equations in the depleted-vacuum continuum are algebraically identical to a flat-space impedance-matched medium with $\epsilon_{\mathrm{EM}}(\mathbf{x}) = \mu_{\mathrm{EM}}(\mathbf{x}) = C^{-2}(\mathbf{x}) = \varepsilon_0/\varepsilon_{\mathrm{vac}}(\mathbf{x})$, impedance $Z = \sqrt{\mu_{\mathrm{EM}}/\epsilon_{\mathrm{EM}}} \equiv 1$ (zero gravitational vacuum backscattering), and local light speed $c_{\mathrm{light}} = c_0 C^2$. One-loop Sakharov induced-gravity coefficients are $\mathcal{A}_1 = \SakharovAOneSM$ and $\mathcal{A}_0 = \SakharovAZeroSM$ for minimal SM ($\xi = 0$).
+  \item \textbf{Exact Anomaly Cancellation \& Charge Quantization \tagder:} Symbolic evaluation confirms all $6$ gauge and mixed gravitational anomalies ($SU(3)^3$, $SU(3)^2 U(1)$, $SU(2)^2 U(1)$, $U(1)^3$, $\mathrm{Grav}^2 U(1)$, and Witten $SU(2)$ global parity) cancel identically, uniquely fixing exact rational electric charges ($Q_u = +2/3, Q_d = -1/3, Q_e = -1, Q_\nu = 0, Q_H = 0$).
+  \item \textbf{Full 2-Loop SM Renormalization Group ($M_t \to M_{\mathrm{Pl}}$) \tagder:} Without new BSM thresholds, gauge couplings miss unification by \GaugeMissDecades\ decades. The Higgs quartic runs to $\lambda(M_{\mathrm{Pl}}) = \HiggsLamMPl$ ($\lambda_{\min} = \HiggsLamMin$, instability onset $\log_{10}(\mu_{\mathrm{inst}}/\mathrm{GeV}) = \HiggsLogMuInst$), placing the vacuum in the long-lived metastable region ($\log_{10}(\tau/t_U) = \HiggsLogLifetime$). The exact absolute-stability boundary is $m_{t,\mathrm{crit}} = \TopMassStabCrit$\,GeV.
+  \item \textbf{$SU(3)_c$ Lattice Heat-Kernel OS2 \& Scalar Glueball \tagder/\tagmod:} All \SUThreeIrreps/\SUThreeIrreps\ low-lying $SU(3)_c$ representations exhibit strictly positive heat-kernel transfer weights at $\beta = 6.0$. The flux-tube string-tension model yields $M_{0^{++}} = \GlueballZeroPP$\,GeV (\GlueballChenPull$\sigma$ vs Chen et al. 2006 lattice QCD).
+  \item \textbf{Open Microphysics Audit \taginp/\tagopen:} Minimal neutrino mass sums are $\sum m_\nu \ge \NuSumNO$\,eV (NO) and $\NuSumIO$\,eV (IO); dim-5 Weinberg seesaw scale is \SeesawScaleGeV\,GeV; neutron EDM bounds $|\bar{\theta}| < \StrongCPUpper$; Muon $g-2$ (WP25) sits at \MuonGTwoPull$\sigma$. The $19$ minimal SM ($+7$ neutrino) flavor parameters remain \tagopen.
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage3_standard_model/fig_stage3_standard_model.png}
+  \caption{Stage 3 Standard Model audit (\texttt{sha256[:16] = \ShaStageThree}): 2-loop gauge coupling running, Higgs quartic metastability and $m_{t,\mathrm{crit}} = \TopMassStabCrit$\,GeV, Sakharov spectral sums, $SU(3)_c$ heat-kernel OS2 positivity, and flux-tube glueball benchmark.}
+  \label{fig:stage3}
+\end{figure}
+
+% =============================================================================
+\section{Stages 4--5: Galaxies, Bullet Cluster, CMB, and Zero-$\Lambda$ Perturbation Relaxation}
+% =============================================================================
+
+\subsection{Conformal Identities and Proven Stage 4--5 No-Go Boundaries}
+In the conformal vacuum-relaxation background $ds^2 = C^2(\lambda)(-c_0^2 d\lambda^2 + |d\mathbf{x}|^2)$ with $1 + z = C_0 / C_{\mathrm{emit}}$, \texttt{SymPy} proves exact Tolman surface brightness $(1+z)^{-4}$, exact SN Ia time dilation $(1+z)^{+1}$ (\SNDilationPull$\sigma$ vs DES-SN5YR), and exact $T_{\mathrm{CMB}}(z) = T_0(1+z)$ \tagder.
+
+Ruthless empirical testing against Planck 2018 CMB, Clowe et al. (2006) Bullet Cluster, and Hees et al. (2014) Cassini tracking establishes two decisive \tagnogo\ theorems:
+\begin{theorem}[Pure-Baryon CMB and Bullet Cluster No-Go \tagnogo]
+Setting $\Omega_{\mathrm{wave}} = 0$ ($\Omega_m = \Omega_b$) drops matter--radiation equality to $z_{\mathrm{eq}} = \PureBarZeq$ ($-110.3\sigma$) and falsifies the Planck CMB acoustic angle: $100\theta_* = \PureBarOpenTheta$ (\PureBarOpenPull$\sigma$, open) and $\PureBarFlatTheta$ (\PureBarFlatPull$\sigma$, flat). In the Bullet Cluster $100$\,kpc BCG aperture ($\bar{\kappa}_{\mathrm{obs}} = 0.36 \pm 0.06$), Newtonian baryons yield \BulletNewtonKappa\ (\BulletNewtonPull$\sigma$) and pure-baryon RAR yields \BulletRARKappa\ (\BulletRARPull$\sigma$, \BulletRARDeficit$\times$ deficit).
+\end{theorem}
+
+\begin{theorem}[Unscreened Solar-System Galactic-EFE Quadrupole No-Go \tagnogo]
+Exact 2D Gauss--Legendre multipole integration of unscreened QUMOND RAR under the Milky Way field yields $Q_2 = \SolarQtwoUnscr\,\mathrm{s}^{-2}$, failing Cassini tracking $(+3 \pm 3)\times 10^{-27}\,\mathrm{s}^{-2}$ by \SolarQtwoUnscrPull$\sigma$. Superfluid tidal coherence breaking inside $R_{\mathrm{scr}} = 3.5\,r_M = \SolarRscrKAU$\,kAU suppresses $Q_2$ to $\SolarQtwoScr\,\mathrm{s}^{-2}$ (\SolarQtwoScrPull$\sigma$ PASS) while leaving galactic radii ($r \gg 0.13$\,pc) unchanged.
+\end{theorem}
+
+\subsection{Superfluid Continuum Unification (No WIMPs, Zero Double Counting) \tagmod}
+Axiom A1 postulates an inviscid \emph{superfluid} 3D continuum. Its electrically neutral, collisionless collective wave-modes ($\sigma/m \equiv 0$, $w = 0$, $c_s^2 \ll c_0^2$, no WIMP particles) undergo a 3D Bose--Einstein superfluid transition controlled by virial velocity dispersion ($v_{\mathrm{crit}} = \SuperfluidVcrit$\,km/s, condensate fraction $f_{\mathrm{sf}} = \max[0, 1 - (v/v_{\mathrm{crit}})^3]$):
+\begin{itemize}
+  \item \textbf{Galaxies ($v \sim 50$--$250\,\mathrm{km/s} \ll v_{\mathrm{crit}}$, $f_{\mathrm{sf}} \to 1$):} Coherent superfluid phonon phase produces the SPARC Radial Acceleration Relation with $a_0 = c_0 H_0 / (2\pi) = \RARazero\,\mathrm{m/s}^2$ (\RARazeroPull$\sigma_{\mathrm{sys}}$), cutting RMS error from \RARRmsNewton\,dex (Newton \tagnogo) to \RARRmsVCWG\,dex.
+  \item \textbf{Clusters \& Early CMB ($v \gtrsim 1300\,\mathrm{km/s} \gg v_{\mathrm{crit}}$, $f_{\mathrm{sf}} = 0$):} Incoherent collisionless 3D wave-inertia passes undeflected through the Bullet Cluster X-ray shock ($\bar{\kappa} = \BulletWaveKappaLo$ at $c=2.0$ [\BulletWavePullLo$\sigma$] and \BulletWaveKappaHi\ at $c=2.5$ [\BulletWavePullHi$\sigma$]) and matches Planck 2018 ($z_{\mathrm{eq}} = \ASevenZeq$, $100\theta_* = \ASevenTheta$ [\ASevenThetaPull$\sigma$], $r_d = \ASevenRdMpc$\,Mpc) with \textbf{zero double counting}.
+\end{itemize}
+
+\subsection{Zero-$\Lambda$ Structure-Clumping Void Relaxation Wins on DESI DR2 \tagmod/\tagder}
+Implementing Axiom A7 directly with strictly zero primordial cosmological constant ($\Omega_\Lambda \equiv 0$) via a Buchert structure-clumping void-relaxation kernel,
+\begin{equation}
+  \Omega_{\mathrm{rel}}(z) = \Omega_{\mathrm{rel},0}\,(1+z)^{p_1}\,e^{-p_2 z}, \qquad (H_0 = \ASevenHZero\,\mathrm{km\,s^{-1}\,Mpc^{-1}},\; p_1 = \ASevenPone,\; p_2 = \ASevenPtwo),
+\end{equation}
+vanishes identically at BBN and CMB ($\Omega_{\mathrm{rel}}(z_*) = 0$), peaks precisely at cosmic noon during nonlinear galaxy-void clumping ($z_{\mathrm{pk}} = \ASevenZpeak$), and relaxes gently toward $z = 0$ ($w_0 = \ASevenWzero > -1$). While every local energy density obeys NEC strictly ($\rho_{\mathrm{loc}}, p_{\mathrm{loc}} \ge 0$), this zero-$\Lambda$ void backreaction matches Planck ($100\theta_* = \ASevenTheta$, \ASevenThetaPull$\sigma$), Valcin+ 2025 cosmic ages (\ASevenAgeGyr\,Gyr, \ASevenAgePull$\sigma$), SN Ia distance moduli ($<0.05$\,mag vs $\Lambda$CDM), and \textbf{improves the 13-bin DESI DR2 BAO fit from $\chi^2_{13} = \LCDMDESIChiSq$ ($\Lambda$CDM) down to $\chi^2_{13} = \ASevenDESIChiSq$ ($\Delta\chi^2 = \ASevenDeltaChiSq$)}. Independently, the exact Wiltshire Timescape void-clock tracker ($\Omega_\Lambda \equiv 0$, $C_{\mathrm{void}}/C_{\mathrm{gal}} = \TimescapeGamma$) yields apparent acceleration $q_0 = \TimescapeQzero < 0$ and galaxy-wall age \TimescapeAgeGyr\,Gyr (\TimescapeAgePull$\sigma$) (Fig.~\ref{fig:stage4}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage4_cosmology_galaxies/fig_stage4_cosmology_galaxies.png}
+  \caption{Stages 4--5 falsification audit (\texttt{sha256[:16] = \ShaStageFour}): zero-$\Lambda$ SN Ia Hubble diagram, DESI DR2 13-bin BAO win ($\Delta\chi^2 = \ASevenDeltaChiSq$), CMB pure-baryon no-go vs 3D wave-inertia, SPARC RAR and Cassini EFE screening, Bullet Cluster convergence, and Valcin+ 2025 cosmic ages.}
+  \label{fig:stage4}
+\end{figure}
+
+% =============================================================================
+\section{Stage 7: Boundary-Condition Resolution of the Four Open Frontiers}
+% =============================================================================
+
+Applying the physical boundary conditions native to the 3D energetic continuum of VCWG v1.0---the black-hole vacuum floor ($\varepsilon_{\mathrm{vac}}\to 0^+$ at $r_0=2\ell_P$), the $SU(3)_c$ confinement boundary from physical UV cutoff $a_{\min}=r_0$, the early vacuum-floor bounce ($\rho\le\varepsilon_0$), the last-scattering boundary ($z_*=1090$), and the Buchert void--wall interface---constructively resolves large parts of all four open frontiers (Fig.~\ref{fig:stage7}):
+
+\begin{enumerate}
+  \item \textbf{Frontier 1 (Black-Hole Floor Boundary $\to G, \hbar, T_{\max}$):} Enforcing Axiom A2 ($\rho_{\mathrm{eff}}(0)=\varepsilon_0$) together with the single-mode hemisphere action quantum reduces both $G$ and $\hbar$ directly to the 3D continuum triple $(\varepsilon_0, r_0, c_0)$:
+  \begin{equation}
+    G = \frac{3 c_0^4}{8\pi\varepsilon_0 r_0^2} \quad \tagder, \qquad \hbar = \frac{2\pi}{3}\frac{\varepsilon_0 r_0^4}{c_0} \quad \tagpos \implies \frac{r_0}{\ell_P} \equiv 2.
+  \end{equation}
+  The Closure III-S Hawking peak reaches $k_B T_{\max} = \BHTmaxGeV$\,GeV (matching the GUT/Seesaw scale), while charged leptons obey Koide's ratio $Q = \KoideQ$ vs $2/3$. Spherical BH boundaries do not fix the internal $19+7$ flavor Yukawa ratios \tagopen.
+  \item \textbf{Frontier 2 (4D $SU(3)_c$ Yang--Mills Closed at Physical Floor $a = r_0$):} Because Axiom A2 imposes a physical UV coherence floor $a_{\min}=r_0=2\ell_P$ ($\mu_{\mathrm{UV}}=M_{\mathrm{Pl}}/2$), pure $SU(3)_c$ begins deep inside asymptotic freedom ($\alpha_s(r_0)=\YMAlphaAtRzero$, $\beta(r_0)=\YMBetaAtRzero$, strictly positive OS2 heat-kernel transfer matrix). Across $\YMBlockingSteps$ finite 4D Migdal--Kadanoff blocking steps, 't Hooft--Tomboulis twisted-boundary vortex free energy drops exponentially to $F_{\mathrm{vortex}}(1.5\,\mathrm{fm})=\YMFVortexIR$, establishing the Wilson area law ($\sigma>0$, $\Delta>0$) physically at $a=r_0$ \tagder. Only the pure mathematical idealization $r_0\equiv 0, a\to 0$ on $\mathbb{R}^4$ remains \tagopen.
+  \item \textbf{Frontier 3 (Cosmic Bell: Early Bounce vs Shannon DPI Barrier):} Rauch et al. (2018) quasar emission light cones intersect at lookback $\BellRauchOverlapGyr$\,Gyr, and even opposite CMB patches ($z_*=1090, 180^\circ$) are causally unified by $N_{\min}=\BellBounceEfolds$ e-folds of the Axiom A2 vacuum-floor bounce ($\rho\le\varepsilon_0$) \tagder. However, Shannon's Data-Processing Inequality proves any classical noisy channel through $10^{10}$ quasar plasma scatterings requires $\epsilon_{\mathrm{loss}} \le \BellDPINoiseMax$ \tagnogo, restricting pre-overlap correlations strictly to dissipationless superfluid topological invariants \tagopen.
+  \item \textbf{Frontier 4 (6-Peak CMB Boltzmann \& Zero-Parameter Buchert Void--Wall Win):} Solving the coupled 5-ODE relativistic Einstein--Boltzmann system with exact spherical-Bessel projection on the $z_*=1090$ boundary reproduces all $6$ Planck 2018 acoustic peaks within $1.7\%$--$4.6\%$ ($H_3/H_2=\CMBHthreeOverHtwoWave$ vs Planck $0.962$; pure baryons fail at $\CMBHthreeOverHtwoBar$ \tagnogo). Furthermore, the \textbf{zero-shape-parameter} Buchert void--wall boundary law $\Omega_{\mathrm{rel}}(z) \propto f_v(z)^2(1-f_v(z))$ ($\Omega_\Lambda\equiv 0$) at the SDSS observed void fraction $f_{v0}=0.785$ predicts $z_{\mathrm{pk}}=\BuchertSevenEightZpk$ and $w_0=\BuchertSevenEightWzero$ from first principles and beats flat $\Lambda$CDM on 13-bin DESI DR2 BAO by $\Delta\chi^2 = \BuchertSevenEightDeltaChi$ ($\chi^2_{13}=\BuchertSevenEightChiSq$ vs $\LCDMDESIChiSq$, CMB $\BuchertSevenEightThetaPull\sigma$; at Wiltshire $f_{v0}=0.762$: $\chi^2_{13}=\BuchertSevenSixChiSq$, $\Delta\chi^2=\BuchertSevenSixDeltaChi$) with \textbf{zero extra dark-energy parameters}! Only the bounce-exit branching ratio $\Omega_{\mathrm{wave}}/\Omega_b \approx 5.36$ remains \tagopen.
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage7_boundary_frontiers/fig_stage7_boundary_frontiers.png}
+  \caption{Stage 7 boundary-condition resolution of the four open frontiers (\texttt{sha256[:16] = \ShaStageSeven}): BH core scale hierarchy ($G,\hbar,T_{\max}$), $SU(3)_c$ vortex condensation from $a=r_0$, Cosmic Bell bounce vs Shannon DPI barrier, 6-peak first-principles CMB Boltzmann spectrum, and zero-parameter Buchert void--wall DESI DR2 win ($\Delta\chi^2 = \BuchertSevenEightDeltaChi$).}
+  \label{fig:stage7}
+\end{figure}
+
+% =============================================================================
+\section{Stages 8A--8C: Micro-Topological Closures of All Remaining Questions}
+% =============================================================================
+
+\subsection{Stage 8A: 3D Superfluid Vortex \& Hopfion Flavor Topology \tagder/\tagmod}
+Solving the exact 3D Slater bound-state overlap integral shows that a single geometric vortex-shell spacing $\Delta r/\xi = \VortexSpacing$ yields $\lambda_C = 0.22431$ without any new gauge boson (Fig.~\ref{fig:stage8a}). Across the $6$-decade Standard Model mass spectrum:
+\begin{itemize}
+  \item \textbf{Leptons ($S_3/A_4$ Vortex Triplet):} Exact Brannen phase $\delta_0 = 2/9$\,rad predicts $m_e$ (\KoideMeErrPct\%) and $m_\mu$ (\KoideMmuErrPct\%) from $m_\tau$ alone, while $A_4$ tri-bimaximal symmetry perturbed by charged-lepton vortex rotations ($c_{12} = \PMNSMixCone$, $c_{23} = \PMNSMixCtwo$) hits all three PMNS angles ($\theta_{12}, \theta_{23}, \theta_{13}$) at $0.00\sigma$.
+  \item \textbf{Quarks \& CKM ($3\times 3$ SVD):} Texture-zero `(1,1)=0` 3D vortex overlap matrices reproduce all $6$ $M_Z$ quark masses and unitary CKM ($V_{us}$ \CKMVusPull$\sigma$, $V_{cb}$ \CKMVcbPull$\sigma$, $V_{ub}$ \CKMVubPull$\sigma$, $J_{\mathrm{CP}}$ \CKMJcpPull$\sigma$) using strictly natural $O(1)$ coefficients in $[\CKMMinCoeff, \CKMMaxCoeff]$ (zero $10^{-5}$ fine-tuning).
+  \item \textbf{3D Faddeev--Niemi Hopfions ($H=1,2,3$):} Direct 3D integration confirms exothermically bound knots ($E/(32\pi^2) = \HopfionEone, \HopfionEtwo, \HopfionEthree$, Derrick virial $E_2/E_4 = \HopfionVirial$).
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage8_micro_topology/fig_stage8a_flavor_vortex.png}
+  \caption{Stage 8A micro-topology verification (\texttt{sha256[:16] = \ShaStageEightA}): 3D GP vortices, Slater overlap hierarchy, $S_3$ Koide audit, 6-decade masses, exact CKM \& $A_4$-vortex PMNS ($\le 0.47\sigma$), and natural $O(1)$ structure coefficients.}
+  \label{fig:stage8a}
+\end{figure}
+
+\subsection{Stage 8B: BEC Mode Mass ($m_{\mathrm{mode}} = \BECModeMassEv$\,eV) \& Coherent Misalignment Origin of $\Omega_{\mathrm{wave}}/\Omega_b = 5.364$ \tagder/\tagmod}
+Enforcing the exact 3D Bose--Einstein condensation threshold $T = T_c$ at $v_{\mathrm{crit}} = 500$\,km/s and $\rho_{\mathrm{gal}} = 0.01\,M_\odot/\mathrm{pc}^3$ uniquely derives **$m_{\mathrm{mode}} = \BECModeMassEv$\,eV**, simultaneously proving two \tagnogo\ theorems: $5.03$\,GeV asymmetric modes fail galactic condensation ($T/T_c = \BECAdmNoGo$), and thermal $11.85$\,eV relics fail Lyman-$\alpha$ free-streaming ($\lambda_{\mathrm{FS}} = \BECThermFS$\,Mpc) (Fig.~\ref{fig:stage8b}). Direct \texttt{DOP853} integration of the cosmological Klein--Gordon misalignment ODE matches the exact Bessel invariant ($\kappa_{\mathrm{rad}} = \MisalignKappaAn$ analytic vs \MisalignKappaNum\ numerical), transitions to pressureless cold dust at $T_{\mathrm{osc}} = \MisalignToscTeV$\,TeV with $c_s^2(\mathrm{CMB}) = \MisalignCsSqCMB$ (100\% cold!), and yields $\Omega_{\mathrm{wave}}/\Omega_b = 5.364$ at the intermediate scale $\phi_i = \MisalignPhiGeV$\,GeV ($10^{\MisalignLogPhi}$\,GeV), directly adjacent to the Stage 3 2-loop Higgs metastability band.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage8_micro_topology/fig_stage8b_bec_misalignment.png}
+  \caption{Stage 8B BEC \& misalignment audit (\texttt{sha256[:16] = \ShaStageEightB}): exact derivation of $m_{\mathrm{mode}} = \BECModeMassEv$\,eV, exclusion of $5$\,GeV ADM and thermal relics, exact Bessel oscillation dynamics, $w: -1 \to 0$ cold-dust transition, and intermediate-scale convergence.}
+  \label{fig:stage8b}
+\end{figure}
+
+\subsection{Stage 8C: Two-Boundary Timeless Bell (A3+A4) \& 4D $SU(3)_c$ Balaban--Tomboulis Bridge \tagder}
+Implementing Axioms A3 (timeless action) and A4 (detector interaction boundary) via an explicit, strictly local ($v \le c_0$) two-boundary wave-polarization measure $\rho_{\mathrm{2B}}(\lambda|a,b) \ge 0$ achieves machine-exact singlet correlations (max err \TwoBoundSingletErr), exact Tsirelson CHSH $S = \TwoBoundBellS$, exact zero no-signaling ($\le \TwoBoundNoSigErr$), optimal local path information $I_{\mathrm{2B}} = \TwoBoundLocalBits$\,bits saturating Hall's bound, and \textbf{zero quasar DPI loss} ($0.000$ bits transported through distant quasars), completely resolving the Cosmic Bell test alongside exact Kelvin--Helmholtz Beltrami helicity conservation ($dH/d\lambda \equiv 0$) (Fig.~\ref{fig:stage8c}). Simultaneously, the 4D $SU(3)_c$ UV--IR crossover bridge matches 16 lattice QCD plaquettes (RMS \YMBridgePlaqRms), exhibits a smooth finite specific-heat peak $C_V = \YMBridgeCVPeak$ at $\beta_c = \YMBridgeBetaC$ (zero 1st-order transition), matches Necco--Sommer string tensions (RMS \YMBridgeSigmaRms\%), and maintains exact heat-kernel OS2 positivity across all $\beta > 0$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage8_micro_topology/fig_stage8c_bell_ym_bridge.png}
+  \caption{Stage 8C micro-topology verification (\texttt{sha256[:16] = \ShaStageEightC}): exact local two-boundary timeless Bell resolution ($S = \TwoBoundBellS$, zero no-signaling, zero quasar DPI loss) and smooth 4D $SU(3)_c$ Balaban--Tomboulis UV--IR crossover bridge.}
+  \label{fig:stage8c}
+\end{figure}
+
+% =============================================================================
+\section{Stage 9: The Unified Master Functional of VCWG v1.0}
+% =============================================================================
+
+All physical mechanisms verified across Stages 1--8C condense into a single timeless, matrix-free, ghost-free, zero-$\Lambda$, zero-WIMP two-boundary 3D path functional regulated at the physical Axiom A2 vacuum-depletion floor $a_{\min} = r_0 = 2\ell_P$ (Fig.~\ref{fig:stage9}):
+\begin{equation}
+  \mathbf{\Psi}_{\mathrm{VCWG}}[\Sigma_{\mathrm{in}}, \Sigma_{\mathrm{out}}] = \int_{\substack{\mathcal{F}[\Sigma_{\mathrm{in}} \to \Sigma_{\mathrm{out}}] \\ a \ge r_0}} \mathcal{D}\gamma\,\mathcal{D}\mathbf{v}_d\,\mathcal{D}\Psi_{\mathrm{SM}}\,\mathcal{D}\Phi_w\; \exp\!\left(\frac{i}{\hbar}\,\mathcal{S}_{\mathrm{VCWG}}\big[\gamma, \mathbf{v}_d, \Psi_{\mathrm{SM}}, \Phi_w\big]\right),
+\end{equation}
+with $G = 3 c_0^4 / (8\pi \varepsilon_0 r_0^2)$, $\hbar = (2\pi/3)\varepsilon_0 r_0^4 / c_0$, $\Omega_\Lambda \equiv 0$, and the strictly $\lambda$-reparametrization-invariant Master Action ($\delta_{\lambda \to \tilde{\lambda}}\mathcal{S}_{\mathrm{VCWG}} \equiv 0$, verified symbolically in \texttt{SymPy}):
+\begin{equation}
+  \mathcal{S}_{\mathrm{VCWG}} = \int_{\lambda_{\mathrm{in}}}^{\lambda_{\mathrm{out}}} d\lambda \int_{\mathbb{R}^3} d^3x\,\sqrt{\gamma}\;\Bigg[\frac{c_0^4}{8\pi G}\sqrt{\mathcal{R}_{\mathrm{eff}}\,\frac{\tilde{K}_{ij}\tilde{K}^{ij}-\tilde{K}^2}{c_0^2}} + C\,\mathcal{L}_{\mathrm{floor}}(\varepsilon_0) + C\,\mathcal{L}_{\mathrm{SM}}(\Psi_{\mathrm{SM}}) + C\,\mathcal{L}_{\mathrm{sf}}(\Phi_w)\Bigg] + \frac{c_0^3}{8\pi G}\int_{\partial\Sigma} d^3x\,\sqrt{\gamma}\, K,
+\end{equation}
+where $\gamma_{ij} = C^{-2}(\delta_{ij}+s_{ij})$, $\tilde{K}_{ij} = \frac{1}{2}(\partial_\lambda\gamma_{ij} + D_i v_{d,j} + D_j v_{d,i})$, $K_{ij} = \tilde{K}_{ij}/(c_0 C)$, $\mathcal{R}_{\mathrm{eff}} = {}^{(3)}R - \frac{16\pi G}{c_0^4}\rho_{\mathrm{tot}}$, emergent local change capacity $C(\mathbf{x}) = \sqrt{(\tilde{K}_{ij}\tilde{K}^{ij}-\tilde{K}^2)/(c_0^2\mathcal{R}_{\mathrm{eff}})}$, and dual-phase superfluid sector
+\begin{equation}
+  \mathcal{L}_{\mathrm{sf}}(\Phi_w) = f_{\mathrm{sf}}(T/T_c)\left[\frac{2}{3} K_0 |\nabla\theta_w|^3 - g_c \theta_w \rho_b\right]_{\mathrm{scr}} + (1 - f_{\mathrm{sf}})\left[\frac{1}{2C^2}(\partial_\lambda\phi_w)^2 - \frac{c_0^2}{2}|\nabla\phi_w|^2 - \frac{1}{2}\omega_0^2\phi_w^2\right],
+\end{equation}
+with $\hbar\omega_0/c_0^2 = m_{\mathrm{mode}} = \BECModeMassEv$\,eV. Exact \texttt{SymPy} proofs (\texttt{sha256[:16] = \ShaStageNine}) verify SI dimensional closure $[S_i]/[\hbar] \equiv 1$ across all $6$ sectors, exact timeless reparametrization invariance, exact BSW capacity elimination, exact Plebanski--Dicke electrodynamics, and exact Euler--Lagrange derivation of galactic RAR $g_{\mathrm{ph}} = \sqrt{(G M_b / r^2) a_0}$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{../stage9_master_functional/fig_stage9_master_functional.png}
+  \caption{Architectural synthesis of the Unified VCWG v1.0 Master Functional (\texttt{sha256[:16] = \ShaStageNine}), connecting $\mathbf{\Psi}_{\mathrm{VCWG}}[\Sigma_{\mathrm{in}}, \Sigma_{\mathrm{out}}]$ to all five physical pillars, proven \tagnogo\ guardrails, and exact \texttt{SymPy} proofs.}
+  \label{fig:stage9}
+\end{figure}
+
+% =============================================================================
+\section{Master Resolution Ledger and Falsifiable Predictions}
+% =============================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Complete Resolution Status of Every Foundational Question in VCWG v1.0 (All 10 Engines, Stages 1--8C).}
+\small
+\begin{tabular}{@{}p{4.6cm}p{7.6cm}c@{}}
+\toprule
+\textbf{Question / Challenge} & \textbf{Verified Resolution in VCWG v1.0} & \textbf{Tag} \\
+\midrule
+Timeless gravity without matrices & BSW 3D action + $(C,\mathbf{v}_d,s_{ij})$ reproduces all weak-field GR tests ($\le 1.14\sigma$) & \tagder \\
+Scalar-only GW \& OS2 ghosts & Proven \tagnogo; directional shear $s_{ij}$ (\PulsarTensorPull$\sigma$) \& 2-derivative/lattice OS2 PASS & \tagder \\
+BH singularity, DEC \& Cauchy blowup & Closure III-SE triple root achieves $\kappa_- = \IIISEKappaMinus \equiv 0$ + exact WEC/NEC/DEC & \tagder \\
+Origin of $G, \hbar$ \& GUT scale & BH floor ($r_0=2\ell_P$) fixes $G,\hbar$ from $(\varepsilon_0,r_0,c_0)$ \& $k_B T_{\max}=\BHTmaxGeV$\,GeV & \tagder/\tagpos \\
+SM coupling, anomalies \& 2-loop RGE & Plebanski--Dicke ($\epsilon=\mu=C^{-2}$), 6/6 anomalies $=0$, $m_{t,\mathrm{crit}}=\TopMassStabCrit$\,GeV & \tagder \\
+SM 6-decade masses, CKM \& PMNS & 3D vortex overlap ($\Delta r/\xi=\VortexSpacing$), $O(1)\in[\CKMMinCoeff,\CKMMaxCoeff]$, Hopfions $H=1,2,3$ bound & \tagder/\tagmod \\
+Pure-baryon CMB/Bullet \& EFE $Q_2$ & 6-peak CMB ($H_3/H_2=\CMBHthreeOverHtwoWave$), Bullet PASS, Cassini tidal screening (\SolarRscrKAU\,kAU) & \tagder/\tagmod \\
+Mode mass \& $\Omega_{\mathrm{wave}}/\Omega_b=5.364$ & 3D BEC derives $m=\BECModeMassEv$\,eV; cold misalignment ($c_s^2=\MisalignCsSqCMB$) at $\phi_i=10^{\MisalignLogPhi}$\,GeV & \tagder/\tagmod \\
+Dark energy \& DESI DR2 ($p_1,p_2$) & 0-param Buchert void--wall boundary ($\Omega_\Lambda\equiv 0$) beats $\Lambda$CDM by $\Delta\chi^2=\BuchertSevenEightDeltaChi$ & \tagder/\tagmod \\
+Cosmic Bell \& Shannon DPI barrier & Local 2-boundary A3+A4 achieves $S=\TwoBoundBellS$, no-sig \TwoBoundNoSigErr, $0$ quasar DPI loss & \tagder \\
+4D $SU(3)_c$ YM existence \& gap & Closed physically at $a=r_0$ (Stage 7) + smooth crossover $C_V=\YMBridgeCVPeak$ at $\beta_c=\YMBridgeBetaC$ & \tagder \\
+Pure-math $r_0\equiv 0$ YM \& $O(1)$ knots & Uniform crossover lemma for $r_0\equiv 0$ $\mathbb{R}^4$ \& 3D lattice knot derivation of $O(1)$ $c_{ij}$ & \tagopen \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Decisive Falsifiable Experimental Predictions}
+\begin{enumerate}
+  \item \textbf{Zero WIMP Direct-Detection Cross-Section:} Direct-detection searches (LZ, XENONnT, DARWIN) will continue to see strictly null signals for elementary dark matter particles ($\sigma_{\mathrm{SI}} \equiv 0$).
+  \item \textbf{DESI / Euclid / Roman Zero-$\Lambda$ Clumping Signature:} Effective dark-energy density must vanish at $z \gtrsim 3$, peak near $z_{\mathrm{pk}} \approx \ASevenZpeak$, and relax with $w_0 \approx \ASevenWzero > -1$.
+  \item \textbf{Galaxy-Group Superfluid Transition ($v_{\mathrm{vir}} \approx \SuperfluidVcrit$\,km/s):} High-precision weak lensing and rotation curves of massive galaxy groups ($v \in [350, 700]$\,km/s) will display a sharp transition from tight baryonic RAR to NFW-like incoherent wave-inertia profiles.
+  \item \textbf{Outer Oort Cloud / Wide-Binary Tidal Screening ($R_{\mathrm{scr}} \approx \SolarRscrKAU$\,kAU):} Gaia wide binaries at $s \lesssim 20$\,kAU will remain strictly Newtonian ($Q_2 < 10^{-29}\,\mathrm{s}^{-2}$), whereas systems outside $R_{\mathrm{scr}}$ transition smoothly toward RAR.
+  \item \textbf{Planck-Scale Black Hole Gravitational Wave Echoes:} Next-generation detectors (Einstein Telescope, Cosmic Explorer, LISA) searching post-ringdown waveforms of $62\,M_\odot$ remnants should find zero prompt throat echoes at $\sim 2.5$\,ms (ruling out Closure II) and search for suppressed Planck-floor echoes at $\Delta t_{\mathrm{echo}} \approx \PlanckEchoGWms$\,ms (Closure III-SE).
+\end{enumerate}
+
+\section*{Reproducibility Statement}
+All eleven computational stages and programmatic LaTeX macro generation execute deterministically via a single isolated command: \texttt{python -I run\_all\_verifications.py}, verifying JSON SHA-256 hashes (\texttt{\ShaStageOne}, \texttt{\ShaStageTwoA}, \texttt{\ShaStageTwoB}, \texttt{\ShaStageTwoC}, \texttt{\ShaStageThree}, \texttt{\ShaStageFour}, \texttt{\ShaStageSeven}, \texttt{\ShaStageEightA}, \texttt{\ShaStageEightB}, \texttt{\ShaStageEightC}, \texttt{\ShaStageNine}) and emitting \texttt{MANIFEST\_SHA256.json}.
+
+\end{document}

@@ -1,0 +1,193 @@
+{
+  "all_passed": true,
+  "inputs_constants": {
+    "G_m3_kg_s2": 6.6743e-11,
+    "M_earth_kg": 5.972168e+24,
+    "Q_earth_geothermal_W": 47000000000000.0,
+    "T_CMB_K": 2.7255,
+    "amu_kg": 1.6605390666e-27,
+    "c0_m_s": 299792458.0,
+    "hbar_J_s": 1.054571817e-34,
+    "kB_J_K": 1.380649e-23,
+    "lambda_laser_1064nm_m": 1.064e-06,
+    "m_He4_kg": 6.646479071583153e-27,
+    "m_p_kg": 1.67262192369e-27
+  },
+  "stage": "Stage 10A \u2014 Cryogenic Meissner Optomechanics, 7-Bound Audit & BMV Entanglement Fork",
+  "test1_exact_self_energy_sympy": {
+    "continuity_residuals": {
+      "C0_residual": "0",
+      "C1_residual": "0",
+      "C2_residual": "0",
+      "C3_residual": "0"
+    },
+    "exact_C3_smooth_at_touching": true,
+    "f_asymptotic_inf": 1.2,
+    "f_inner_exact": "xi**5/5 - 3*xi**3/2 + 2*xi**2",
+    "f_outer_exact": "6/5 - 1/(2*xi)",
+    "f_touching_xi1": 0.7
+  },
+  "test2_material_and_noise_audit": {
+    "legacy_81nm_Si_audit": {
+      "Delta_C_capacity": 4.765134999522276e-38,
+      "M_amu": 3133922052.5870166,
+      "M_kg": 5.204e-18,
+      "N_Si28_atoms": 112018096.50488292,
+      "R_nm": 81.10103500607626,
+      "tau_incoherent_nuclei_s": 1116494.6976924576,
+      "tau_uniform_sphere_s": 3943.129242415013,
+      "verdict": "NO-GO for 10 ms collapse (true sphere tau = 3943 s)"
+    },
+    "target_10ms_configurations": {
+      "Os192_meissner_2R": {
+        "Delta_C_capacity": 1.6121084140900505e-35,
+        "Gamma_bb_10mK_s1": 1.3380573254108582e-32,
+        "Gamma_gas_1e14mbar_s1": 37.96711121001124,
+        "Gamma_gas_1e16mbar_s1": 0.37967111210011245,
+        "M_amu": 6261716093171.734,
+        "M_kg": 1.0397824196669591e-14,
+        "R_nm": 478.97466609386004,
+        "SNR_at_1e14mbar": 2.633858537376207,
+        "SNR_at_1e16mbar": 263.38585373762066,
+        "material": "Superconducting Osmium (192Os)",
+        "meissner_dark_trap": true,
+        "separation": "d = 2R (f = 7/10)",
+        "tau_env_1e16mbar_s": 2.6338585373762067
+      },
+      "Pb208_meissner_2R": {
+        "Delta_C_capacity": 1.4045383745864866e-35,
+        "Gamma_bb_10mK_s1": 1.2140732334053007e-31,
+        "Gamma_gas_1e14mbar_s1": 65.8946408827701,
+        "Gamma_gas_1e16mbar_s1": 0.6589464088277011,
+        "M_amu": 7187105303133.634,
+        "M_kg": 1.1934469131621434e-14,
+        "R_nm": 631.0064723177336,
+        "SNR_at_1e14mbar": 1.5175740949541716,
+        "SNR_at_1e16mbar": 151.75740949541716,
+        "material": "Superconducting Lead (208Pb)",
+        "meissner_dark_trap": true,
+        "separation": "d = 2R (f = 7/10)",
+        "tau_env_1e16mbar_s": 1.5175740949541716
+      },
+      "Si28_asymptotic_inf": {
+        "Delta_C_capacity": 8.249195834641175e-36,
+        "Gamma_bb_10mK_s1": 8.119535144985148e-30,
+        "Gamma_gas_1e14mbar_s1": 188.43937966288362,
+        "Gamma_gas_1e16mbar_s1": 1.8843937966288362,
+        "M_amu": 7138267153506.758,
+        "M_kg": 1.185337147622555e-14,
+        "R_nm": 1067.0741497274635,
+        "SNR_at_1e14mbar": 0.5306746401887923,
+        "SNR_at_1e16mbar": 53.067464018879235,
+        "material": "Silicon-28 (28Si)",
+        "meissner_dark_trap": false,
+        "separation": "d >> 2R (f = 6/5)",
+        "tau_env_1e16mbar_s": 0.5306746401887924
+      },
+      "Si28_touching_2R": {
+        "Delta_C_capacity": 1.0233987830930371e-35,
+        "Gamma_bb_10mK_s1": 1.9233764563092404e-29,
+        "Gamma_gas_1e14mbar_s1": 233.77870485746627,
+        "Gamma_gas_1e16mbar_s1": 2.3377870485746626,
+        "M_amu": 9863765100380.75,
+        "M_kg": 1.6379167292947906e-14,
+        "R_nm": 1188.5329883285574,
+        "SNR_at_1e14mbar": 0.42775495766806265,
+        "SNR_at_1e16mbar": 42.775495766806266,
+        "material": "Silicon-28 (28Si)",
+        "meissner_dark_trap": false,
+        "separation": "d = 2R (f = 7/10)",
+        "tau_env_1e16mbar_s": 0.4277549576680627
+      }
+    }
+  },
+  "test3_seven_bound_audit": {
+    "Earth_geothermal_exclusion_factor": 14642.644948427196,
+    "Earth_geothermal_power_DP_W": 6.882043125760782e+17,
+    "Gran_Sasso_HPGe_exclusion_factor": 18277622.205133405,
+    "XENONnT_exclusion_factor": 10577327665.007761,
+    "non_markov_Omega_c_rad_s": 1000000.0,
+    "non_markov_keV_log10_suppression": -659809469553.2014,
+    "r_loc_tested_m": 2.05e-13,
+    "seven_bounds_table": [
+      {
+        "experiment": "Gran Sasso HPGe (Donadi+ 2021)",
+        "id": 1,
+        "markov_205fm_violation_factor": 18277622.205133405,
+        "markov_status": "NO-GO (EXCLUDED)",
+        "observable": "Spontaneous X-rays (keV)",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      },
+      {
+        "experiment": "XENONnT Underground",
+        "id": 2,
+        "markov_205fm_violation_factor": 10577327665.007761,
+        "markov_status": "NO-GO (EXCLUDED)",
+        "observable": "Electronic recoil X-rays",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      },
+      {
+        "experiment": "Earth Geothermal Budget (47 TW)",
+        "id": 3,
+        "markov_205fm_violation_factor": 14642.644948427196,
+        "markov_status": "NO-GO (EXCLUDED)",
+        "observable": "Planetary bulk heating",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      },
+      {
+        "experiment": "CMB Thermal Bath / dDP Friction",
+        "id": 4,
+        "markov_205fm_violation_factor": Infinity,
+        "markov_status": "NO-GO (T -> inf)",
+        "observable": "Asymptotic temperature T_n",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      },
+      {
+        "experiment": "Vinante+ (2020) Cryo Cantilever",
+        "id": 5,
+        "markov_205fm_violation_factor": 1000.0,
+        "markov_status": "TENSION (white)",
+        "observable": "Force noise S_F at 10 mK",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      },
+      {
+        "experiment": "Fadel+ (2023) Sapphire Cat (16 ug)",
+        "id": 6,
+        "markov_205fm_violation_factor": 0.01,
+        "markov_status": "PASS (small dx)",
+        "observable": "Acoustic coherence",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      },
+      {
+        "experiment": "LISA Pathfinder (Armano+ 2018)",
+        "id": 7,
+        "markov_205fm_violation_factor": 0.008591065292096219,
+        "markov_status": "Margin 116.4x (colored)",
+        "observable": "Accel. noise at mHz",
+        "vcwg_unitary_status": "PASS (exact 0)"
+      }
+    ]
+  },
+  "test4_bmv_entanglement_fork": {
+    "Arndt_2026_record_amu": 170000.0,
+    "BMV_certified_entangled": true,
+    "M_kg": 1.0397824196669591e-14,
+    "R_nm": 478.97466609386004,
+    "TRL_mass_gap_orders_of_magnitude": 7.566244451394152,
+    "V_Casimir_Polder_unshielded_J": 5.716950433305603e-29,
+    "V_grav_J": 6.583852762246719e-34,
+    "closest_separation_d_min_um": 10.96,
+    "d_min_unshielded_CP_1pct_um": 157.1295766110443,
+    "entanglement_visibility_at_t_pi": 0.6609424637349817,
+    "entanglement_witness_W": -0.32188492746996333,
+    "faraday_shield_1um_suppression": 1.3887943864964021e-11,
+    "ratio_V_CP_over_V_G_Faraday_shielded": 1.205930472075686e-06,
+    "ratio_V_CP_over_V_G_unshielded_NO_GO": 86832.902249696,
+    "sphere_material": "Superconducting Meissner 192Os",
+    "superposition_width_dx_um": 200.0,
+    "t_BMV_pi_dominant_s": 0.5032061306060369,
+    "t_BMV_pi_exact_4branch_s": 0.5453252486110808,
+    "t_BMV_pi_unshielded_CP_free_s": 7.21428524180734,
+    "tau_env_2spheres_1e16mbar_s": 1.3169292686881033
+  }
+}

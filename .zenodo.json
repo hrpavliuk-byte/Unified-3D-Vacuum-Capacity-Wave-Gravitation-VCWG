@@ -1,0 +1,38 @@
+{
+  "title": "Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0): Complete Monograph and 17-Engine Deterministic Verification Suite",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Pavliuk, Hryhorii",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0000-0899-3463"
+    }
+  ],
+  "description": "<p><strong>Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)</strong> is a self-contained, matrix-free, timeless, zero-&Lambda;, zero-WIMP theoretical physics monograph (64 pages, 10 chapters, 97 numbered equations, 17 high-resolution figures, 3 appendices, 33 references) accompanied by a fully deterministic <strong>17-engine isolated Python (<code>python -I</code>) computational verification suite</strong> with zero hardcoded numerical results.</p><p><strong>Core Foundations &amp; Verified Results:</strong></p><ul><li><strong>Axiomatic 3D Continuum &amp; Weak-Field Gravity (Ch. 1&ndash;2):</strong> Three primitive constants (&epsilon;<sub>0</sub>, <i>r</i><sub>0</sub> &equiv; 2&#8467;<sub><i>P</i></sub>, <i>c</i><sub>0</sub>) fix <i>G</i> and &hbar; dimensionally; timeless Baierlein&ndash;Sharp&ndash;Wheeler (BSW) 3D wave refraction, swirl <b>v</b><sub><i>d</i></sub>, and traceless shear <i>s</i><sub><i>ij</i></sub> pass Solar deflection, Cassini Shapiro, Mercury perihelion, Gravity Probe B, MICROSCOPE WEP, and PSR B1913+16 within &le; 1.14&sigma;, while proving exact Lehmann&ndash;OS2 no-go bounds against non-local exponential propagators.</li><li><strong>Strong Gravity, Closure III-SE &amp; Unitary Page Curve (Ch. 3):</strong> Eliminates singularities and inner Cauchy mass inflation via smooth inner-extremal Closure III-SE (&kappa;<sub>&minus;</sub> &equiv; 0 with simultaneous exact WEC/NEC/DEC everywhere), passes EHT shadows, 50-digit axial &ell;=2 QNMs (0.136% vs Leaver), and NICER/GW170817 neutron-star bounds, derives microscopic Bekenstein&ndash;Hawking entropy <i>S</i><sub>BH</sub> = <i>k</i><sub><i>B</i></sub><i>A</i>/(4&#8467;<sub><i>P</i></sub><sup>2</sup>) in <code>SymPy</code>, and integrates a unitary Page curve (<i>t</i><sub>Page</sub> = 0.640&thinsp;<i>t</i><sub>evap</sub>, 99.96% purified).</li><li><strong>Standard Model, Zero-Axion Strong CP, Flavor Topology, Inflation &amp; Baryogenesis (Ch. 4, 6&ndash;7):</strong> Universal coupling gives exact Plebanski&ndash;Dicke electrodynamics (<i>Z</i> &equiv; 1), 6/6 anomaly cancellation, 2-loop Higgs metastability powering critical Higgs inflation (<i>n</i><sub><i>s</i></sub> = 0.9650, <i>r</i> = 0.0035), 4D <i>SU</i>(3)<sub><i>c</i></sub> OS2 positivity and scale-free glueball <i>M</i><sub>0++</sub>/&radic;&sigma; = 2&radic;&pi;, 3D superfluid vortex/Hopfion flavor topology (CKM &le; 0.47&sigma;, PMNS 0.00&sigma;), exact zero-axion Strong CP (&theta;&#772; &equiv; 0 via OS2 floor + Hermitian 3D vortex Yukawas preserving <i>J</i><sub>CP</sub> = 3.08&times;10<sup>&minus;5</sup>; lattice &chi;<sub>top</sub><sup>1/4</sup> = 76.08 MeV), BBN <sup>7</sup>Li (+0.43&sigma;), Fermilab 2025 muon (<i>g</i>&minus;2), and electroweak sphaleron baryogenesis (&eta;<sub><i>B</i></sub> = 6.13&times;10<sup>&minus;10</sup>).</li><li><strong>Zero-&Lambda;, Zero-WIMP Cosmology, Six-Pathology Stress Audit &amp; 2025&ndash;2026 Tensions (Ch. 5&ndash;6):</strong> Conserved dual-phase neutral superfluid continuum (<i>m</i><sub>mode</sub> = 11.85 eV, <i>v</i><sub>crit</sub> = 500 km/s, &sigma;/<i>m</i> &equiv; 0) unifies SPARC RAR, KiDS-1000 (&chi;<sup>2</sup> = 0.47), Cassini tidal screening (26.4 kAU), constant <i>a</i><sub>0</sub> (+5.33&sigma; on RC100 + JADES UVLF + Planck &tau;<sub>reio</sub>), UDG cluster/group dichotomy, multi-stream Vlasov Bullet crossing, 4-cluster mergers, 6-peak Planck 2018 CMB, 0-parameter Buchert DESI DR2 (&Delta;&chi;<sup>2</sup> = &minus;15.92), local KBC <i>H</i><sub>0</sub>, cosmic-web <i>S</i><sub>8</sub>, and falsifiable Gaia DR4 wide binaries at <i>R</i><sub>scr</sub> = 30.2 kAU.</li><li><strong>Master Functional, 1-Loop WEP, Relational LPI &amp; Cryogenic Meissner BMV Test (Ch. 6, 8&ndash;9):</strong> Five exact zero-residual <code>SymPy</code> closure proofs of &Psi;<sub>VCWG</sub>[&Sigma;<sub>in</sub>, &Sigma;<sub>out</sub>], exact 1-loop Ward&ndash;Takahashi WEP (<i>m</i><sub><i>g</i></sub>/<i>m</i><sub><i>i</i></sub> &equiv; 1), 2 &rarr; 2 gravitational optical-theorem unitarity, &Delta;<i>E</i><sub>0</sub>-normalized relational LPI (&alpha;<sub>LPI</sub> = 0), local two-boundary Bell correlations (<i>S</i> = 2&radic;2), 7-bound empirical safety audit (Gran Sasso HPGe, XENONnT, LPF GKSL no-go), and Faraday-shielded superconducting Meissner <sup>192</sup>Os BMV entanglement (<i>W</i> = &minus;0.322 &lt; 0, SNR 263.4:1).</li></ul><p>All numerical outputs, figures, and cryptographic SHA-256 digests are reproducible via <code>python -I run_all_verifications.py</code>.</p>",
+  "keywords": [
+    "theoretical physics",
+    "gravitation",
+    "quantum gravity",
+    "regular black holes",
+    "Cauchy horizon stability",
+    "unitary Page curve",
+    "Baierlein-Sharp-Wheeler gravity",
+    "superfluid vacuum continuum",
+    "zero-Lambda cosmology",
+    "DESI DR2 BAO",
+    "Hubble tension KBC void",
+    "S8 cosmic shear tension",
+    "JWST high-redshift galaxies",
+    "Strong CP problem",
+    "electroweak baryogenesis",
+    "cryogenic Meissner optomechanics",
+    "BMV gravitational entanglement",
+    "reproducible computational physics"
+  ],
+  "notes": "Complete 64-page English Monograph (monograph/VCWG_v1_Monograph_EN.pdf) plus all 17 deterministic python -I verification engines, JSON datasets, high-resolution figures, LaTeX macro archive, and SHA-256 reproducibility manifest (MANIFEST_SHA256.json)."
+}

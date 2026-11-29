@@ -1,0 +1,10 @@
+# Reproducible Python dependencies for VCWG v1.0 (15-engine verification suite + monograph builder)
+# Tested under isolated Python mode (`python -I`) with:
+#   numpy==2.5.4, scipy==1.18.1, sympy==1.14.0, mpmath==1.3.0, matplotlib==3.11.2, pypdf==7.1.1
+
+numpy>=1.26.0
+scipy>=1.12.0
+sympy>=1.13.0
+mpmath>=1.3.0
+matplotlib>=3.8.0
+pypdf>=4.0.0
