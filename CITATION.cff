@@ -1,15 +1,10 @@
 cff-version: 1.2.0
 title: "Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)"
-message: "If you use this monograph, axiomatic specification, or deterministic Python verification suite, please cite it using the metadata below."
+message: "This standalone VCWG v1.0 repository is archived for historical reference. For active citations, please cite Unified Phase Dynamics (Second Edition), Concept DOI: 10.5281/zenodo.24747001."
 type: software
 version: "1.0.0"
 date-released: "2026-11-29"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24663245"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24663245"
-    description: "Permanent Zenodo Concept DOI (always resolves to the latest version)"
 repository-code: "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG"
 url: "https://hrpavliuk-byte.github.io/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG/"
 authors:
@@ -63,8 +58,7 @@ preferred-citation:
   year: 2026
   version: "1.0.0"
   license: CC-BY-4.0
-  doi: "10.5281/zenodo.24663245"
-  url: "https://doi.org/10.5281/zenodo.24663245"
+  url: "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG"
   publisher:
-    name: "Zenodo"
-  notes: "Permanent Zenodo Concept DOI (always resolves to the latest version)."
+    name: "GitHub (Archived Snapshot)"
+  notes: "Archived historical snapshot; superseded by Unified Phase Dynamics (Second Edition), Concept DOI: 10.5281/zenodo.24747001."
