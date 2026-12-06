@@ -1,13 +1,14 @@
 # Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663245.svg)](https://doi.org/10.5281/zenodo.24663245)
+> **Archived Repository:** This standalone VCWG v1.0 repository is archived for historical reference only. The former Zenodo deposit has been retired and superseded by the active Second Edition Research Treatise (**Concept DOI:** [10.5281/zenodo.24747001](https://doi.org/10.5281/zenodo.24747001)) maintained in [Unified-Phase-Dynamics-Feynman-Path-Contours](https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours).
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--0899--3463-A6CE39.svg)](https://orcid.org/0009-0000-0899-3463)
 [![Verification](https://img.shields.io/badge/Verification-17%2F17%20python%20--I%20PASS-brightgreen.svg)](MANIFEST_SHA256.json)
 [![Monograph](https://img.shields.io/badge/Monograph-64%20pp.%20PDF%20%28EN%29-1b4f72.svg)](monograph/VCWG_v1_Monograph_EN.pdf)
 
 **Author:** H. Pavliuk (Hryhorii Pavliuk, Independent Researcher, ORCID: [0009-0000-0899-3463](https://orcid.org/0009-0000-0899-3463))  
-**Permanent Zenodo Concept DOI:** [10.5281/zenodo.24663245](https://doi.org/10.5281/zenodo.24663245) (always resolves to the latest version)  
+**Active Superseding Treatise (Concept DOI):** [10.5281/zenodo.24747001](https://doi.org/10.5281/zenodo.24747001) ([Primary Repository](https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours))  
 **Web Portal (GitHub Pages):** [https://hrpavliuk-byte.github.io/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG/](https://hrpavliuk-byte.github.io/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG/)  
 **Status:** Complete 17-Engine Verified First-Principles Reconstruction + Unified Master Functional + 64-Page Monograph  
 **Primary Publication PDF:** [`monograph/VCWG_v1_Monograph_EN.pdf`](monograph/VCWG_v1_Monograph_EN.pdf) (64 pp., 10 Chapters, 97 Numbered Equations, 17 Figures, 3 Appendices, 33 References; `sha256[:16] = 9dc4f05a5da02fa5`)  
@@ -99,11 +100,10 @@ All text, equations, figures, verification datasets, and Python scripts are rele
 @book{pavliuk2026vcwg,
   author    = {Pavliuk, Hryhorii},
   title     = {Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)},
-  publisher = {Zenodo},
+  publisher = {GitHub (Archived Snapshot)},
   year      = {2026},
   version   = {1.0.0},
-  doi       = {10.5281/zenodo.24663245},
-  url       = {https://doi.org/10.5281/zenodo.24663245},
-  note      = {ORCID: 0009-0000-0899-3463. Permanent Zenodo Concept DOI. Complete 64-page monograph and 17-engine deterministic Python verification suite.}
+  url       = {https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG},
+  note      = {ORCID: 0009-0000-0899-3463. Archived historical snapshot; superseded by Unified Phase Dynamics (Second Edition), Concept DOI: 10.5281/zenodo.24747001.}
 }
 ```
