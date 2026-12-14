@@ -1,0 +1,313 @@
+{
+  "version": "VCWG v3.0 (Unified 3D Wave Formulation of UPD v2.8.3)",
+  "timestamp_utc": "2026-12-14T15:44:30+00:00",
+  "runtime_s": 141.56,
+  "pillar1_bsw_duality_and_uv": {
+    "n_light_series_O_u2": "2*u**2 + 2*u + 1",
+    "gamma_PPN_exact": 1,
+    "c_T_over_c_exact": 1.0,
+    "G_bare": 0.0,
+    "G_ind_sign_Full_SM_curved_DEC": 0.038,
+    "G_ind_sign_SM_plus_3nuR_curved_DEC": 0.521,
+    "retired_v25_BPS_scalar_cs2_range": [
+      99.98,
+      620689.3
+    ],
+    "v30_4D_Schwinger_fakeon_lambda": 1.0,
+    "v30_4D_Schwinger_fakeon_alpha": 0.0,
+    "v30_propagating_fundamental_gravitons": 0,
+    "v30_superluminal_scalar_modes": 0,
+    "PASS": true
+  },
+  "pillar2_milky_way_eilers": {
+    "Eilers_2019_observed_slope_km_s_kpc": -1.7,
+    "Eilers_2019_sys_err_km_s_kpc": 0.46,
+    "retired_v25_BEC_condensate": {
+      "DM_fitted_params": 3,
+      "slope_5_25_km_s_kpc": 0.0,
+      "slope_pull_sigma": 3.7,
+      "grid_sets_within_1sigma_R_ge_25kpc": 0,
+      "status": "RETIRED (3.7 sigma shape discrepancy)"
+    },
+    "v30_UPD_pure_QD_RAR": {
+      "DM_fitted_params": 0,
+      "baryon_mass_1e10_Msun": 7.605,
+      "slope_5_25_km_s_kpc": -1.579,
+      "slope_8_25_km_s_kpc": -1.761,
+      "pull_5_25_sigma": 0.264,
+      "pull_8_25_sigma": -0.132,
+      "max_two_sided_dev_8_25_pct": 0.93,
+      "v_grid_km_s": [
+        228.4,
+        231.0,
+        227.4,
+        221.3,
+        215.7,
+        211.1,
+        207.4,
+        204.5,
+        202.2
+      ],
+      "v_eilers_km_s": [
+        234.3,
+        229.0,
+        225.8,
+        221.6,
+        217.3,
+        213.1,
+        208.8,
+        204.6,
+        200.3
+      ],
+      "horizon_null_winding_ratio_pi2_over_45": 0.21932,
+      "horizon_S2_4pi2_SGH_entire_ratio": 0.97,
+      "status": "PASS (exact declining slope match, 0 BEC parameters)"
+    },
+    "PASS": true
+  },
+  "pillar3_real_data_cosmology": {
+    "A_s_Planck_cal": 2.0386926996239167e-09,
+    "datasets": {
+      "PantheonPlus1580_nocal_DESI_Planck": {
+        "UPD_v30_Unimodular_dS_Lock_k0": {
+          "H0": 68.348,
+          "Om_m0": 0.3018,
+          "w0": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1389.36,
+          "chi2_DESI": 12.245,
+          "chi2_Planck": 3.19,
+          "chi2_tot": 1404.796,
+          "dchi2_vs_LCDM": 0.0,
+          "dAIC_vs_LCDM": 0.0,
+          "perturbations": {
+            "sigma8": 0.8111,
+            "S8": 0.8135,
+            "sig8_Om025": 0.6012,
+            "pull_ACT_PR4_sigma": -0.04,
+            "SDSS_fs8_chi2": 4.369,
+            "A_ISW_vs_LCDM": 1.0
+          }
+        },
+        "UPD_v30_NEC_Phase_Thawing_free_lam_k1": {
+          "H0": 67.48,
+          "Om_m0": 0.3084,
+          "lambda": 0.6344,
+          "w0": -0.9391,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 1,
+          "chi2_SN": 1386.15,
+          "chi2_DESI": 10.95,
+          "chi2_Planck": 4.903,
+          "chi2_tot": 1402.003,
+          "dchi2_vs_LCDM": -2.793,
+          "dAIC_vs_LCDM": -0.793,
+          "perturbations": {
+            "sigma8": 0.799,
+            "S8": 0.8101,
+            "sig8_Om025": 0.5954,
+            "pull_ACT_PR4_sigma": -0.47,
+            "SDSS_fs8_chi2": 5.148,
+            "A_ISW_vs_LCDM": 1.0084
+          }
+        },
+        "UPD_v30_NEC_Phase_Thawing_lam090_fixed_k0": {
+          "H0": 66.574,
+          "Om_m0": 0.3157,
+          "lambda": 0.9,
+          "w0": -0.8783,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1387.239,
+          "chi2_DESI": 10.782,
+          "chi2_Planck": 6.907,
+          "chi2_tot": 1404.928,
+          "dchi2_vs_LCDM": 0.133,
+          "dAIC_vs_LCDM": 0.133,
+          "perturbations": {
+            "sigma8": 0.7867,
+            "S8": 0.807,
+            "sig8_Om025": 0.5897,
+            "pull_ACT_PR4_sigma": -0.9,
+            "SDSS_fs8_chi2": 6.214,
+            "A_ISW_vs_LCDM": 1.0158
+          }
+        },
+        "Phenom_VoidWall_Relaxation_Ext_k1": {
+          "H0": 67.506,
+          "Om_m0": 0.313,
+          "fv0": 0.7719,
+          "w0": -0.8422,
+          "NEC_obeyed": false,
+          "note": "Phenomenological phantom crossing w=-1 at z~0.42 (not derived from local NEC action)",
+          "k_DE": 1,
+          "chi2_SN": 1386.98,
+          "chi2_DESI": 9.372,
+          "chi2_Planck": 0.197,
+          "chi2_tot": 1396.549,
+          "dchi2_vs_LCDM": -8.247,
+          "dAIC_vs_LCDM": -6.247,
+          "perturbations": {
+            "sigma8": 0.8221,
+            "S8": 0.8398,
+            "sig8_Om025": 0.6149,
+            "pull_ACT_PR4_sigma": 0.99,
+            "SDSS_fs8_chi2": 3.569,
+            "A_ISW_vs_LCDM": 1.049
+          }
+        },
+        "CPL_w0waCDM_ref_k2": {
+          "H0": 67.556,
+          "w0": -0.85,
+          "wa": -0.531,
+          "chi2_tot": 1396.973,
+          "dchi2_vs_LCDM": -7.822,
+          "dAIC_vs_LCDM": -3.822
+        }
+      },
+      "DES_Dovekie1820_DESI_Planck": {
+        "UPD_v30_Unimodular_dS_Lock_k0": {
+          "H0": 68.314,
+          "Om_m0": 0.3022,
+          "w0": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1634.924,
+          "chi2_DESI": 12.533,
+          "chi2_Planck": 3.002,
+          "chi2_tot": 1650.459,
+          "dchi2_vs_LCDM": 0.0,
+          "dAIC_vs_LCDM": 0.0,
+          "perturbations": {
+            "sigma8": 0.8114,
+            "S8": 0.8144,
+            "sig8_Om025": 0.6016,
+            "pull_ACT_PR4_sigma": -0.01,
+            "SDSS_fs8_chi2": 4.356,
+            "A_ISW_vs_LCDM": 1.0
+          }
+        },
+        "UPD_v30_NEC_Phase_Thawing_free_lam_k1": {
+          "H0": 67.379,
+          "Om_m0": 0.3092,
+          "lambda": 0.6693,
+          "w0": -0.9323,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 1,
+          "chi2_SN": 1630.456,
+          "chi2_DESI": 10.88,
+          "chi2_Planck": 5.106,
+          "chi2_tot": 1646.442,
+          "dchi2_vs_LCDM": -4.017,
+          "dAIC_vs_LCDM": -2.017,
+          "perturbations": {
+            "sigma8": 0.7976,
+            "S8": 0.8098,
+            "sig8_Om025": 0.5948,
+            "pull_ACT_PR4_sigma": -0.52,
+            "SDSS_fs8_chi2": 5.252,
+            "A_ISW_vs_LCDM": 1.0103
+          }
+        },
+        "UPD_v30_NEC_Phase_Thawing_lam090_fixed_k0": {
+          "H0": 66.59,
+          "Om_m0": 0.3155,
+          "lambda": 0.9,
+          "w0": -0.8782,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1631.412,
+          "chi2_DESI": 10.644,
+          "chi2_Planck": 7.071,
+          "chi2_tot": 1649.128,
+          "dchi2_vs_LCDM": -1.331,
+          "dAIC_vs_LCDM": -1.331,
+          "perturbations": {
+            "sigma8": 0.7865,
+            "S8": 0.8066,
+            "sig8_Om025": 0.5895,
+            "pull_ACT_PR4_sigma": -0.92,
+            "SDSS_fs8_chi2": 6.232,
+            "A_ISW_vs_LCDM": 1.0174
+          }
+        },
+        "Phenom_VoidWall_Relaxation_Ext_k1": {
+          "H0": 67.473,
+          "Om_m0": 0.3133,
+          "fv0": 0.7729,
+          "w0": -0.8407,
+          "NEC_obeyed": false,
+          "note": "Phenomenological phantom crossing w=-1 at z~0.42 (not derived from local NEC action)",
+          "k_DE": 1,
+          "chi2_SN": 1629.945,
+          "chi2_DESI": 9.28,
+          "chi2_Planck": 0.217,
+          "chi2_tot": 1639.442,
+          "dchi2_vs_LCDM": -11.017,
+          "dAIC_vs_LCDM": -9.017,
+          "perturbations": {
+            "sigma8": 0.8216,
+            "S8": 0.8395,
+            "sig8_Om025": 0.6146,
+            "pull_ACT_PR4_sigma": 0.97,
+            "SDSS_fs8_chi2": 3.592,
+            "A_ISW_vs_LCDM": 1.0503
+          }
+        },
+        "CPL_w0waCDM_ref_k2": {
+          "H0": 67.417,
+          "w0": -0.82,
+          "wa": -0.645,
+          "chi2_tot": 1639.647,
+          "dchi2_vs_LCDM": -10.812,
+          "dAIC_vs_LCDM": -6.812
+        }
+      }
+    }
+  },
+  "pillars_4_to_7_monograph_sync": {
+    "pillar4_regular_BH": {
+      "retired_v25_Closure_IV": {
+        "kappa_minus_r_minus": 2.0,
+        "exterior_DEC_violated_pct": 100.0,
+        "cauchy_stability": "OPEN"
+      },
+      "v30_UPD_S4_spectral_core": {
+        "r0_dyn_lP": 2.04,
+        "closure_III_SE_kappa_minus": 0.0,
+        "smooth_Cinfty_soliton_verified": true,
+        "direct_ell2_RW_echoes_unitarity_error": "< 1e-12"
+      }
+    },
+    "pillar5_gaia_dr4_and_cassini": {
+      "R_scr_scaling": "M^(1/3)",
+      "omega_star_s_inv": 4.81e-13,
+      "gaia_dr4_diamond_chi2_dof4": 3.09,
+      "cassini_Q2_pull_sigma": -0.35
+    },
+    "pillar6_EC1_zero_graviton_QGEM": {
+      "lab_tidal_screening_S": 0.0,
+      "unshielded_8um_208Pb_t_pi_ms": 0.13,
+      "fundamental_graviton": false,
+      "mechanism": "Non-local path-contour vacuum phase entanglement (G_bare === 0)"
+    },
+    "pillar7_microphysics_and_lean4": {
+      "SU3_4D_Voronoi_Concept_DOI": "10.5281/zenodo.25141157",
+      "CAMB_3state_NO_theta_star_100": 1.04123,
+      "unified_tau_neutrino_sum_eV": 0.0609,
+      "A4_strong_CP_theta_bar": 0.0,
+      "inflation_reheating_N_star": 55.57,
+      "inflation_n_s": 0.9653,
+      "inflation_r": 0.0035,
+      "lean4_version": "4.36.0",
+      "lean4_total_theorems": 112,
+      "lean4_ALL_PASSED": true
+    }
+  },
+  "ALL_PASSED": true
+}

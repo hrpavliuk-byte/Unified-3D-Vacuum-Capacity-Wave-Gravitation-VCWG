@@ -1,11 +1,12 @@
 {
-  "title": "Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0): Complete Monograph and 17-Engine Deterministic Verification Suite",
+  "title": "Unified 3D Vacuum-Capacity Wave Formulation of Unified Phase Dynamics (VCWG v3.0): Exact ADM/BSW Projection of the 4D Feynman Path-Contour Master-Functional, Complete 11-Chapter Monograph, Real-Data Cosmological Audit & 112 Lean 4.36.0 Theorems",
   "upload_type": "publication",
   "publication_type": "book",
-  "version": "1.0.0",
-  "language": "eng",
+  "publication_date": "2026-12-14",
+  "version": "3.0.0",
   "access_right": "open",
-  "license": "CC-BY-4.0",
+  "license": "cc-by-4.0",
+  "language": "eng",
   "creators": [
     {
       "name": "Pavliuk, Hryhorii",
@@ -13,26 +14,46 @@
       "orcid": "0009-0000-0899-3463"
     }
   ],
-  "description": "<p><strong>Unified 3D Vacuum-Capacity Wave Gravitation and Continuum Framework (VCWG v1.0)</strong> is a self-contained, matrix-free, timeless, zero-&Lambda;, zero-WIMP theoretical physics monograph (64 pages, 10 chapters, 97 numbered equations, 17 high-resolution figures, 3 appendices, 33 references) accompanied by a fully deterministic <strong>17-engine isolated Python (<code>python -I</code>) computational verification suite</strong> with zero hardcoded numerical results.</p><p><strong>Core Foundations &amp; Verified Results:</strong></p><ul><li><strong>Axiomatic 3D Continuum &amp; Weak-Field Gravity (Ch. 1&ndash;2):</strong> Three primitive constants (&epsilon;<sub>0</sub>, <i>r</i><sub>0</sub> &equiv; 2&#8467;<sub><i>P</i></sub>, <i>c</i><sub>0</sub>) fix <i>G</i> and &hbar; dimensionally; timeless Baierlein&ndash;Sharp&ndash;Wheeler (BSW) 3D wave refraction, swirl <b>v</b><sub><i>d</i></sub>, and traceless shear <i>s</i><sub><i>ij</i></sub> pass Solar deflection, Cassini Shapiro, Mercury perihelion, Gravity Probe B, MICROSCOPE WEP, and PSR B1913+16 within &le; 1.14&sigma;, while proving exact Lehmann&ndash;OS2 no-go bounds against non-local exponential propagators.</li><li><strong>Strong Gravity, Closure III-SE &amp; Unitary Page Curve (Ch. 3):</strong> Eliminates singularities and inner Cauchy mass inflation via smooth inner-extremal Closure III-SE (&kappa;<sub>&minus;</sub> &equiv; 0 with simultaneous exact WEC/NEC/DEC everywhere), passes EHT shadows, 50-digit axial &ell;=2 QNMs (0.136% vs Leaver), and NICER/GW170817 neutron-star bounds, derives microscopic Bekenstein&ndash;Hawking entropy <i>S</i><sub>BH</sub> = <i>k</i><sub><i>B</i></sub><i>A</i>/(4&#8467;<sub><i>P</i></sub><sup>2</sup>) in <code>SymPy</code>, and integrates a unitary Page curve (<i>t</i><sub>Page</sub> = 0.640&thinsp;<i>t</i><sub>evap</sub>, 99.96% purified).</li><li><strong>Standard Model, Zero-Axion Strong CP, Flavor Topology, Inflation &amp; Baryogenesis (Ch. 4, 6&ndash;7):</strong> Universal coupling gives exact Plebanski&ndash;Dicke electrodynamics (<i>Z</i> &equiv; 1), 6/6 anomaly cancellation, 2-loop Higgs metastability powering critical Higgs inflation (<i>n</i><sub><i>s</i></sub> = 0.9650, <i>r</i> = 0.0035), 4D <i>SU</i>(3)<sub><i>c</i></sub> OS2 positivity and scale-free glueball <i>M</i><sub>0++</sub>/&radic;&sigma; = 2&radic;&pi;, 3D superfluid vortex/Hopfion flavor topology (CKM &le; 0.47&sigma;, PMNS 0.00&sigma;), exact zero-axion Strong CP (&theta;&#772; &equiv; 0 via OS2 floor + Hermitian 3D vortex Yukawas preserving <i>J</i><sub>CP</sub> = 3.08&times;10<sup>&minus;5</sup>; lattice &chi;<sub>top</sub><sup>1/4</sup> = 76.08 MeV), BBN <sup>7</sup>Li (+0.43&sigma;), Fermilab 2025 muon (<i>g</i>&minus;2), and electroweak sphaleron baryogenesis (&eta;<sub><i>B</i></sub> = 6.13&times;10<sup>&minus;10</sup>).</li><li><strong>Zero-&Lambda;, Zero-WIMP Cosmology, Six-Pathology Stress Audit &amp; 2025&ndash;2026 Tensions (Ch. 5&ndash;6):</strong> Conserved dual-phase neutral superfluid continuum (<i>m</i><sub>mode</sub> = 11.85 eV, <i>v</i><sub>crit</sub> = 500 km/s, &sigma;/<i>m</i> &equiv; 0) unifies SPARC RAR, KiDS-1000 (&chi;<sup>2</sup> = 0.47), Cassini tidal screening (26.4 kAU), constant <i>a</i><sub>0</sub> (+5.33&sigma; on RC100 + JADES UVLF + Planck &tau;<sub>reio</sub>), UDG cluster/group dichotomy, multi-stream Vlasov Bullet crossing, 4-cluster mergers, 6-peak Planck 2018 CMB, 0-parameter Buchert DESI DR2 (&Delta;&chi;<sup>2</sup> = &minus;15.92), local KBC <i>H</i><sub>0</sub>, cosmic-web <i>S</i><sub>8</sub>, and falsifiable Gaia DR4 wide binaries at <i>R</i><sub>scr</sub> = 30.2 kAU.</li><li><strong>Master Functional, 1-Loop WEP, Relational LPI &amp; Cryogenic Meissner BMV Test (Ch. 6, 8&ndash;9):</strong> Five exact zero-residual <code>SymPy</code> closure proofs of &Psi;<sub>VCWG</sub>[&Sigma;<sub>in</sub>, &Sigma;<sub>out</sub>], exact 1-loop Ward&ndash;Takahashi WEP (<i>m</i><sub><i>g</i></sub>/<i>m</i><sub><i>i</i></sub> &equiv; 1), 2 &rarr; 2 gravitational optical-theorem unitarity, &Delta;<i>E</i><sub>0</sub>-normalized relational LPI (&alpha;<sub>LPI</sub> = 0), local two-boundary Bell correlations (<i>S</i> = 2&radic;2), 7-bound empirical safety audit (Gran Sasso HPGe, XENONnT, LPF GKSL no-go), and Faraday-shielded superconducting Meissner <sup>192</sup>Os BMV entanglement (<i>W</i> = &minus;0.322 &lt; 0, SNR 263.4:1).</li></ul><p>All numerical outputs, figures, and cryptographic SHA-256 digests are reproducible via <code>python -I run_all_verifications.py</code>.</p>",
+  "description": "<p><strong>VCWG v3.0.0 \u2014 Unified 3D Vacuum-Capacity Wave Formulation of Unified Phase Dynamics (Synchronized with Consolidated Monograph v2.8.3 &amp; Lean 4.36.0):</strong></p><p>This open-access 56-page, 11-chapter monograph (plus 4-page synthesis letter, 26 figures at 300 DPI, 22 verification engines, and bundled <strong>Lean 4.36.0</strong> formal verification suite of <strong>112 audited theorems / 767 exact checks, 0 sorry</strong>) transplants all fundamental 4D quantum-contour postulates of the Consolidated Research Treatise <em>Unified Phase Dynamics of Feynman Path Contours</em> (<code>v2.8.3</code>, Permanent Concept DOI <a href='https://doi.org/10.5281/zenodo.24747001'>10.5281/zenodo.24747001</a>) directly into the 3D Vacuum-Capacity Wave Gravitation framework.</p><p>Under this unification, VCWG v3.0 is proven to be the exact 3D ADM/BSW wave-optical dual representation of Unified Phase Dynamics (zero contradictions), closing all four open pathologies of standalone VCWG v2.5:</p><ul><li><strong>Derived G_ind &amp; Microphysics (G_bare &equiv; 0):</strong> Newton's constant and baseline vacuum energy &epsilon;<sub>0</sub> are derived from the 4D SM one-loop supertrace A<sub>1</sub> &gt; 0 (+0.038 Full SM; +0.521 SM+3&nu;<sub>R</sub>, curved-DEC sign flip), inheriting the dual-certified 0%-MC 4D SU(3) Voronoi&ndash;Delaunay bootstrap (<a href='https://doi.org/10.5281/zenodo.25141157'>10.5281/zenodo.25141157</a>), single-&tau;<sub>q</sub> 15-observable quark/PMNS/leptogenesis unification (&Sigma;m<sub>&nu;</sub> = 0.0609 eV), exact A<sub>4</sub> Strong CP syzygy (&theta;&#772; = 0), 11-chain SO(10) No-Go, and conformal inflation (N<sub>*</sub> = 55.57, n<sub>s</sub> = 0.9653, r = 0.0035).</li><li><strong>Retirement of 3D BPS Superluminal Scalar:</strong> Replaces Lorentz-breaking z = 3 BPS (c<sub>s</sub><sup>2</sup>/c<sup>2</sup> &isin; [10<sup>2</sup>, 6.2&times;10<sup>5</sup>]) with the 4D-covariant Schwinger form-factor E(&#9633;) and Anselmi fakeon (&lambda; &equiv; 1, &alpha; &equiv; 0, c<sub>T</sub> &equiv; c, 0 superluminal scalars, 0 fundamental gravitons).</li><li><strong>Milky Way Eilers+ (2019) Closure (0 DM Particle Params):</strong> Retires the 3-parameter 6.0 eV BEC polytrope (3.7&sigma; slope failure) in favor of horizon S<sup>1</sup><sub>&beta;H</sub>/S<sup>2</sup> null-winding Q<sub>D</sub>(Z) + collisionless cosh-dust, matching Eilers et al. (2019) to <strong>0.93% max two-sided deviation</strong> and slope <strong>&minus;1.579 km/s/kpc (+0.26&sigma;)</strong> alongside Gaia DR4 tidal screening (Diamond &chi;<sup>2</sup> = 3.09) and Cassini Q<sub>2</sub> (&minus;0.35&sigma;).</li><li><strong>Calibrator-Free Real-Data Cosmology:</strong> On Pantheon+ (N = 1,580, full 33 MB cov, no SH0ES calibrators) + DES-Dovekie (N = 1,820) + DESI DR2 (13&times;13) + Planck 2018 CHW + ACT DR6/PR4 + ISW + SDSS DR16 f&sigma;<sub>8</sub>, strictly NEC-obeying unimodular phase thawing (w &ge; &minus;1) outperforms flat &Lambda;CDM by &Delta;&chi;<sup>2</sup> = &minus;2.79 (&Delta;AIC = &minus;0.79) on Pantheon+ and &Delta;&chi;<sup>2</sup> = &minus;4.02 (&Delta;AIC = &minus;2.02) on DES-Dovekie while matching ACT DR6+PR4 CMB lensing within 0.5&sigma; (&minus;0.47&sigma; / &minus;0.52&sigma;) and A<sub>ISW</sub> within 1%.</li><li><strong>Regular Black Holes &amp; EC1:</strong> Retires Closure IV (&kappa;<sub>&minus;</sub>r<sub>&minus;</sub> = 2, 100% DEC violation) in favor of the exact S<sup>4</sup> spectral core (r<sub>0</sub><sup>dyn</sup> = 2.04 l<sub>P</sub>), smooth C<sup>&infin;</sup> core soliton, Closure III-SE (&kappa;<sub>&minus;</sub> &equiv; 0), and direct l = 2 RW echoes; unshielded R = 8.0 &mu;m <sup>208</sup>Pb QGEM (t<sub>&pi;</sub> = 0.1303 ms) tests quantized emergent geometry without a fundamental graviton.</li></ul>",
   "keywords": [
-    "theoretical physics",
-    "gravitation",
-    "quantum gravity",
-    "regular black holes",
-    "Cauchy horizon stability",
-    "unitary Page curve",
-    "Baierlein-Sharp-Wheeler gravity",
-    "superfluid vacuum continuum",
-    "zero-Lambda cosmology",
-    "DESI DR2 BAO",
-    "Hubble tension KBC void",
-    "S8 cosmic shear tension",
-    "JWST high-redshift galaxies",
-    "Strong CP problem",
-    "electroweak baryogenesis",
-    "cryogenic Meissner optomechanics",
-    "BMV gravitational entanglement",
-    "reproducible computational physics"
+    "Unified Phase Dynamics",
+    "Vacuum-Capacity Wave Gravitation",
+    "VCWG v3.0",
+    "Emergent Gravity",
+    "Feynman Path Contours",
+    "Pantheon+",
+    "DES-Dovekie",
+    "DESI DR2",
+    "Gaia DR4",
+    "Eilers Milky Way",
+    "Regular Black Holes",
+    "Lean 4 Formal Verification"
   ],
-  "notes": "Complete 64-page English Monograph (monograph/VCWG_v1_Monograph_EN.pdf) plus all 17 deterministic python -I verification engines, JSON datasets, high-resolution figures, LaTeX macro archive, and SHA-256 reproducibility manifest (MANIFEST_SHA256.json)."
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24747001",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24799502",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25141157",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
 }
