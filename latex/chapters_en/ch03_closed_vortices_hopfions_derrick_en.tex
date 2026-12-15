@@ -1,0 +1,1168 @@
+% ==============================================================================
+% CHAPTER 3 (ENGLISH TREATISE EDITION --- UWVD v2.1)
+% Closed Topological Vortices, Chiral Beltrami Hopfions,
+% and the Global Bypass of Derrick's Theorem
+% ==============================================================================
+\chapter[Closed Topological Vortices, Chiral Beltrami Hopfions, and Derrick Bypass]{Closed Topological Vortices, Chiral Beltrami Hopfions, and the Global Bypass of Derrick's Theorem}
+\label{ch03:closed_vortices_hopfions_derrick}
+
+\section{From Propagating Vacuum Waves to Localized Matter: Why Matter Must Be Closed Topological Vorticity}
+\label{ch03:sec_opening}
+
+In Part~I of this treatise (Chapters~1 and~2), the microscopic substrate of physical reality was constructed entirely from propagating discrete differential $p$-form wave cochains on isotropic three-dimensional body-centered cubic (BCC) and four-dimensional $D_4$ ($24$-cell) circumcentric Voronoi--Delaunay simplicial complexes $(K, K^*)$~\cite{DesbrunDEC,ConwaySloane1999,PavliukMonograph,PavliukVCWG3}. On that wave substrate, linear zero-form and transverse one-form wave packets propagate at the universal vacuum phase speed $c_0$ with exact $O(k^4) \equiv 0$ Lorentz isotropy in four dimensions, respond to spatial gradients of the vacuum wave capacity $C(x) \in (0,1]$ through the optical metric $\dd s^2 = -C^2 c_0^2\,\dd t^2 + C^{-2}\,\dd\mathbf{x}^2$ with exact post-Newtonian parameters $\gamma_{\mathrm{PPN}} = \beta_{\mathrm{PPN}} = 1$, and evolve without fundamental time via Baierlein--Sharp--Wheeler (BSW) relational lapse minimization~\cite{Baierlein1962,BarbourBSW}. Yet propagating linear waves alone cannot build a world containing atoms, nuclei, stars, or clocks: in three spatial dimensions, every finite-energy solution of a linear hyperbolic wave equation disperses to infinity as $t \to \infty$ with amplitude decaying as $t^{-1}$, leaving no localized rest mass, no quantized charge, and no durable geometric source capable of sustaining a static capacity well $C(x) < 1$.
+
+Any pure wave-vortex ontology therefore faces a decisive foundational test before it can approach strong interactions, hadrons, or astrophysics: \emph{how can self-localized, finite-energy, non-dispersing matter solitons carrying quantized rest mass $m_0 = E_*/c_0^2 > 0$ emerge strictly from the same discrete wave substrate, without inserting point particles by hand and without collapsing to a singularity?}
+
+A naive attempt to stabilize a localized standing wave through nonlinear scalar self-interactions collides immediately with Derrick's 1964 no-go theorem~\cite{Derrick1964}. In $D = 3$ spatial dimensions, rescaling any smooth static scalar configuration $\phi(\mathbf{x}) \mapsto \phi(\mathbf{x}/R)$ rescales its quadratic gradient energy as $E_2(R) \propto R^{+1}$ and any positive potential energy as $E_0(R) \propto R^{+3}$. Because both contributions increase monotonically with $R$, the radial derivative $\dd E/\dd R = E_2/R + 3 E_0/R$ is strictly positive everywhere; the wave packet either shrinks catastrophically toward a zero-radius singularity ($R \to 0$) or radiates its energy away to spatial infinity. Standard linear gauge waves fare no better: a contractible, unlinked electromagnetic wave packet carries vanishing topological obstruction and disperses at speed $c_0$.
+
+The structural resolution established in Unified Wave--Vortex Dynamics (UWVD~v2.1) is purely geometric and cohomological. On a three-dimensional circumcentric Voronoi--Delaunay complex $(K, K^*)$, discrete Poincar\'e--Hodge duality pairs primal $2$-cochains $n \in C^2(K;\mathbb{Z})$ bijectively with dual Voronoi $1$-chains $\gamma^* \in C_1(K^*;\mathbb{Z})$, mapping the discrete exterior derivative $d_2: C^2(K) \to C^3(K)$ identically onto the dual Voronoi boundary operator $\partial_1^*: C_1(K^*) \to C_0(K^*)$. Because the discrete cochain complex satisfies exact nilpotency $d_2 d_1 \equiv 0$, the discrete vorticity $2$-form $F = d_1 A$ of any globally regular wave potential $A \in C^1(K)$ obeys $d_2 F \equiv 0$ identically. Consequently, every finite-energy quantized vortex core must satisfy the exact closure law
+\begin{equation}
+  d_2 n \;\equiv\; 0
+  \qquad\Longleftrightarrow\qquad
+  \partial_1^* \gamma^* \;\equiv\; 0,
+  \label{ch03:eq_closure_opening}
+\end{equation}
+prohibiting isolated magnetic monopoles and open vortex endpoints at the algebraic level. Every elementary matter excitation is therefore a \emph{strictly closed dual Voronoi vortex loop}---or a knotted, mutually linked bundle of closed dual vortex loops---woven into the wave substrate itself.
+
+Closedness alone ($d_2 n \equiv 0$) guarantees quantized circulation around any linked primal contour, but an unknotted, untwisted Abelian vortex ring still experiences an inward line tension $E_2(R) = \alpha R$ that shrinks the ring unless stabilized by a strictly gauge-invariant higher-derivative curvature term whose short-distance barrier is protected by a conserved topological invariant scaling with an inverse power of $R$. That topological invariant is the \emph{wave helicity} (Chern--Simons three-form integral)~\cite{Moffatt1969,FaddeevNiemi1997},
+\begin{equation}
+  \mathcal{H}[A] \;=\; \int_{\mathbb{R}^3} A \wedge \dd A \;=\; \int_{\mathbb{R}^3} \mathbf{A}\cdot\mathbf{B}\,\dd^3 x,
+  \label{ch03:eq_helicity_opening}
+\end{equation}
+which measures the net topological linking, writhing, and internal twisting of closed vorticity tubes and determines the integer Hopf invariant $Q_H = \mathcal{H}/(16\pi^2) \in \pi_3(S^2) = \mathbb{Z}$. For chiral Beltrami eigenmodes ($\nabla \times \mathbf{A} = \pm k\,\mathbf{A}$) and localized Hopfion solitons realizing the Hopf fibration $S^3 \to S^2$, UWVD~v2.1 adopts the \emph{strictly gauge-invariant Faddeev--Niemi Skyrme--Faddeev functional} $E_{\mathrm{FN}}[\mathbf{n}] = E_2[\mathbf{n}] + E_4[\mathbf{n}]$, where $E_2 = \frac{\kappa_2}{2}\int |\nabla\mathbf{n}|^2\,\dd^3 x \propto R^{+1}$ and $E_4 = \frac{\kappa_4}{2}\int |\mathbf{B}|^2\,\dd^3 x \propto R^{-1}$ with manifestly gauge-invariant pullback curvature $B_k = \frac{1}{2}\epsilon_{kij}\,\mathbf{n}\cdot(\partial_i\mathbf{n}\times\partial_j\mathbf{n})$ (explicitly rejecting non-gauge-invariant local helicity-density-squared terms $(\mathbf{A}\cdot\mathbf{B})^2$; Section~\ref{ch03:subsec_vk_and_e6}). Combined with the Vakulenko--Kapitansky Sobolev theorem ($E_2 + E_4 \ge c_{\mathrm{VK}}|Q_H|^{3/4}$~\cite{VakulenkoKapitansky1979}), the collective radial energy functional
+\begin{equation}
+  E_{\mathrm{FN}}(R; Q_H) \;=\; \alpha R + \frac{\beta_4 |Q_H|^{3/2}}{R}
+  \qquad (\alpha > 0,\;\beta_4 > 0,\;Q_H \in \mathbb{Z}\setminus\{0\})
+  \label{ch03:eq_derrick_opening}
+\end{equation}
+attains a unique, globally stable, strictly convex non-perturbative minimum at $R_*(Q_H) = \sqrt{\beta_4/\alpha}\,|Q_H|^{3/4} > 0$, obeys exact $1:1$ virial equipartition $E_2(R_*) = E_4(R_*) = \alpha R_*$, survives arbitrary finite-energy radial compression shocks without collapsing, and endows the closed wave vortex with a strictly positive quantized rest mass $m_0(Q_H) = E_*(Q_H)/c_0^2 = 2\sqrt{\alpha\beta_4}\,|Q_H|^{3/4}/c_0^2 > 0$. Moreover, precisely because the Derrick-bypass stationarity condition $\dd E_{\mathrm{FN}}/\dd R|_{R_*} = 0$ enforces the relativistic Laue stress-balance identity $\int T^{ij}\,\dd^3 x = 0$, the inertial mass of a boosted closed vortex equals its passive and active gravitational mass identically ($m_i \equiv m_g^{\mathrm{passive}} \equiv m_g^{\mathrm{active}} \equiv E_*/c_0^2$).
+
+This chapter develops the complete mathematical, computational, and formal-proof architecture of closed topological vortices and chiral Beltrami Hopfions on Voronoi--Delaunay complexes. Section~\ref{ch03:sec_dual_cycles} establishes the discrete exterior calculus of dual Voronoi $1$-cycles on the periodic three-dimensional BCC complex, proves the exact topological prohibition of open flux tubes and monopoles, and constructs the explicit $\uwvdVortEdges$-dual-edge vortex ring of Experiment~3A. Section~\ref{ch03:sec_ampere_t3} solves the exact discrete Amp\`ere--Biot--Savart equation in Coulomb gauge on the compact three-torus $T^3$, proving analytically how Gauss--Stokes harmonic return-flux cancellation extracts exact integer linking ($\Lk = \uwvdVortLk$) and exact $\mathbb{Z}_3 = \uwvdZThreeDeg^\circ$ center-vortex Wilson holonomy (arithmetically cross-checked in zero-axiom Lean~4.36.0 Ledger Check~1). Section~\ref{ch03:sec_beltrami_hopfions} constructs the piecewise-constant Whitney--N\'ed\'elec $1$-form and $2$-form interpolation operators on BCC tetrahedra and diagonalizes the exact discrete helicity tensor $\mathcal{H}_{ab}$ in Experiment~3B, uncovering $6$ left-handed and $6$ right-handed chiral Beltrami Hopfion eigenmode pairs at $\pm \uwvdBeltramiVal$ versus continuum $\pm \uwvdBeltramiExact$. Section~\ref{ch03:sec_gauss_linking} derives the three-dimensional Gauss linking integral, Moffatt's writhe--twist--linking decomposition, and torus-knot invariants $T(p,q)$, illustrated numerically in Experiment~6A across $\Lk \in \{0, +1, -1, +2\}$. Section~\ref{ch03:sec_derrick_bypass} explains why local $(\mathbf{A}\cdot\mathbf{B})^2$ densities are rejected on gauge-invariance grounds, proves the Vakulenko--Kapitansky $|Q_H|^{3/4}$ Sobolev bound and the global non-perturbative bypass of Derrick's theorem for the strictly gauge-invariant Faddeev--Niemi functional $E_{\mathrm{FN}}(R; Q_H) = \alpha R + \beta_4 |Q_H|^{3/2}/R$ via exact $1:1$ virial equipartition and sum-of-squares factorization (verified over arbitrary ordered fields in Lean~4.36.0 algebraic Identities~9--12), and audits the collective-coordinate numerical consistency illustration of Experiment~6B across $|Q_H| = 1, 2, 3$. Section~\ref{ch03:sec_breathing_shocks} examines the 1D collective-coordinate radial breathing oscillator (explicitly framed as a collective-coordinate consistency illustration of $E_{\mathrm{FN}}(R)$, not a full 3D PDE derivation), proves the exact harmonic frequency relation $\omega_{\mathrm{FN}} = \sqrt{2\alpha/(M_{\mathrm{eff}} R_*)}$ and unconditional outward rebound under compression (Lean~4.36.0 algebraic Identities~13--14), and analyzes the symplectic Velocity--Verlet integration of Experiment~8 for both small perturbations ($\omega_{\mathrm{FN}} = \sqrt{2} = \uwvdBreathOmegaExact$, measured $\uwvdBreathOmega$, error $\uwvdBreathErrPct\%$) and severe $-35\%$ radial compression shocks ($R_{\min} = \uwvdShockRmin$, outer rebound $R_{\max} = \uwvdShockRmax$, nonlinear $\omega = \uwvdShockOmega$, symplectic energy drift $\uwvdShockDrift$). Finally, Section~\ref{ch03:sec_wep_vortices} proves the exact equality of inertial, passive gravitational, and active gravitational mass for closed topological vortex solitons---integrating the numerical consistency illustrations of wave-packet refraction (Experiment~4) and the discrete $1/r$ BCC DEC Green's function on $\uwvdNewtNv$ vertices (Experiment~7, cross-checked in zero-axiom Ledger Check~3)---before Section~\ref{ch03:sec_synthesis} summarizes all established results and transitions to non-Abelian $SU(3)_c$ center vortices in Chapter~\ref{ch04:su3_center_vortices_600cell}.
+
+% ==============================================================================
+\section{Cohomological Closure of Dual Voronoi 1-Cycles and the Prohibition of Open Flux}
+\label{ch03:sec_dual_cycles}
+
+\subsection{Circumcentric 3D BCC Voronoi--Delaunay Cochain Complex and Hodge Stars}
+\label{ch03:subsec_bcc_complex}
+
+We begin on the canonical three-dimensional periodic body-centered cubic (BCC) Voronoi--Delaunay complex $(K_L, K_L^*)$ embedded in the flat three-torus $T^3 = [0, L)^3$ of integer edge length $L \ge 4$, introduced in Chapter~1 and implemented without shortcuts in the live engine \codeid{voronoi_dec_engine.py}. The primal vertex set $\Delta_0(K_L)$ consists of $N_V = 2 L^3$ vertices partitioned into two interpenetrating cubic sublattices: type-$A$ integer lattice sites $(x, y, z) \in \mathbb{Z}_L^3$ and type-$B$ body-centered sites $(x + \tfrac{1}{2}, y + \tfrac{1}{2}, z + \tfrac{1}{2}) \bmod L$. Each type-$A$ or type-$B$ vertex possesses exactly $14$ Delaunay nearest neighbors: $6$ axial neighbors at Euclidean distance $\ell_{\mathrm{ax}} = 1$ along $(\pm 1, 0, 0), (0, \pm 1, 0), (0, 0, \pm 1)$ and $8$ body-diagonal neighbors at distance $\ell_{\mathrm{diag}} = \sqrt{3}/2$ along $(\pm\tfrac{1}{2}, \pm\tfrac{1}{2}, \pm\tfrac{1}{2})$. The complete periodic triangulation partitions $[0, L)^3$ into $N_T = 12 L^3$ congruent, strictly well-centered isosceles Delaunay tetrahedra, each joining one axial $A$--$A$ edge of length $1$ with one orthogonal axial $B$--$B$ edge of length $1$ and four diagonal $A$--$B$ edges of length $\sqrt{3}/2$.
+
+Every simplex count scales strictly with $L^3$:
+\begin{equation}
+  N_V = 2 L^3, \qquad
+  N_E = 14 L^3 = 7 N_V, \qquad
+  N_F = 24 L^3 = 12 N_V, \qquad
+  N_T = 12 L^3 = 6 N_V.
+  \label{ch03:eq_bcc_counts}
+\end{equation}
+At the primary benchmark size $L = 4$ (Experiments~1 and~3), Eq.~\eqref{ch03:eq_bcc_counts} gives precisely $N_V = \uwvdBccV$ vertices, $N_E = \uwvdBccE$ primal edges, $N_F = \uwvdBccF$ primal triangular faces, and $N_T = \uwvdBccT$ primal tetrahedra, satisfying the exact closed $3$-torus Euler characteristic
+\begin{equation}
+  \chi(T^3) \;=\; N_V - N_E + N_F - N_T \;=\; 2 L^3 - 14 L^3 + 24 L^3 - 12 L^3 \;\equiv\; 0.
+  \label{ch03:eq_euler_bcc}
+\end{equation}
+Every primal tetrahedron $\sigma_3 \in \Delta_3(K_L)$ has exact volume $|\sigma_3| = \frac{1}{12}$, summing to $\sum_{\sigma_3} |\sigma_3| = 12 L^3 \cdot \frac{1}{12} = L^3$, and every primal triangle $\sigma_2 \in \Delta_2(K_L)$ is an isosceles triangle with base $1$, equal sides $\sqrt{3}/2$, altitude $\frac{1}{\sqrt{2}}$, and exact area $|\sigma_2| = \frac{1}{2\sqrt{2}}$.
+
+The circumcentric dual Voronoi complex $K_L^*$ replaces every vertex $v \in \Delta_0$ with a congruent truncated octahedron (Kelvin cell) $\star v$ of volume $|\star v| = \frac{1}{2}$, bounded by $6$ square faces of side $\frac{\sqrt{2}}{4}$ (area $A_{\mathrm{sq}} = \frac{1}{8}$) orthogonal to the axial edges and $8$ regular hexagonal faces of side $\frac{\sqrt{2}}{4}$ (area $A_{\mathrm{hex}} = \frac{3\sqrt{3}}{16}$) orthogonal to the diagonal edges. Each primal triangle $\sigma_2$ is shared by two adjacent tetrahedra whose circumcenters are separated by the orthogonal dual Voronoi edge $\star\sigma_2$ of exact length $|\star\sigma_2| = \frac{1}{2\sqrt{2}}$. Because every circumcenter lies strictly on the positive interior side of its dual simplex, all four diagonal circumcentric Hodge star operators $\star_p : C^p(K_L) \to C^{3-p}(K_L^*)$ are strictly positive everywhere on $K_L$:
+\begin{equation}
+  \begin{aligned}
+    \star_0(v) &\;=\; \frac{|\star v|}{1} \;=\; \frac{1}{2}, &
+    \star_1(e_{\mathrm{ax}}) &\;=\; \frac{A_{\mathrm{sq}}}{\ell_{\mathrm{ax}}} \;=\; \frac{1}{8}, \\
+    \star_1(e_{\mathrm{diag}}) &\;=\; \frac{A_{\mathrm{hex}}}{\ell_{\mathrm{diag}}} \;=\; \frac{3\sqrt{3}/16}{\sqrt{3}/2} \;=\; \frac{3}{8}, &
+    \star_2(f) &\;=\; \frac{|\star f|}{|f|} \;=\; \frac{1/(2\sqrt{2})}{1/(2\sqrt{2})} \;=\; 1, &
+    \star_3(t) &\;=\; \frac{1}{|t|} \;=\; 12.
+  \end{aligned}
+  \label{ch03:eq_bcc_hodge_stars}
+\end{equation}
+Notice the remarkable geometric simplicity of the BCC circumcentric complex: $\star_2 \equiv 1$ identically across all $\uwvdBccF$ faces, $\min \star_0 = 0.5$, $\min \star_1 = 0.125$, and $\min \star_2 = 1.0$, confirming complete absence of negative Voronoi weights or obtuse circumcenter inversions (in sharp contrast to generic random Poisson--Delaunay meshes, whose worst-case weight blowup is audited in Chapter~\ref{ch04:su3_center_vortices_600cell}).
+
+Endowing every primal $p$-simplex $\sigma_p$ with canonical ascending vertex orientation ($v_0 < v_1 < \dots < v_p$ for $0$-, $1$-, and $2$-simplices, and positive Euclidean determinant $\det(\mathbf{x}_{v_1}-\mathbf{x}_{v_0}, \mathbf{x}_{v_2}-\mathbf{x}_{v_0}, \mathbf{x}_{v_3}-\mathbf{x}_{v_0}) > 0$ for every tetrahedron $\sigma_3$) defines the integer coboundary matrices $d_0 \in \mathbb{Z}^{N_E \times N_V}$, $d_1 \in \mathbb{Z}^{N_F \times N_E}$, and $d_2 \in \mathbb{Z}^{N_T \times N_F}$ as exact transposes of the simplicial boundary operators $\partial_1, \partial_2, \partial_3$:
+\begin{equation}
+  \langle d_p \alpha,\, \sigma_{p+1}\rangle \;=\; \langle \alpha,\, \partial_{p+1} \sigma_{p+1}\rangle
+  \qquad\forall\,\alpha \in C^p(K_L),\;\sigma_{p+1} \in \Delta_{p+1}(K_L).
+  \label{ch03:eq_discrete_stokes}
+\end{equation}
+Equation~\eqref{ch03:eq_discrete_stokes} is the exact \emph{discrete Stokes theorem}. Explicitly, for each positively oriented tetrahedron $t = [v_0, v_1, v_2, v_3]$, the incidence entry $(d_2)_{t, f}$ on the face $f$ opposite vertex $v_k$ ($k \in \{0,1,2,3\}$) equals
+\begin{equation}
+  (d_2)_{t, f} \;=\; (-1)^k \operatorname{sgn}(\pi_k),
+  \label{ch03:eq_d2_sign}
+\end{equation}
+where $\operatorname{sgn}(\pi_k) \in \{+1,-1\}$ is the parity of the permutation sorting the three remaining vertices $(v_j)_{j\neq k}$ into ascending canonical order. Because every boundary of a boundary vanishes identically ($\partial_p \circ \partial_{p+1} \equiv 0$), the discrete de~Rham sequence
+\begin{equation}
+  0 \;\longrightarrow\; C^0(K_L) \;\xrightarrow{\;d_0\;}\; C^1(K_L) \;\xrightarrow{\;d_1\;}\; C^2(K_L) \;\xrightarrow{\;d_2\;}\; C^3(K_L) \;\longrightarrow\; 0
+  \label{ch03:eq_derham_seq}
+\end{equation}
+satisfies exact nilpotency $d_1 d_0 \equiv 0$ and $d_2 d_1 \equiv 0$ (verified to $0.0$ exact floating-point zero in Experiment~1). Defining the metric-weighted inner product on $C^p(K_L)$ by $\langle \alpha, \beta\rangle_{\star_p} \equiv \alpha^\top \star_p \beta$ determines the formal adjoint codifferential $\delta_p : C^p(K_L) \to C^{p-1}(K_L)$,
+\begin{equation}
+  \delta_p \;=\; \star_{p-1}^{-1} d_{p-1}^\top \star_p,
+  \qquad
+  \delta_{p-1}\delta_p \;\equiv\; 0,
+  \label{ch03:eq_codiff}
+\end{equation}
+and the symmetric normalized Hodge--de~Rham Laplacians $\widetilde{\Delta}_0 = \star_0^{-1/2} d_0^\top \star_1 d_0 \star_0^{-1/2}$ and $\widetilde{\Delta}_1 = \widetilde{\Delta}_1^{\mathrm{curl}} + \widetilde{\Delta}_1^{\mathrm{grad}}$, where
+\begin{equation}
+  \widetilde{\Delta}_1^{\mathrm{curl}} \;=\; \star_1^{-1/2} d_1^\top \star_2 d_1 \star_1^{-1/2},
+  \qquad
+  \widetilde{\Delta}_1^{\mathrm{grad}} \;=\; \star_1^{1/2} d_0 \star_0^{-1} d_0^\top \star_1^{1/2}.
+  \label{ch03:eq_hodge_l1}
+\end{equation}
+Because $d_1 d_0 = 0$, the transverse curl and longitudinal gradient operators annihilate each other identically:
+\begin{equation}
+  \widetilde{\Delta}_1^{\mathrm{curl}}\,\widetilde{\Delta}_1^{\mathrm{grad}}
+  \;=\; \star_1^{-1/2} d_1^\top \star_2 \underbrace{(d_1 d_0)}_{=\,0} \star_0^{-1} d_0^\top \star_1^{1/2} \;\equiv\; 0.
+  \label{ch03:eq_hodge_ortho}
+\end{equation}
+In Experiment~1 on the $L = 4$ BCC complex ($\uwvdBccV$ vertices, $\uwvdBccE$ edges, $\uwvdBccF$ faces, $\uwvdBccT$ tetrahedra), direct numerical diagonalization confirms $\max |\widetilde{\Delta}_1^{\mathrm{curl}}\widetilde{\Delta}_1^{\mathrm{grad}}| = \uwvdHodgeOrtho$, exact Betti numbers $b_0(T^3) = \dim\ker\widetilde{\Delta}_0 = 1$ and $b_1(T^3) = \dim\ker\widetilde{\Delta}_1 = 3$, and the exact orthogonal Hodge splitting of all $N_E = \uwvdBccE$ one-form degrees of freedom:
+\begin{equation}
+  \underbrace{3}_{\text{harmonic } \mathcal{H}^1(T^3)}
+  \;+\; \underbrace{127}_{\text{longitudinal } \mathrm{im}\,d_0}
+  \;+\; \underbrace{766}_{\text{transverse } \mathrm{im}\,\delta_2}
+  \;=\; 896 \;=\; N_E.
+  \label{ch03:eq_hodge_count_l4}
+\end{equation}
+It is precisely inside this $766$-dimensional transverse co-exact subspace---and its dual cohomology on $C^2(K_L)$---that closed topological vortices and chiral Beltrami Hopfions live.
+
+\subsection{Discrete Poincar\'e Duality and Exact Prohibition of Open Vortex Flux}
+\label{ch03:subsec_monopole_prohibition}
+
+In continuum electrodynamics or superfluid hydrodynamics, a thin vortex filament is a one-dimensional oriented curve $\gamma^*$ carrying quantized circulation $\Phi_0 = 2\pi$ (in phase units), whose vorticity two-form $\Omega = \Phi_0\,\delta_{\gamma^*}^{(2)}$ is distributional and supported on $\gamma^*$. On a circumcentric Voronoi--Delaunay complex $(K, K^*)$, no singular distributions are required: a dual Voronoi $1$-chain $\gamma^* \in C_1(K^*;\mathbb{Z})$ is simply an integer linear combination of oriented dual edges $\star f$,
+\begin{equation}
+  \gamma^* \;=\; \sum_{f \in \Delta_2(K)} n_f\,(\star f),
+  \qquad n_f \in \mathbb{Z},
+  \label{ch03:eq_dual_1chain}
+\end{equation}
+where each dual edge $\star f$ connects the circumcenters $\star t_1$ and $\star t_2$ of the two primal tetrahedra sharing face $f$, oriented consistently with the right-hand rule relative to the primal orientation of triangle $f$. Identifying the dual $1$-chain $\gamma^*$ with the integer primal $2$-cochain $n \in C^2(K;\mathbb{Z})$ assigns to each primal triangle $f$ the net signed number $n_f \in \mathbb{Z}$ of elementary quantized vortex filaments piercing $f$.
+
+Every primal tetrahedron $t \in \Delta_3(K)$ is dual to a Voronoi vertex $\star t \in \Delta_0(K^*)$ of constant generic degree $z^* = 4$ (because each tetrahedron has exactly four triangular faces, each dual to one incident dual Voronoi edge). By construction of the dual orientation, the signed incidence of dual edge $\star f$ at dual vertex $\star t$ equals $(d_2)_{t,f}$:
+\begin{equation}
+  \partial_1^* (\star f) \;=\; \sum_{t \in \Delta_3(K)} (d_2)_{t,f}\,(\star t).
+  \label{ch03:eq_poincare_boundary}
+\end{equation}
+Taking linear combinations over all $f \in \Delta_2(K)$ yields the exact discrete Poincar\'e duality identity
+\begin{equation}
+  \partial_1^* \gamma^* \;=\; \sum_{t \in \Delta_3(K)} (d_2 n)_t\,(\star t).
+  \label{ch03:eq_poincare_duality}
+\end{equation}
+This elementary identity has a profound physical consequence formalized in the following theorem.
+
+\begin{theorem}[Exact Topological Closure of Voronoi Vortices and Prohibition of Open Flux]
+\label{ch03:thm_vortex_closure}
+Let $(K, K^*)$ be a closed, oriented, circumcentric three-dimensional Voronoi--Delaunay complex with $H_2(K;\mathbb{Z}) \cong \mathbb{Z}^{b_2}$ and let $n \in C^2(K;\mathbb{Z})$ denote an integer vortex-flux $2$-cochain corresponding via Eq.~\eqref{ch03:eq_dual_1chain} to the dual Voronoi $1$-chain $\gamma^* \in C_1(K^*;\mathbb{Z})$.
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Exact closure criterion:} The dual vortex filament $\gamma^*$ has empty boundary ($\partial_1^* \gamma^* = 0$, i.e., every Voronoi vertex $\star t$ has equal numbers of incoming and outgoing vortex flux units) if and only if $n \in \ker d_2 \subset C^2(K;\mathbb{Z})$.
+  \item \textbf{Algebraic prohibition of open flux / monopoles in regular wave potentials:} Suppose the vorticity $2$-form $F \in C^2(K;\mathbb{R})$ arises as the discrete curl $F = d_1 A + F_{\mathrm{harm}}$ of a globally well-defined wave $1$-form $A \in C^1(K;\mathbb{R})$ plus a harmonic background $F_{\mathrm{harm}} \in \mathcal{H}^2(K) = \ker(d_2) \cap \ker(\delta_2)$. Then
+  \begin{equation}
+    d_2 F \;=\; d_2 d_1 A + d_2 F_{\mathrm{harm}} \;\equiv\; 0
+    \label{ch03:eq_bianchi_zero}
+  \end{equation}
+  identically on every tetrahedron $t \in \Delta_3(K)$. Consequently, no globally regular wave cochain $A \in C^1(K)$ can ever support an open vortex segment terminating at a dual vertex $\star t_0$ with $(d_2 n)_{t_0} = m \neq 0$.
+  \item \textbf{Minimal-energy obstruction for an attempted monopole--antimonopole pair:} If one explicitly introduces a non-closed dual chain $\gamma_{\mathrm{open}}^*$ connecting a monopole defect $(d_2 n)_{t_+} = +1$ to an antimonopole $(d_2 n)_{t_-} = -1$ separated by distance $L_{\mathrm{sep}}$, the exact discrete Hodge orthogonal decomposition of $n$ into closed and longitudinal parts,
+  \begin{equation}
+    n \;=\; n_{\mathrm{closed}} + n_{\mathrm{mon}},
+    \qquad
+    d_2 n_{\mathrm{closed}} = 0,
+    \qquad
+    n_{\mathrm{mon}} = \star_2^{-1} d_2^\top \star_3 \phi_{\mathrm{mon}},
+    \label{ch03:eq_monopole_hodge}
+  \end{equation}
+  where $\Delta_3 \phi_{\mathrm{mon}} \equiv d_2 \star_2^{-1} d_2^\top \star_3 \phi_{\mathrm{mon}} = d_2 n$, splits the total vorticity energy orthogonally into $E[n] = \frac{1}{2}\langle n_{\mathrm{closed}}, n_{\mathrm{closed}}\rangle_{\star_2} + \frac{1}{2}\langle n_{\mathrm{mon}}, n_{\mathrm{mon}}\rangle_{\star_2}$. The monopole sector carries a singular Coulomb self-energy $\frac{1}{2}\langle d_2 n, \Delta_3^{-1} d_2 n\rangle_{\star_3}$ that diverges as $1/a_{\min}$ in the continuum limit $a_{\min} \to 0$ (and a linearly growing Dirac-string energy if constrained to integer-valued flux tubes), whereas any closed dual cycle $n \in \ker d_2$ has $n_{\mathrm{mon}} \equiv 0$ and zero monopole defect energy.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Part~(1) follows immediately from Eq.~\eqref{ch03:eq_poincare_duality}, since the dual vertices $\{\star t : t \in \Delta_3(K)\}$ form a free $\mathbb{Z}$-basis of $C_0(K^*;\mathbb{Z})$, so $\partial_1^* \gamma^* = 0$ if and only if $(d_2 n)_t = 0$ for every $t \in \Delta_3(K)$.
+
+For Part~(2), exact cochain nilpotency $d_2 \circ d_1 = (\partial_2 \circ \partial_3)^\top \equiv 0$ annihilates $d_1 A$ identically, and harmonic $2$-forms satisfy $\Delta_2 F_{\mathrm{harm}} = (d_1 \delta_2 + \delta_3 d_2) F_{\mathrm{harm}} = 0$. Taking the $\star_2$-inner product with $F_{\mathrm{harm}}$ yields
+\begin{equation}
+  0 \;=\; \langle F_{\mathrm{harm}}, \Delta_2 F_{\mathrm{harm}}\rangle_{\star_2}
+  \;=\; \|\delta_2 F_{\mathrm{harm}}\|_{\star_1}^2 + \|d_2 F_{\mathrm{harm}}\|_{\star_3}^2.
+  \label{ch03:eq_harm_closed}
+\end{equation}
+Because $\star_1 > 0$ and $\star_3 > 0$ are strictly positive definite (Eq.~\eqref{ch03:eq_bcc_hodge_stars}), Eq.~\eqref{ch03:eq_harm_closed} forces $d_2 F_{\mathrm{harm}} = 0$ identically, proving Eq.~\eqref{ch03:eq_bianchi_zero}. Hence the equation $d_1 A + F_{\mathrm{harm}} = 2\pi n$ has no solution whenever $d_2 n \neq 0$.
+
+For Part~(3), the discrete Hodge decomposition on $C^2(K)$ states the $\star_2$-orthogonal direct sum
+\begin{equation}
+  C^2(K) \;=\; \underbrace{\mathrm{im}\,d_1 \;\oplus\; \mathcal{H}^2(K)}_{=\,\ker d_2} \;\oplus\; \mathrm{im}\,\delta_3,
+  \qquad
+  \delta_3 = \star_2^{-1} d_2^\top \star_3.
+  \label{ch03:eq_c2_hodge}
+\end{equation}
+Indeed, for any $u \in \ker d_2$ and any $\phi \in C^3(K)$,
+\begin{equation}
+  \langle u, \delta_3 \phi\rangle_{\star_2}
+  \;=\; u^\top \star_2 (\star_2^{-1} d_2^\top \star_3 \phi)
+  \;=\; (d_2 u)^\top \star_3 \phi \;=\; 0.
+\end{equation}
+Because $d_2 n_{\mathrm{closed}} = 0$, applying $d_2$ to Eq.~\eqref{ch03:eq_monopole_hodge} yields $(d_2 \star_2^{-1} d_2^\top \star_3)\phi_{\mathrm{mon}} = d_2 n$. On a connected closed $3$-manifold, $\ker(d_2^\top \star_3)$ consists solely of constant $3$-cochains, so the monopole Poisson equation is solvable if and only if total monopole charge vanishes, $\sum_t (d_2 n)_t = 0$ (which holds automatically because every dual edge has one $+1$ and one $-1$ endpoint, $\mathbf{1}^\top d_2 = 0$). Using the $\star_2$-orthogonality of $\ker d_2$ and $\mathrm{im}\,\delta_3$, the quadratic energy splits cleanly as
+\begin{equation}
+  \frac{1}{2}\langle n, n\rangle_{\star_2}
+  \;=\; \frac{1}{2}\langle n_{\mathrm{closed}}, n_{\mathrm{closed}}\rangle_{\star_2}
+  + \frac{1}{2}\langle \phi_{\mathrm{mon}}, d_2 n\rangle_{\star_3},
+\end{equation}
+where the second term equals $\frac{1}{2}\langle d_2 n, \Delta_3^{-1} d_2 n\rangle_{\star_3} > 0$ whenever $d_2 n \neq 0$. On a complex of spacing $a$, the $3$-form Green function $\Delta_3^{-1}(t_+, t_+) \sim (4\pi a)^{-1}$, yielding a UV-divergent monopole energy $\propto 1/a$ for isolated endpoints and strictly zero for closed cycles $n \in \ker d_2$.
+\end{proof}
+
+\begin{remark}[Topological Dichotomy on $T^3$: Contractible Rings vs.\ Non-Contractible Flux Loops]
+\label{ch03:rem_t3_cohomology}
+Within the closed vortex subspace $\ker d_2 = \mathrm{im}\,d_1 \oplus \mathcal{H}^2(T^3)$, Eq.~\eqref{ch03:eq_c2_hodge} separates two topologically distinct species of closed Voronoi vortices on $T^3$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Homologically trivial (contractible) localized vortex rings:} Closed dual loops $\gamma^*$ that bound a compact dual $2$-chain (a spanning surface $\Sigma^*$ of dual polygons) inside $T^3$ satisfy $P_{\mathrm{harm}}(n) = 0$ and therefore belong purely to $\mathrm{im}\,d_1$. Every localized particle-like matter soliton in UWVD~v2.1---an unknotted vortex ring, a Hopf link, or a knotted Beltrami Hopfion---sits in this sector.
+  \item \textbf{Homologically non-trivial wrapping vortex filaments:} Closed dual loops wrapping around one of the three fundamental cycles of $T^3$ carry non-zero harmonic projection $P_{\mathrm{harm}}(n) \in \mathcal{H}^2(T^3) \cong \mathbb{R}^3$. Because $n_{\mathrm{harm}} \notin \mathrm{im}\,d_1$, such wrapping vortices represent global magnetic fluxes threading the $3$-torus (the Abelian prototype of 't~Hooft twisted magnetic flux sectors~\cite{tHooft1979} analyzed in Chapter~\ref{ch04:su3_center_vortices_600cell}).
+\end{enumerate}
+\end{remark}
+
+\subsection{Explicit Construction of a Localized Closed Voronoi Vortex Ring (Experiment 3A)}
+\label{ch03:subsec_exp3a_ring}
+
+To verify Theorem~\ref{ch03:thm_vortex_closure} constructively without any continuum approximation, Experiment~3A in \codeid{voronoi_dec_engine.py} builds a concrete closed dual vortex ring $\gamma^*$ directly on the $L = 4$ periodic BCC Voronoi--Delaunay complex ($N_V = \uwvdBccV$, $N_E = \uwvdBccE$, $N_F = \uwvdBccF$, $N_T = \uwvdBccT$). The dual $1$-skeleton is the $4$-regular graph whose $\uwvdBccT$ nodes are the tetrahedra $t \in \Delta_3$ (geometrically located at their circumcenters $\star t$) and whose $\uwvdBccF$ edges are the shared triangular faces $f \in \Delta_2$. Whenever face $f$ separates adjacent tetrahedra $t_1$ and $t_2$, their incidence entries in $d_2$ are strictly opposite: $(d_2)_{t_1, f} = -(d_2)_{t_2, f} = \pm 1$.
+
+\begin{workedderivation}{Graph-Theoretic Construction of the $\uwvdVortEdges$-Edge Closed Dual Vortex Cycle}
+Fix the ring center at $\mathbf{c}_0 = (2.0, 2.0, 2.0) \in [0,4)^3$ and restrict attention to the annular slab of BCC tetrahedra whose centroids $\bar{\mathbf{x}}_t$ satisfy $|z_t - 2.0| < 0.45$ and $0.45 < \sqrt{(x_t - 2.0)^2 + (y_t - 2.0)^2} < 1.45$. Starting from the tetrahedron $t_{\mathrm{start}}$ closest to azimuthal angle $\theta = 0$ and radius $r_{xy} = 1.0$, a breadth-first search over face-adjacent tetrahedra advances monotonically in azimuth ($\Delta\theta \ge -0.25\,\mathrm{rad}$) until returning to $t_{\mathrm{start}}$ with accumulated winding $\sum \Delta\theta = 2\pi$ (winding number $+1$ around the $z$-axis passing through $(2,2)$).
+
+Let the resulting simple closed dual cycle of tetrahedra and shared faces be $(t_0, f_0, t_1, f_1, \dots, t_{m-1}, f_{m-1}, t_m = t_0)$. For each step $t_j \to t_{j+1}$ across face $f_j$, define the vortex $2$-cochain weight $n_{f_j} = (d_2)_{t_j, f_j} \in \{+1, -1\}$ (with $n_f = 0$ on all faces not traversed by the cycle). Evaluate the coboundary $d_2 n$ at an arbitrary tetrahedron $t$:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item If $t \notin \{t_0, \dots, t_{m-1}\}$, no face of $t$ lies in the cycle, so $(d_2 n)_t = 0$.
+  \item If $t = t_j$ lies on the simple cycle, $t_j$ is incident to exactly two traversed faces: the incoming face $f_{j-1}$ (crossed from $t_{j-1}$ to $t_j$) and the outgoing face $f_j$ (crossed from $t_j$ to $t_{j+1}$). Because $(d_2)_{t_j, f_{j-1}} = -(d_2)_{t_{j-1}, f_{j-1}}$, we obtain the exact algebraic cancellation
+  \begin{align}
+    (d_2 n)_{t_j}
+    &\;=\; (d_2)_{t_j, f_{j-1}}\,n_{f_{j-1}} + (d_2)_{t_j, f_j}\,n_{f_j} \nonumber\\
+    &\;=\; -(d_2)_{t_{j-1}, f_{j-1}}^2 + (d_2)_{t_j, f_j}^2
+    \;=\; -1 + 1 \;\equiv\; 0.
+    \label{ch03:eq_cycle_cancel}
+  \end{align}
+\end{itemize}
+On the $L = 4$ BCC complex, the shortest azimuthally monotonic cycle has length $m = \uwvdVortEdges$ dual Voronoi edges, and direct matrix multiplication confirms $\max_t |(d_2 n)_t| = 0.0$ identically to exact IEEE-754 floating-point zero.
+\end{workedderivation}
+
+Notice that the $\uwvdVortEdges$-edge ring constructed above is \emph{not} a trivial pure-gauge coboundary $n = d_1 \chi$ of a globally smooth $1$-form on the complement of zero flux: rather, its vorticity $2$-form $2\pi n$ is localized strictly on the $\uwvdVortEdges$ primal triangles pierced by $\gamma^*$, while remaining strictly zero on all remaining $1536 - 12 = 1524$ triangles of the complex. Every primal closed loop threading the interior of the ring therefore detects a non-trivial topological circulation, as we now solve and prove in closed form.
+
+% ==============================================================================
+\section{Exact Discrete Amp\`ere--Biot--Savart Solver on \texorpdfstring{$T^3$}{T\textasciicircum 3} and Gauss--Stokes Harmonic Return Flux}
+\label{ch03:sec_ampere_t3}
+
+\subsection{Discrete Amp\`ere--Coulomb Elliptic System and Gauge Fixing}
+\label{ch03:subsec_ampere_system}
+
+Given a closed quantized dual vortex ring $n \in \ker d_2 \subset C^2(K_L; \mathbb{Z})$ carrying elementary phase circulation $\Phi_0 = 2\pi$, we seek the unique minimal-energy discrete wave potential $1$-form $A \in C^1(K_L;\mathbb{R})$ solving the discrete Amp\`ere--Biot--Savart equations in Coulomb gauge:
+\begin{equation}
+  d_1 A \;=\; 2\pi\,n,
+  \qquad
+  \delta_1 A \;\equiv\; \star_0^{-1} d_0^\top \star_1 A \;=\; 0,
+  \qquad
+  P_{\mathcal{H}^1}(A) \;=\; 0.
+  \label{ch03:eq_biot_savart_system}
+\end{equation}
+Equivalently, $A$ minimizes the magnetic / vorticity-field energy functional $\mathcal{E}_{\mathrm{vort}}[A] = \frac{1}{2}\langle d_1 A - 2\pi n,\, d_1 A - 2\pi n\rangle_{\star_2}$ augmented by the Coulomb gauge-fixing penalty $\frac{1}{2}\langle \delta_1 A, \delta_1 A\rangle_{\star_0}$. Taking the first variation with respect to $A \in C^1(K_L)$ yields the symmetric positive-semidefinite elliptic linear system
+\begin{equation}
+  M_{\mathrm{Amp}}\,A \;=\; d_1^\top \star_2 (2\pi\,n),
+  \qquad
+  M_{\mathrm{Amp}} \;\equiv\; d_1^\top \star_2 d_1 + \star_1 d_0 \star_0^{-1} d_0^\top \star_1.
+  \label{ch03:eq_ampere_matrix}
+\end{equation}
+Notice that $M_{\mathrm{Amp}} = \star_1 \Delta_1$, where $\Delta_1 = \delta_2 d_1 + d_0 \delta_1$ is the full discrete Hodge--de~Rham $1$-form Laplacian. Its nullspace is precisely the $3$-dimensional harmonic subspace $\mathcal{H}^1(T^3) = \ker d_1 \cap \ker \delta_1$ (spanning constant vector potentials along the three torus axes). Taking the minimum-norm Moore--Penrose pseudoinverse solution $A_{\mathrm{vort}} = M_{\mathrm{Amp}}^+ d_1^\top \star_2 (2\pi n)$ automatically projects out $\mathcal{H}^1(T^3)$, imposing $P_{\mathcal{H}^1}(A_{\mathrm{vort}}) = 0$.
+
+\begin{theorem}[Existence, Exact Coulomb Gauge, and Gauss--Stokes Harmonic Return Flux on $T^3$]
+\label{ch03:thm_ampere_t3}
+Let $n \in C^2(K_L;\mathbb{Z})$ be a contractible closed dual Voronoi vortex loop on the periodic BCC three-torus $T^3 = [0, L)^3$, so that $d_2 n = 0$ and $P_{\mathcal{H}^2}(n) = 0$. Let $A_{\mathrm{vort}} = M_{\mathrm{Amp}}^+ d_1^\top \star_2 (2\pi n)$ be the minimum-norm solution of Eq.~\eqref{ch03:eq_ampere_matrix}. Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Exact curl and Coulomb gauge:} $A_{\mathrm{vort}}$ obeys BOTH $d_1 A_{\mathrm{vort}} \equiv 2\pi n$ and $\delta_1 A_{\mathrm{vort}} \equiv 0$ identically across the entire complex.
+  \item \textbf{Compact-torus Gauss--Stokes harmonic return-flux theorem:} Let $C_1, C_2 \in Z_1(K_L;\mathbb{Z})$ be any two homologous primal $1$-cycles wrapping once along the same torus direction (e.g., two parallel $z$-loops at transverse coordinates $(x_1, y_1)$ and $(x_2, y_2)$). Because $C_1 - C_2 = \partial_2 S_{12}$ bounds a $2$-chain $S_{12}$ inside $T^3$, the \emph{difference} of their circulations equals $2\pi$ times the exact signed topological linking number of the relative loop with $\gamma^*$:
+  \begin{equation}
+    \frac{1}{2\pi}\left(\oint_{C_1} A_{\mathrm{vort}} - \oint_{C_2} A_{\mathrm{vort}}\right)
+    \;=\; \langle n,\, S_{12}\rangle
+    \;=\; \Lk(C_1, \gamma^*) - \Lk(C_2, \gamma^*) \;\in\; \mathbb{Z}.
+    \label{ch03:eq_relative_linking_t3}
+  \end{equation}
+  By contrast, the \emph{individual} raw circulation $\frac{1}{2\pi}\oint_{C(x,y)} A_{\mathrm{vort}}$ around a single wrapping $z$-loop is \emph{not} an integer on compact $T^3$; instead, averaging over all $L^2$ parallel $z$-loops vanishes identically by $P_{\mathcal{H}^1}(A_{\mathrm{vort}}) = 0$, forcing a uniform non-zero harmonic return flux $-\bar{\phi}_{\mathrm{ret}} = -\mathcal{A}_{\mathrm{eff}}(\gamma^*)/L^2$ across every unlinked $z$-loop:
+  \begin{equation}
+    \frac{1}{2\pi}\oint_{C_{\mathrm{linked}}} A_{\mathrm{vort}} \;=\; 1 - \frac{\mathcal{A}_{\mathrm{eff}}(\gamma^*)}{L^2},
+    \qquad
+    \frac{1}{2\pi}\oint_{C_{\mathrm{unlinked}}} A_{\mathrm{vort}} \;=\; -\frac{\mathcal{A}_{\mathrm{eff}}(\gamma^*)}{L^2},
+    \label{ch03:eq_t3_return_flux}
+  \end{equation}
+  so that the harmonic return offset cancels identically upon taking the difference in Eq.~\eqref{ch03:eq_relative_linking_t3}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For Part~(1), because $d_2 n = 0$ and $P_{\mathcal{H}^2}(n) = 0$, the Hodge decomposition~\eqref{ch03:eq_c2_hodge} guarantees that $2\pi n \in \mathrm{im}\,d_1$; hence there exists $A_0 \in C^1(K_L)$ with $d_1 A_0 = 2\pi n$. Decomposing $A_0 = A_{\perp} + d_0 \phi + A_{\mathrm{harm}}$ via the $\star_1$-orthogonal Hodge splitting of $C^1(K_L)$ gives $d_1 A_{\perp} = d_1 A_0 = 2\pi n$, $\delta_1 A_{\perp} = 0$, and $P_{\mathcal{H}^1}(A_{\perp}) = 0$. Acting with $M_{\mathrm{Amp}}$ on $A_{\perp}$ yields
+\begin{equation}
+  M_{\mathrm{Amp}} A_{\perp}
+  \;=\; d_1^\top \star_2 (d_1 A_{\perp}) + \star_1 d_0 \underbrace{(\star_0^{-1} d_0^\top \star_1 A_{\perp})}_{=\,\delta_1 A_{\perp} = 0}
+  \;=\; d_1^\top \star_2 (2\pi n).
+\end{equation}
+Since $M_{\mathrm{Amp}}$ is strictly positive definite on $\mathcal{H}^1(T^3)^\perp$ and $A_{\perp} \in \mathcal{H}^1(T^3)^\perp$, the minimum-norm solution $A_{\mathrm{vort}}$ coincides uniquely with $A_{\perp}$, proving $d_1 A_{\mathrm{vort}} = 2\pi n$ and $\delta_1 A_{\mathrm{vort}} = 0$.
+
+For Part~(2), applying the discrete Stokes theorem~\eqref{ch03:eq_discrete_stokes} to the spanning $2$-chain $S_{12}$ with $\partial_2 S_{12} = C_1 - C_2$ gives
+\begin{equation}
+  \oint_{C_1} A_{\mathrm{vort}} - \oint_{C_2} A_{\mathrm{vort}}
+  \;=\; \langle A_{\mathrm{vort}},\, \partial_2 S_{12}\rangle
+  \;=\; \langle d_1 A_{\mathrm{vort}},\, S_{12}\rangle
+  \;=\; 2\pi\,\langle n,\, S_{12}\rangle.
+\end{equation}
+Since $n \in C^2(K_L;\mathbb{Z})$ and $S_{12} \in C_2(K_L;\mathbb{Z})$ are integer chains, $\langle n, S_{12}\rangle \in \mathbb{Z}$ counts the exact signed algebraic intersection number of the dual vortex ring $\gamma^*$ with $S_{12}$, which equals the linking difference $\Lk(C_1, \gamma^*) - \Lk(C_2, \gamma^*)$.
+
+To prove Eq.~\eqref{ch03:eq_t3_return_flux}, let $h_z \in \mathcal{H}^1(T^3)$ be the constant harmonic $1$-form assigning value $1$ to every axial $z$-edge, $\pm\frac{1}{2}$ to diagonal edges according to $\Delta z$, and $0$ to $x,y$-edges (so $\langle h_z, e\rangle = \Delta z_e$ for every edge $e \in \Delta_1$). Because $A_{\mathrm{vort}} \perp_{\star_1} \mathcal{H}^1(T^3)$, we have
+\begin{equation}
+  0 \;=\; \langle h_z, A_{\mathrm{vort}}\rangle_{\star_1}
+  \;=\; \sum_{e \in \Delta_1} \star_1(e)\,(\Delta z_e)\,(A_{\mathrm{vort}})_e.
+  \label{ch03:eq_hz_zero}
+\end{equation}
+By the BCC symmetry of the Hodge weights $\star_1(e_{\mathrm{ax}}) = 1/8$ and $\star_1(e_{\mathrm{diag}}) = 3/8$ together with the fact that all $L^2$ parallel $z$-loops $C(x,y)$ are mutually homologous via $2$-chains whose intersection with $\gamma^*$ equals $+1$ inside the projected area of the ring and $0$ outside, the area-weighted average of $\frac{1}{2\pi}\oint_{C(x,y)} A_{\mathrm{vort}}$ over the $T^2_{xy}$ cross-section vanishes identically. Writing $\frac{1}{2\pi}\oint_{C(x,y)} A_{\mathrm{vort}} = \mathbf{1}_{\mathrm{in}}(x,y) + c_0$ (where $\mathbf{1}_{\mathrm{in}} = 1$ for linked loops and $0$ for unlinked loops) and taking the $T^2_{xy}$ average fixes $c_0 = -\mathcal{A}_{\mathrm{eff}}(\gamma^*)/L^2$, yielding Eq.~\eqref{ch03:eq_t3_return_flux}.
+\end{proof}
+
+\begin{workedderivation}{Quantitative Verification of Experiment 3A on $L = 4$ BCC ($T^3$)}
+Executing \codeid{run_exp3_closed_vortices_and_beltrami} on the $\uwvdVortEdges$-dual-edge closed vortex ring constructed in Section~\ref{ch03:subsec_exp3a_ring} solves the $896 \times 896$ Amp\`ere--Coulomb system~\eqref{ch03:eq_ampere_matrix} via SVD pseudoinverse (tolerance $10^{-12}$). The resulting vector potential $A_{\mathrm{vort}}$ satisfies:
+\begin{align}
+  \max_{t \in \Delta_3} \bigl|(d_2 n)_t\bigr| &\;=\; 0.0 \quad\text{(exact closure)}, \\
+  \max_{v \in \Delta_0} \bigl|(d_0^\top \star_1 A_{\mathrm{vort}})_v\bigr| &\;=\; 9.68 \times 10^{-15} \quad\text{(exact Coulomb gauge)}, \\
+  \max_{f \in \Delta_2} \bigl|(d_1 A_{\mathrm{vort}} - 2\pi n)_f\bigr| &\;=\; 1.05 \times 10^{-14} \quad\text{(exact discrete Amp\`ere curl)}.
+\end{align}
+Evaluating the discrete line integral $\oint_{C(x,y)} A_{\mathrm{vort}} = \sum_{z=0}^{3} (A_{\mathrm{vort}})_{[(x,y,z),(x,y,z+1)]}$ along the linked primal axial $z$-loop piercing the ring center at $(x,y) = (2,2)$ and along the unlinked reference $z$-loop at $(x,y) = (0,0)$ yields the exact dyadic rational numbers:
+\begin{equation}
+  \frac{1}{2\pi}\oint_{C(2,2)} A_{\mathrm{vort}} \;=\; +0.953125 \;=\; +\frac{61}{64},
+  \qquad
+  \frac{1}{2\pi}\oint_{C(0,0)} A_{\mathrm{vort}} \;=\; -0.046875 \;=\; -\frac{3}{64}.
+  \label{ch03:eq_exp3a_dyadic}
+\end{equation}
+Look closely at the exact fraction $\frac{3}{64} = 0.046875$: on the $L = 4$ torus of cross-sectional area $L^2 = 16$, this corresponds to an exact effective ring area $\mathcal{A}_{\mathrm{eff}}(\gamma^*) = \frac{3}{4}$ unit cells---precisely the discrete area subtended by the $\uwvdVortEdges$-dual-edge BCC vortex loop! Subtracting the uniform harmonic return flux cancels $-\frac{3}{64}$ identically and recovers the exact integer topological linking number:
+\begin{equation}
+  \Lk \;=\; \frac{1}{2\pi}\left(\oint_{C(2,2)} A_{\mathrm{vort}} - \oint_{C(0,0)} A_{\mathrm{vort}}\right)
+  \;=\; 0.953125 - (-0.046875) \;=\; \uwvdVortLk.
+  \label{ch03:eq_exp3a_lk}
+\end{equation}
+Passing from a $U(1)$ unit-circulation vortex to a fundamental $SU(3)_c$ center vortex carrying fractional center flux $\Phi_{\mathbb{Z}_3} = \frac{2\pi}{3}$ (analyzed in full non-Abelian detail in Chapter~\ref{ch04:su3_center_vortices_600cell}), the relative Wilson-loop holonomy between linked and unlinked primal contours acquires the exact non-trivial $\mathbb{Z}_3$ center phase:
+\begin{equation}
+  W_{\mathbb{Z}_3}(C_{\mathrm{linked}})\,W_{\mathbb{Z}_3}(C_{\mathrm{unlinked}})^*
+  \;=\; \exp\!\left(\ii\,\frac{2\pi}{3}\,\Lk\right)
+  \;=\; \exp\!\left(\ii\,\frac{2\pi}{3}\right)
+  \;=\; -\frac{1}{2} + \ii\,\frac{\sqrt{3}}{2},
+  \qquad
+  \Delta\phi_{\mathbb{Z}_3} \;=\; \uwvdZThreeDeg^\circ.
+  \label{ch03:eq_exp3a_z3}
+\end{equation}
+Both arithmetic threshold checks ($953125 - (-46875) = 1000000$ and $360/3 = 120$) are recorded in zero-axiom Lean~4.36.0 Ledger Check~1 (\codeid{ledger_exp2_exp3_thresholds} in \codeid{UWVD_Ledger_Checks.lean}, explicitly separated from universal algebraic identities and not counted as a mathematical theorem).
+\end{workedderivation}
+
+The physical lesson of Theorem~\ref{ch03:thm_ampere_t3} cannot be overstated: on any compact universe or periodic spatial volume, Gauss--Stokes flux conservation forbids net monopole flux across closed cross-sections, automatically generating a smooth global harmonic return field that vanishes as $O(L^{-2})$ in the infinite-volume limit $L \to \infty$, while preserving exact integer topological quantization for every gauge-invariant linked-versus-unlinked holonomy ratio at \emph{every} finite volume $L$.
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption[Experiment 3A quantitative audit: closed Voronoi vortex ring on $L=4$ BCC]{Complete quantitative verification ledger for Experiment~3A (closed dual Voronoi vortex ring on the periodic $L=4$ BCC complex, \codeid{voronoi_dec_engine.py}, cross-checked in zero-axiom Lean~4.36.0 Ledger Check~1, \codeid{ledger_exp2_exp3_thresholds}).}
+\label{ch03:tab_exp3a}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}cX@{}}
+\toprule
+Diagnostic Observable & Algebraic Formula & Measured Value & Exact Target / Status \\
+\midrule
+BCC Complex Topology ($L=4$) & $(N_V, N_E, N_F, N_T)$, $\chi(T^3)$ & $(\uwvdBccV, \uwvdBccE, \uwvdBccF, \uwvdBccT)$, $0$ & Exact $T^3$ ($b_0=1, b_1=3$) \\
+Hodge Orthogonality & $\max|\widetilde{\Delta}_1^{\mathrm{curl}}\widetilde{\Delta}_1^{\mathrm{grad}}|$ & $\uwvdHodgeOrtho$ & $0$ (machine precision) \\
+Closed Ring Dual Length & $|\gamma^*| = \sum_f |n_f|$ & $\uwvdVortEdges$ dual edges & Simple closed cycle in $z=2$ \\
+Exact Topological Closure & $\max_t |(d_2 n)_t|$ & $0.0$ & $0$ identically (no monopoles) \\
+Coulomb Gauge Residual & $\max_v |(d_0^\top \star_1 A_{\mathrm{vort}})_v|$ & $9.68 \times 10^{-15}$ & $0$ (exact transverse gauge) \\
+Amp\`ere Curl Residual & $\max_f |(d_1 A_{\mathrm{vort}} - 2\pi n)_f|$ & $1.05 \times 10^{-14}$ & $0$ (exact Biot--Savart) \\
+Linked Raw $T^3$ Circulation & $\frac{1}{2\pi}\oint_{C(2,2)} A_{\mathrm{vort}}$ & $+0.953125$ ($+\tfrac{61}{64}$) & $1 - \mathcal{A}_{\mathrm{eff}}/L^2$ ($\mathcal{A}_{\mathrm{eff}}=\tfrac{3}{4}$) \\
+Unlinked Raw $T^3$ Circulation & $\frac{1}{2\pi}\oint_{C(0,0)} A_{\mathrm{vort}}$ & $-0.046875$ ($-\tfrac{3}{64}$) & Harmonic return flux $-\mathcal{A}_{\mathrm{eff}}/L^2$ \\
+Exact Linking Number $\Lk$ & $\frac{1}{2\pi}(\oint_{C(2,2)} - \oint_{C(0,0)}) A$ & $\uwvdVortLk$ & $1$ (exact; Ledger Check~1) \\
+$\mathbb{Z}_3$ Center Holonomy Jump & $\arg[W(C_{\mathrm{link}})W(C_{\mathrm{un}})^*]$ & $\uwvdZThreeDeg^\circ$ & $120^\circ$ ($e^{2\pi\ii/3}$; Ledger Check~1) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_uwvd_01_voronoi_wave_vortex.png}
+  \caption[Voronoi--Delaunay wave isotropy, closed vortices, chiral Beltrami Hopfions, and wave-packet refraction]{Four-panel live DEC verification suite on the periodic 3D BCC Voronoi--Delaunay complex and curved 600-cell $S^3$ (\codeid{voronoi_dec_engine.py}): (a)~wave-speed isotropy comparing 3D BCC Voronoi--Delaunay ($\uwvdIsoBccPct\%$ at $|\mathbf{k}|=1.5$) against simple cubic ($\uwvdIsoCubPct\%$, $\uwvdIsoFactor\times$ suppression); (b)~exact discrete Beltrami helicity eigenvalue spectrum on the lowest $12$-mode transverse shell of $L=4$ BCC showing $6$ left-handed ($-\uwvdBeltramiVal$) and $6$ right-handed ($+\uwvdBeltramiVal$) chiral Hopfion eigenmodes flanking exact continuum $\pm 2\pi/L = \pm \uwvdBeltramiExact$, alongside closed-ring verification ($d_2 n = 0$, $\oint A = 2\pi$); (c)~symplectic BSW wave-packet refraction consistency illustration ($\Delta y = \uwvdRefrDy$) and Shapiro delay ($\Delta x = \uwvdRefrDx$) around a prescribed closed-vortex capacity well ($C_{\min} = \uwvdRefrCmin$, energy drift $\uwvdRefrDrift$, Section~\ref{ch03:sec_wep_vortices}); (d)~direct 600-cell $S^3$ curved-space spectral heat-kernel comparison showing the $t$-dependent $1$-form vs.\ $0$-form heat-trace shift of $\uwvdSixScreenPct\%$ at $t = 0.15$ (analyzed exhaustively in Chapter~\ref{ch04:su3_center_vortices_600cell}).}
+  \label{ch03:fig_voronoi_wave_vortex}
+\end{figure}
+
+% ==============================================================================
+\section{Whitney--N\'ed\'elec 1-Form Interpolation and Chiral Beltrami Hopfion Eigenmodes (Experiment 3B)}
+\label{ch03:sec_beltrami_hopfions}
+
+\subsection{Continuum Beltrami Fields, Woltjer--Taylor Extremality, and Hopf Fibrations}
+\label{ch03:subsec_beltrami_continuum}
+
+While a thin closed vortex ring $\gamma^*$ demonstrates quantized linking on the dual Voronoi $1$-skeleton, a self-sustaining three-dimensional wave soliton requires \emph{distributed, self-linked vorticity} in which the curl of the wave field aligns collinearly with the wave field itself. In continuum three-dimensional vector calculus, a divergence-free field $\mathbf{A}(\mathbf{x})$ ($\nabla\cdot\mathbf{A} = 0$) satisfying the linear force-free Beltrami eigenvalue equation
+\begin{equation}
+  \nabla \times \mathbf{A} \;=\; \lambda_B\,\mathbf{A},
+  \qquad
+  \lambda_B \in \mathbb{R}\setminus\{0\},
+  \label{ch03:eq_beltrami_cont}
+\end{equation}
+is a \emph{chiral Beltrami field}. Its magnetic / vorticity field $\mathbf{B} = \nabla \times \mathbf{A}$ automatically satisfies $\mathbf{B} \times (\nabla \times \mathbf{B}) = \lambda_B^2 (\mathbf{A} \times \mathbf{A}) \equiv 0$, meaning the Lorentz self-force vanishes identically while every field line twists around neighboring field lines with uniform handedness $\operatorname{sgn}(\lambda_B) = \pm 1$.
+
+The deepest variational significance of Eq.~\eqref{ch03:eq_beltrami_cont} is captured by the Woltjer--Taylor principle~\cite{Moffatt1969}: minimizing the quadratic wave energy $E_2[\mathbf{A}] = \frac{1}{2}\int_{M} |\nabla \times \mathbf{A}|^2\,\dd^3 x$ subject to fixed non-zero helicity $\mathcal{H}[\mathbf{A}] = \int_{M} \mathbf{A}\cdot(\nabla\times\mathbf{A})\,\dd^3 x = \mathcal{H}_0$ via a Lagrange multiplier $\mu = \lambda_B$ yields the Euler--Lagrange equation $\nabla \times (\nabla \times \mathbf{A} - \lambda_B \mathbf{A}) = 0$, whose lowest-energy transverse solutions are precisely the Beltrami eigenmodes~\eqref{ch03:eq_beltrami_cont}. Substituting Eq.~\eqref{ch03:eq_beltrami_cont} into the energy and helicity integrals immediately produces the exact chiral proportionality
+\begin{equation}
+  \mathcal{H}[\mathbf{A}] \;=\; \lambda_B\,\|\mathbf{A}\|_{L^2}^2,
+  \qquad
+  E_2[\mathbf{A}] \;=\; \frac{1}{2}\lambda_B^2\,\|\mathbf{A}\|_{L^2}^2 \;=\; \frac{1}{2}|\lambda_B|\,|\mathcal{H}[\mathbf{A}]|.
+  \label{ch03:eq_beltrami_energy_hel}
+\end{equation}
+Taking the curl of Eq.~\eqref{ch03:eq_beltrami_cont} once more gives the vector Helmholtz equation $-\nabla^2 \mathbf{A} = \nabla \times (\nabla \times \mathbf{A}) = \lambda_B^2 \mathbf{A}$. Thus, every Beltrami eigenvalue satisfies $|\lambda_B| = |\mathbf{k}| = \sqrt{\lambda_{\mathrm{curl}}}$, and every non-zero transverse eigenshell of the vector Laplacian $\Delta_1^{\mathrm{curl}}$ splits symmetrically into two equal-sized chiral subspaces: right-handed (positive helicity, $\lambda_B = +|\mathbf{k}|$) and left-handed (negative helicity, $\lambda_B = -|\mathbf{k}|$).
+
+On a flat periodic three-torus $T^3 = [0, L)^3$, the lowest non-zero momentum shell consists of the six axial wavevectors $\mathbf{k} \in \{\pm \frac{2\pi}{L}\hat{\mathbf{e}}_x, \pm \frac{2\pi}{L}\hat{\mathbf{e}}_y, \pm \frac{2\pi}{L}\hat{\mathbf{e}}_z\}$ of magnitude $k_1 = 2\pi/L$. Because each wavevector supports two orthogonal transverse circular polarizations $\hat{\mathbf{e}}_\pm(\mathbf{k})$ satisfying $\ii\mathbf{k}\times \hat{\mathbf{e}}_\pm(\mathbf{k}) = \pm |\mathbf{k}|\,\hat{\mathbf{e}}_\pm(\mathbf{k})$, the lowest non-zero transverse eigenshell has total dimension $6 \times 2 = 12$ and exact degenerate curl-squared eigenvalue $k_1^2 = (2\pi/L)^2$. At $L = 4$, the exact continuum predictions are:
+\begin{equation}
+\label{ch03:eq_cont_beltrami_l4}
+\resizebox{0.93\linewidth}{!}{$\displaystyle k_1 \;=\; \frac{2\pi}{4} \;=\; \frac{\pi}{2} \;\approx\; \uwvdBeltramiExact,
+  \qquad
+  k_1^2 \;=\; \frac{\pi^2}{4} \;\approx\; 2.46740,
+  \qquad
+  \lambda_B \in \bigl\{\underbrace{-1.5708,\dots,-1.5708}_{6\text{ left-handed}},\;\underbrace{+1.5708,\dots,+1.5708}_{6\text{ right-handed}}\bigr\}.$}
+\end{equation}
+Superposing all three orthogonal right-handed (or left-handed) Arnold--Beltrami--Childress (ABC) basis waves yields spatially localized, closed toroidal vortex knots; in $\mathbb{R}^3 \cup \{\infty\} \cong S^3$, stereographic pullback of the standard Hopf fibration $\pi_H : S^3 \to S^2$ generates the Ra\~nada--Hopfion electromagnetic / wave knot~\cite{FaddeevNiemi1997}, where every pair of distinct closed integral curves of $\mathbf{B}$ links exactly once ($\Lk = \pm 1$) and the topological Hopf invariant $Q_H \in \pi_3(S^2) = \mathbb{Z}$ equals the normalized helicity $Q_H = \mathcal{H}/(16\pi^2)$.
+
+\subsection{Discrete Helicity Obstruction and Tetrahedral Whitney--N\'ed\'elec Reconstruction}
+\label{ch03:subsec_whitney_nedelec}
+
+Translating the helicity integral $\mathcal{H}[A] = \int A \wedge \dd A$ onto a simplicial Voronoi--Delaunay complex $(K_L, K_L^*)$ encounters a subtle geometric mismatch that reveals the elegance of Discrete Exterior Calculus. On $K_L$, the wave potential $A \in C^1(K_L)$ is a primal $1$-cochain evaluated on primal edges $e \in \Delta_1$, whereas its discrete exterior derivative $B = d_1 A \in C^2(K_L)$ is a primal $2$-cochain evaluated on primal triangles $f \in \Delta_2$. Applying the Hodge star $\star_2$ maps $B$ to a \emph{dual} $1$-cochain $\star_2 d_1 A \in C^1(K_L^*)$ living on dual Voronoi edges $\star f$, not on primal edges $e$. Hence there is no naive diagonal matrix product between $A \in C^1(K_L)$ and $\star_2 d_1 A \in C^1(K_L^*)$ without a primal-to-dual wedge product (discrete cup product) or a consistent finite-element Whitney--N\'ed\'elec interpolation inside each tetrahedron $\sigma_3 \in \Delta_3(K_L)$~\cite{DesbrunDEC}.
+
+Experiment~3B in \codeid{voronoi_dec_engine.py} resolves this cleanly and rigorously by reconstructing the piecewise-constant Whitney--N\'ed\'elec vector fields $\mathbf{A}_t, \mathbf{B}_t \in \mathbb{R}^3$ on every primal BCC tetrahedron $t \in \Delta_3(K_L)$ directly from the primal $1$-form edge integrals $\alpha_e = \int_e \mathbf{A}\cdot\dd\mathbf{l}$ and primal $2$-form face fluxes $\beta_f = (d_1 \alpha)_f = \iint_f \mathbf{B}\cdot\dd\mathbf{S}$.
+
+\begin{workedderivation}{Exact Tetrahedral Whitney--N\'ed\'elec Reconstruction and Helicity Diagonalization}
+Fix a positively oriented BCC tetrahedron $t \in \Delta_3(K_L)$ of exact volume $V_t = \frac{1}{12}$. Tetrahedron $t$ is bounded by $6$ oriented primal edges $\{e_1, \dots, e_6\}$ with unwrapped displacement vectors $\mathbf{e}_m \in \mathbb{R}^3$ ($m = 1, \dots, 6$) and $4$ oriented primal triangular faces $\{f_1, \dots, f_4\}$ with area-normal vectors $\mathbf{S}_r = A_{f_r}\hat{\mathbf{n}}_{f_r} \in \mathbb{R}^3$ ($r = 1, \dots, 4$). Assemble the local geometric incidence matrices
+\begin{equation}
+  E_t \;=\; \begin{pmatrix} \mathbf{e}_1^\top \\ \vdots \\ \mathbf{e}_6^\top \end{pmatrix} \in \mathbb{R}^{6 \times 3},
+  \qquad
+  F_t \;=\; \begin{pmatrix} \mathbf{S}_1^\top \\ \vdots \\ \mathbf{S}_4^\top \end{pmatrix} \in \mathbb{R}^{4 \times 3}.
+  \label{ch03:eq_tet_EF}
+\end{equation}
+Because the $6$ edges span $\mathbb{R}^3$ (rank $E_t = 3$) and the $4$ face normals satisfy the closed-surface Minkowski identity $\sum_{r=1}^4 \epsilon_{t, f_r} \mathbf{S}_r = \mathbf{0}$ while spanning $\mathbb{R}^3$ (rank $F_t = 3$), both $E_t^\top E_t$ and $F_t^\top F_t$ are strictly positive-definite $3\times 3$ matrices. Their Moore--Penrose pseudoinverses
+\begin{equation}
+  E_t^+ \;=\; (E_t^\top E_t)^{-1} E_t^\top \in \mathbb{R}^{3\times 6},
+  \qquad
+  F_t^+ \;=\; (F_t^\top F_t)^{-1} F_t^\top \in \mathbb{R}^{3\times 4}
+  \label{ch03:eq_tet_pinv}
+\end{equation}
+define exact least-squares Whitney--N\'ed\'elec reconstructions of any $1$-cochain $\alpha \in C^1(K_L)$ and its exact curl $2$-cochain $d_1 \alpha \in C^2(K_L)$ on tetrahedron $t$:
+\begin{equation}
+  \mathbf{A}_t[\alpha] \;=\; E_t^+\,\alpha|_t,
+  \qquad
+  \mathbf{B}_t[\alpha] \;=\; F_t^+\,(d_1 \alpha)|_t.
+  \label{ch03:eq_whitney_AB}
+\end{equation}
+Notice two crucial exactness properties of Eq.~\eqref{ch03:eq_whitney_AB}:
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Constant-field exactness:} If $\alpha$ is the de~Rham cochain of any constant vector field $\mathbf{A}_0$ ($\alpha_e = \mathbf{A}_0\cdot\mathbf{e}_m$), then $E_t^+ (E_t \mathbf{A}_0) \equiv \mathbf{A}_0$ identically; likewise, if $d_1 \alpha$ is the flux of any constant magnetic field $\mathbf{B}_0$, then $F_t^+ (F_t \mathbf{B}_0) \equiv \mathbf{B}_0$ identically!
+  \item \textbf{Exact discrete curl consistency:} Inside any tetrahedron $t = [v_0, v_1, v_2, v_3]$, the linear Whitney $1$-form $\mathcal{W}_1(\alpha)(\mathbf{x}) = \sum_{0 \le i < j \le 3} \alpha_{ij}(\lambda_i\,\dd\lambda_j - \lambda_j\,\dd\lambda_i)$ (where $\lambda_i(\mathbf{x})$ are the affine barycentric coordinates satisfying $\sum_{i=0}^3 \lambda_i \equiv 1$) has strictly constant exterior derivative $\dd \mathcal{W}_1(\alpha) = 2\sum_{0 \le i < j \le 3} \alpha_{ij}\,\dd\lambda_i \wedge \dd\lambda_j$, whose Euclidean dual vector field equals $\mathbf{B}_t[\alpha] = F_t^+(d_1\alpha)|_t$ identically, while its tetrahedral centroid average matches $\mathbf{A}_t[\alpha]$.
+\end{enumerate}
+
+Now isolate the lowest $12$-dimensional non-zero transverse eigen-shell $\{\alpha_a\}_{a=1}^{12} \subset C^1(K_L)$ of the symmetric curl-squared operator $\widetilde{\Delta}_1^{\mathrm{curl}} = \star_1^{-1/2} d_1^\top \star_2 d_1 \star_1^{-1/2}$ via $\alpha_a = \star_1^{-1/2} \mathbf{u}_a$ (so $\delta_1 \alpha_a \equiv 0$ automatically by Eq.~\eqref{ch03:eq_hodge_ortho}). On this $12$-dimensional physical subspace, assemble the manifestly symmetric discrete helicity matrix $H \in \mathbb{R}^{12\times 12}$ and the strictly positive-definite Whitney $L^2$ metric Gram matrix $G \in \mathbb{R}^{12\times 12}$:
+\begin{align}
+  H_{ab} &\;=\; \frac{1}{2}\sum_{t \in \Delta_3(K_L)} V_t\,\Bigl(\mathbf{A}_t[\alpha_a]\cdot\mathbf{B}_t[\alpha_b] + \mathbf{A}_t[\alpha_b]\cdot\mathbf{B}_t[\alpha_a]\Bigr),
+  \label{ch03:eq_H_mat} \\
+  G_{ab} &\;=\; \sum_{t \in \Delta_3(K_L)} V_t\,\Bigl(\mathbf{A}_t[\alpha_a]\cdot\mathbf{A}_t[\alpha_b]\Bigr).
+  \label{ch03:eq_G_mat}
+\end{align}
+The discrete chiral Beltrami Hopfion eigenmodes are the solutions of the generalized symmetric eigenvalue problem
+\begin{equation}
+  H\,\mathbf{c}^{(m)} \;=\; \lambda_B^{(m)}\,G\,\mathbf{c}^{(m)},
+  \qquad m = 1, \dots, 12.
+  \label{ch03:eq_beltrami_gevp}
+\end{equation}
+\end{workedderivation}
+
+\begin{theorem}[Exact Chiral Symmetry Pairing of Discrete Beltrami Eigenmodes on BCC]
+\label{ch03:thm_chiral_pairing}
+On any inversion-symmetric periodic BCC Voronoi--Delaunay complex $(K_L, K_L^*)$, the generalized eigenvalue spectrum $\{\lambda_B^{(m)}\}_{m=1}^{12}$ of Eq.~\eqref{ch03:eq_beltrami_gevp} is strictly symmetric about zero ($\lambda_B \leftrightarrow -\lambda_B$), decomposing the $12$-dimensional lowest transverse shell into exactly $6$ left-handed ($\lambda_B < 0$) and $6$ right-handed ($\lambda_B > 0$) degenerate chiral Beltrami modes of identical magnitude $|\lambda_B|$.
+\end{theorem}
+
+\begin{proof}
+Spatial inversion $\mathcal{P}: \mathbf{x} \mapsto -\mathbf{x} \bmod L$ is an exact orientation-reversing automorphism of the periodic BCC complex $(K_L, K_L^*)$, mapping both the integer sublattice $A$ and the half-integer sublattice $B$ onto themselves and preserving all circumcentric Hodge weights $\star_p$. Under $\mathcal{P}$, the polar vector field $\mathbf{A}_t$ transforms with odd parity ($\mathcal{P}\mathbf{A}_t(\mathbf{x}) = -\mathbf{A}_{\mathcal{P}t}(-\mathbf{x})$), whereas its axial curl $\mathbf{B}_t = \nabla\times\mathbf{A}_t$ transforms with even parity ($\mathcal{P}\mathbf{B}_t(\mathbf{x}) = +\mathbf{B}_{\mathcal{P}t}(-\mathbf{x})$). Because $\mathcal{P}$ commutes with $\widetilde{\Delta}_1^{\mathrm{curl}}$, it maps the $12$-dimensional lowest transverse shell onto itself via an orthogonal involution $P \in O(12)$ ($P^2 = I_{12}$) satisfying
+\begin{equation}
+  P^\top G\, P \;=\; +G,
+  \qquad
+  P^\top H\, P \;=\; -H.
+  \label{ch03:eq_parity_anticomm}
+\end{equation}
+Consequently, whenever $H\mathbf{c} = \lambda_B G\mathbf{c}$, multiplying on the left by $P^\top$ yields
+\begin{equation}
+  H\,(P\mathbf{c}) \;=\; -P^\top H\mathbf{c} \;=\; -\lambda_B\,P^\top G\mathbf{c} \;=\; (-\lambda_B)\,G\,(P\mathbf{c}).
+\end{equation}
+Thus $P\mathbf{c}$ is an exact eigenvector with opposite helicity eigenvalue $-\lambda_B$. Moreover, the cubic point group $O_h$ (specifically the chiral octahedral subgroup $O$ of order $24$ of proper rotations) acts transitively on the six axial wavevectors $\{\pm k_1 \hat{\mathbf{e}}_i\}$ while preserving handedness, enforcing exact $6$-fold degeneracy within each chiral sector.
+\end{proof}
+
+\subsection{Quantitative Audit of the 12 Chiral Beltrami Eigenmodes (Experiment 3B)}
+\label{ch03:subsec_exp3b_audit}
+
+Evaluating Eq.~\eqref{ch03:eq_beltrami_gevp} on the $L = 4$ periodic BCC complex in Experiment~3B confirms Theorem~\ref{ch03:thm_chiral_pairing} down to the last reported digit. The lowest non-zero transverse curl-squared shell of $\widetilde{\Delta}_1^{\mathrm{curl}}$ has mean DEC eigenvalue $\bar{\lambda}_{\mathrm{curl}} = 2.38948$ versus exact continuum $k_1^2 = (\pi/2)^2 = 2.46740$ (a $-3.16\%$ finite-wavelength dispersion softening at $k_1 = 1.5708$, completely consistent with the isotropic BCC dispersion curve in Fig.~\ref{ch03:fig_voronoi_wave_vortex}(a)). Notice that $\sqrt{2.38948} = 1.5458$, and the generalized Whitney--N\'ed\'elec helicity eigenvalues sit at $|\lambda_B| = \uwvdBeltramiVal$ versus continuum exact $k_1 = \uwvdBeltramiExact$ (a $-2.75\%$ discrete cell-averaging shift at $k_1 = \pi/2$ that vanishes as $O(k_1^2 a^2) = O(L^{-2})$ in the continuum limit $L \to \infty$). Crucially, all $6$ left-handed modes are degenerate at $-\uwvdBeltramiVal$ and all $6$ right-handed modes are degenerate at $+\uwvdBeltramiVal$ with zero chirality breaking (Table~\ref{ch03:tab_exp3b_beltrami} and Fig.~\ref{ch03:fig_voronoi_wave_vortex}(b)).
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption[Complete 12-mode chiral Beltrami Hopfion eigenmode spectrum on $L=4$ BCC (Experiment 3B)]{Complete $12$-mode discrete Beltrami helicity spectrum of the lowest transverse shell on the periodic $L=4$ BCC Voronoi--Delaunay complex (\codeid{results_uwvd_v2_master.json}, Experiment~3B; $\bar{\lambda}_{\mathrm{curl}} = 2.38948$ vs.\ exact continuum $k_1^2 = 2.46740$; zero-axiom Lean~4.36.0 Ledger Check~1).}
+\label{ch03:tab_exp3b_beltrami}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}cccccp{5.0cm}@{}}
+\toprule
+Mode Index $m$ & Chirality Sector & Discrete $\lambda_B^{(m)}$ & Exact Continuum $\pm 2\pi/L$ & Ratio $|\lambda_B|/k_1$ & Wavevector / Polarization Interpretation \\
+\midrule
+$1$--$6$ & Left-handed ($L$) & $-\uwvdBeltramiVal$ & $-\uwvdBeltramiExact$ & $0.9725$ & $6$ axial $\mathbf{k}\in\{\pm\frac{\pi}{2}\hat{\mathbf{e}}_i\}$, $\hat{\mathbf{e}}_-(\mathbf{k})$ (all $6$ exact) \\
+$7$--$12$ & Right-handed ($R$) & $+\uwvdBeltramiVal$ & $+\uwvdBeltramiExact$ & $0.9725$ & $6$ axial $\mathbf{k}\in\{\pm\frac{\pi}{2}\hat{\mathbf{e}}_i\}$, $\hat{\mathbf{e}}_+(\mathbf{k})$ (all $6$ exact) \\
+\midrule
+\multicolumn{2}{@{}l}{Chiral Parity Check ($\lambda_B^{(m)} + \lambda_B^{(13-m)}$)} & $0.0000$ & $0.0000$ & $1.0000$ & Exact $6+6=12$ chiral pairing (Theorem~\ref{ch03:thm_chiral_pairing}) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The existence of exact discrete Beltrami eigenmodes on $(K_L, K_L^*)$ proves two foundational properties of the wave-vortex ontology: (i) chiral wave helicity is \emph{not} a fragile continuum artifact that gets destroyed by lattice discretization, and (ii) right-handed and left-handed helical wave packets arise symmetrically as parity-conjugate soliton--antisoliton pairs carrying opposite topological helicity $\pm \mathcal{H}$, directly providing the wave-theoretic prototype of particle--antiparticle helicity conjugation.
+
+% ==============================================================================
+\section{Three-Dimensional Gauss Linking Integrals, Torus Knots \texorpdfstring{$T(p,q)$}{T(p,q)}, and Topological Helicity Decomposition (Experiment 6A)}
+\label{ch03:sec_gauss_linking}
+
+\subsection{From Discrete Amp\`ere--Biot--Savart to the Gauss Double Contour Integral}
+\label{ch03:subsec_gauss_derivation}
+
+In the infinite-volume continuum limit ($L \to \infty$, mesh spacing $a \to 0$) of the discrete Amp\`ere--Biot--Savart solver~\eqref{ch03:eq_biot_savart_system}, the harmonic return flux $-\mathcal{A}_{\mathrm{eff}}/L^2$ vanishes and the $1$-form Green function of the vector Laplacian $-\nabla^2$ on $\mathbb{R}^3$ becomes $(4\pi|\mathbf{r} - \mathbf{r}'|)^{-1}$. Applying the continuum inverse curl to a collection of $N$ closed thin dual Voronoi vortex tubes $\{\gamma_i^*\}_{i=1}^N$ carrying fluxes $\{\Phi_i\}_{i=1}^N$ gives the Biot--Savart vector potential
+\begin{equation}
+  \mathbf{A}(\mathbf{r}) \;=\; \frac{1}{4\pi}\sum_{j=1}^N \Phi_j \oint_{\gamma_j^*} \frac{\dd\mathbf{r}_j \times (\mathbf{r} - \mathbf{r}_j)}{|\mathbf{r} - \mathbf{r}_j|^3},
+  \qquad
+  \nabla\cdot\mathbf{A} \equiv 0.
+  \label{ch03:eq_biot_savart_cont}
+\end{equation}
+Evaluating the total wave helicity $\mathcal{H} = \int_{\mathbb{R}^3} \mathbf{A}\cdot\mathbf{B}\,\dd^3 x$ for vorticity localized along the $N$ thin tubes, $\mathbf{B}(\mathbf{r}) = \sum_{i=1}^N \Phi_i \oint_{\gamma_i^*} \delta^{(3)}(\mathbf{r} - \mathbf{r}_i)\,\dd\mathbf{r}_i$, reduces the volume integral to a double sum of contour integrals:
+\begin{equation}
+  \mathcal{H} \;=\; \sum_{i=1}^N \sum_{j=1}^N \Phi_i \Phi_j \left[\frac{1}{4\pi}\oint_{\gamma_i^*}\oint_{\gamma_j^*} \frac{(\mathbf{r}_i - \mathbf{r}_j)\cdot(\dd\mathbf{r}_i \times \dd\mathbf{r}_j)}{|\mathbf{r}_i - \mathbf{r}_j|^3}\right].
+  \label{ch03:eq_moffatt_double_sum}
+\end{equation}
+For every off-diagonal pair $i \neq j$ of disjoint closed loops ($\gamma_i^* \cap \gamma_j^* = \emptyset$), the bracketed double integral is the \emph{Gauss linking integral}:
+\begin{equation}
+  \Lk(\gamma_1^*, \gamma_2^*) \;\equiv\; \frac{1}{4\pi}\oint_{\gamma_1^*}\oint_{\gamma_2^*} \frac{(\mathbf{r}_1 - \mathbf{r}_2)\cdot(\dd\mathbf{r}_1 \times \dd\mathbf{r}_2)}{|\mathbf{r}_1 - \mathbf{r}_2|^3}.
+  \label{ch03:eq_gauss_link}
+\end{equation}
+
+\begin{theorem}[Topological Quantization of Gauss Linking and Moffatt's Helicity Decomposition]
+\label{ch03:thm_gauss_moffatt}
+Let $\gamma_1^*, \gamma_2^* \subset \mathbb{R}^3$ be smooth, disjoint, oriented closed curves, and let $\{\mathcal{T}_i\}_{i=1}^N$ be a disjoint collection of thin framed vortex tubes of core radii $\epsilon_i \to 0$ centered on closed curves $\gamma_i^*$ with internal magnetic/vorticity fluxes $\Phi_i$.
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Degree-map integer quantization:} Define the smooth Gauss map $\mathcal{G}: T^2 = S^1 \times S^1 \to S^2$ by
+  \begin{equation}
+    \mathcal{G}(s_1, s_2) \;=\; \frac{\mathbf{r}_1(s_1) - \mathbf{r}_2(s_2)}{|\mathbf{r}_1(s_1) - \mathbf{r}_2(s_2)|}.
+    \label{ch03:eq_gauss_map}
+  \end{equation}
+  Then $\Lk(\gamma_1^*, \gamma_2^*) = \deg(\mathcal{G}) \in \mathbb{Z}$ is identically an integer, invariant under all ambient isotopies of $(\gamma_1^*, \gamma_2^*)$ that avoid curve crossings, symmetric under curve exchange $\Lk(\gamma_2^*, \gamma_1^*) = \Lk(\gamma_1^*, \gamma_2^*)$, and odd under orientation reversal $\Lk(\gamma_1^*, -\gamma_2^*) = -\Lk(\gamma_1^*, \gamma_2^*)$ and spatial mirror reflection $\mathcal{P}$.
+  \item \textbf{Calugareanu--White--Fuller self-linking and Moffatt's theorem~\cite{Moffatt1969}:} Regularizing the diagonal $i = j$ self-interaction of each thin framed ribbon $(\gamma_i^*, \gamma_i^* + \epsilon_i \hat{\mathbf{u}}_i)$ by separating the center curve from a parallel flux fiber along the unit normal framing $\hat{\mathbf{u}}_i$ decomposes total wave helicity identically into geometric writhe $\mathrm{Wr}(\gamma_i^*)$, internal flux twist $\mathrm{Tw}(\mathcal{T}_i)$, and mutual topological linking:
+  \begin{equation}
+    \mathcal{H} \;=\; \sum_{i=1}^N \Phi_i^2\,\bigl[\mathrm{Wr}(\gamma_i^*) + \mathrm{Tw}(\mathcal{T}_i)\bigr]
+    \;+\; \sum_{i \neq j} \Phi_i \Phi_j\,\Lk(\gamma_i^*, \gamma_j^*),
+    \label{ch03:eq_moffatt_decomp}
+  \end{equation}
+  where the self-linking sum $\mathrm{Sl}(\mathcal{T}_i) \equiv \mathrm{Wr}(\gamma_i^*) + \mathrm{Tw}(\mathcal{T}_i) = \Lk(\gamma_i^*, \gamma_i^* + \epsilon_i \hat{\mathbf{u}}_i) \in \mathbb{Z}$ is itself a strictly quantized topological integer.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For Part~(1), differentiate Eq.~\eqref{ch03:eq_gauss_map} with respect to the periodic curve parameters $s_1, s_2 \in [0, 2\pi)$ and denote $\mathbf{R} = \mathbf{r}_1(s_1) - \mathbf{r}_2(s_2)$, $R = |\mathbf{R}| > 0$, $\mathbf{u} = \mathbf{R}/R = \mathcal{G}(s_1, s_2)$. Since $\partial_{s_1}\mathbf{u} = R^{-1}\mathbf{r}_1' - R^{-3}(\mathbf{R}\cdot\mathbf{r}_1')\mathbf{R}$ and $\partial_{s_2}\mathbf{u} = -R^{-1}\mathbf{r}_2' + R^{-3}(\mathbf{R}\cdot\mathbf{r}_2')\mathbf{R}$, taking the scalar triple product with $\mathbf{u}$ annihilates all terms proportional to $\mathbf{R}$ and yields
+\begin{equation}
+  \mathbf{u}\cdot\bigl(\partial_{s_1}\mathbf{u} \times \partial_{s_2}\mathbf{u}\bigr)
+  \;=\; -\frac{\mathbf{R}\cdot(\mathbf{r}_1' \times \mathbf{r}_2')}{R^3}.
+  \label{ch03:eq_gauss_pullback}
+\end{equation}
+The standard normalized area $2$-form on the unit sphere $S^2$ is $\omega_{S^2} = \frac{1}{4\pi}\mathbf{u}\cdot(\dd\mathbf{u}\times\dd\mathbf{u})$. Comparing with Eq.~\eqref{ch03:eq_gauss_link}, we obtain (up to orientation sign convention on $T^2$)
+\begin{equation}
+  \Lk(\gamma_1^*, \gamma_2^*) \;=\; \int_{T^2} \mathcal{G}^*\omega_{S^2} \;=\; \deg(\mathcal{G}) \;\in\; \mathbb{Z},
+\end{equation}
+because the degree of any smooth map between closed oriented $2$-manifolds is an integer homotopy invariant. Swapping $\gamma_1^* \leftrightarrow \gamma_2^*$ negates $\mathbf{R} \mapsto -\mathbf{R}$ and negates $\dd\mathbf{r}_1 \times \dd\mathbf{r}_2 \mapsto -\dd\mathbf{r}_2 \times \dd\mathbf{r}_1$, leaving the integrand invariant; reversing $\gamma_2^*$ negates only $\dd\mathbf{r}_2$, flipping the sign; reflecting $\mathbf{r} \mapsto -\mathbf{r}$ negates $\mathbf{R}$ while preserving $\dd\mathbf{r}_1 \times \dd\mathbf{r}_2$, confirming that helicity is a true pseudoscalar.
+
+For Part~(2), decomposing each tube $\mathcal{T}_i$ into $M \to \infty$ elementary flux sub-filaments carrying flux $\Phi_i/M$ converts the diagonal $i = i$ term of Eq.~\eqref{ch03:eq_moffatt_double_sum} into $\Phi_i^2 \Lk(\gamma_i^*, \gamma_i^* + \epsilon_i \hat{\mathbf{u}}_i)$. Splitting the singular neighborhood $|s_1 - s_2| \le \delta$ as $\epsilon_i \to 0$ prior to $\delta \to 0$ isolates the local angular rotation rate of the framing normal $\hat{\mathbf{u}}_i$ around the unit tangent $\hat{\mathbf{t}}_i$,
+\begin{equation}
+  \mathrm{Tw}(\mathcal{T}_i) \;=\; \frac{1}{2\pi}\oint_{\gamma_i^*} (\hat{\mathbf{t}}_i \times \hat{\mathbf{u}}_i)\cdot \frac{\dd\hat{\mathbf{u}}_i}{\dd s}\,\dd s,
+\end{equation}
+while the principal-value exterior integral $|s_1 - s_2| > \delta$ converges to the framing-independent geometric writhe
+\begin{equation}
+  \mathrm{Wr}(\gamma_i^*) \;=\; \frac{1}{4\pi}\oint_{\gamma_i^*}\oint_{\gamma_i^*} \frac{(\mathbf{r}_i(s) - \mathbf{r}_i(s'))\cdot(\dd\mathbf{r}_i(s) \times \dd\mathbf{r}_i(s'))}{|\mathbf{r}_i(s) - \mathbf{r}_i(s')|^3}.
+\end{equation}
+Their sum equals the integer self-linking number $\mathrm{Sl}(\mathcal{T}_i) \in \mathbb{Z}$, yielding Eq.~\eqref{ch03:eq_moffatt_decomp}.
+\end{proof}
+
+\subsection{Torus Knots \texorpdfstring{$T(p,q)$}{T(p,q)}, Linked Hopfions, and Experiment 6A Spectral Quadrature}
+\label{ch03:subsec_torus_knots_exp6a}
+
+A particularly transparent family of knotted and linked closed Voronoi vortices is provided by $(p, q)$ torus knots and links $T(p, q)$ wound $p$ times toroidally (around the symmetry axis) and $q$ times poloidally (around the minor tube cross-section) on an invariant torus of major radius $R_0$ and minor radius $r_0 < R_0$:
+\begin{equation}
+  \mathbf{r}_{p,q}(s) \;=\; \Bigl((R_0 + r_0\cos(q s))\cos(p s),\; (R_0 + r_0\cos(q s))\sin(p s),\; r_0\sin(q s)\Bigr),
+  \qquad s \in [0, 2\pi).
+  \label{ch03:eq_torus_knot}
+\end{equation}
+When $\gcd(p, q) = 1$, Eq.~\eqref{ch03:eq_torus_knot} traces a single knotted closed vortex tube $T(p, q)$---for example, the unknot $T(1,1)$ carrying one full unit of twist, the trefoil knot $T(2,3)$, or the cinquefoil knot $T(2,5)$. Two parallel closed fibers lying on the same invariant torus (representing adjacent magnetic/vorticity field lines of a knotted Hopfion flux tube) have exact mutual Gauss linking number
+\begin{equation}
+  \Lk\bigl(T(p,q),\, T'(p,q)\bigr) \;=\; p\,q,
+  \label{ch03:eq_tpq_selflink}
+\end{equation}
+which directly quantifies the self-helicity $\mathcal{H}_{p,q} = p q\,\Phi_0^2$ carried by a $T(p,q)$ vortex soliton! When $d \equiv \gcd(p, q) > 1$, the curve splits into $d$ disjoint identically knotted components $T(p/d, q/d)$, each pair of which links with mutual Gauss linking number $(p/d)(q/d)$:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Hopf link $T(2,2)$ ($d = 2$):} Two unknotted closed circles ($\gamma_1^*, \gamma_2^*$) linked once, with $\Lk = \pm 1$ depending on relative orientation, yielding total helicity $\mathcal{H} = \pm 2\Phi_0^2$ (for untwisted rings) or Hopf charge $|Q_H| = 1$ in the Faddeev--Niemi representation.
+  \item \textbf{Solomon / double-wound link $T(2,4)$ ($d = 2$):} Two closed circles winding twice around one another with $\Lk = \pm 2$, realizing higher topological Hopf-charge sectors ($|Q_H| = 2$).
+  \item \textbf{Trefoil knot $T(2,3)$ ($d = 1$):} A single knotted vortex ring whose surface framing carries $\mathrm{Sl} = p q = 6$ (or minimal crossing number $3$, Hopf charge $Q_H = 7$ in the minimal-energy Faddeev--Niemi knotted soliton branch~\cite{FaddeevNiemi1997}).
+\end{itemize}
+
+In Experiment~6A (\codeid{verify_uwvd_v2_10exp_master.py}), as a numerical consistency illustration of Theorem~\ref{ch03:thm_gauss_moffatt}, the Gauss double contour integral~\eqref{ch03:eq_gauss_link} is evaluated by periodic trapezoidal quadrature on $N = 240$ uniform nodes ($s_k = 2\pi k / 240$, $\Delta s = 2\pi/240$)---a quadrature rule that exhibits exponential spectral convergence $O(\ee^{-\alpha N})$ for smooth analytic periodic integrands---across four benchmark closed-vortex geometries:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Unlinked rings ($\Lk = 0$):} Unit circle $\gamma_1^*(s) = (\cos s, \sin s, 0)$ paired with displaced orthogonal circle $\gamma_{2,\mathrm{un}}^*(s) = (3 + \cos s, 0, \sin s)$ separated beyond contact ($3 - 1 = 2 > 1$).
+  \item \textbf{Positive Hopf link ($\Lk = +1$):} Unit circle $\gamma_1^*(s) = (\cos s, \sin s, 0)$ threaded once by the orthogonal circle $\gamma_{2,+}^*(s) = (1 + \cos s, 0, \sin s)$.
+  \item \textbf{Negative / mirror Hopf link ($\Lk = -1$):} Identical geometry with reversed orientation $\gamma_{2,-}^*(s) = \gamma_{2,+}^*(-s)$, confirming exact pseudoscalar sign reversal.
+  \item \textbf{Double-wound link ($\Lk = +2$):} Unit circle $\gamma_1^*(s)$ threaded twice by the displaced double-winding curve $\gamma_{2,\mathrm{dbl}}^*(s) = (1 + 0.8\cos 2s,\, 0.12\sin s,\, 0.8\sin 2s)$, where the small $y$-modulation $0.12\sin s$ lifts self-intersections cleanly into a smooth simple closed curve of linking number $+2$.
+\end{enumerate}
+
+Table~\ref{ch03:tab_exp6a_gauss} displays the exact measured outputs from \codeid{results_uwvd_v2_master.json} alongside the corresponding panel in Fig.~\ref{ch03:fig_hopf_derrick_newton}(b): every single topological invariant converges to its exact integer value to better than $10^{-8}$!
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption[Experiment 6A quantitative audit: 3D Gauss linking integrals for closed vortices and torus links]{Direct numerical consistency illustration of the 3D Gauss linking integral~\eqref{ch03:eq_gauss_link} via $N = 240$ periodic spectral quadrature (\codeid{results_uwvd_v2_master.json}, Experiment~6A) alongside the analytical torus-knot / link classification.}
+\label{ch03:tab_exp6a_gauss}
+\begin{tabularx}{\linewidth}{@{}lcccX@{}}
+\toprule
+Closed-Vortex Configuration & Torus / Knot Class & Measured $\Lk$ & Exact $\Lk \in \mathbb{Z}$ & Physical Helicity Role \\
+\midrule
+Unlinked pair ($\gamma_1^*, \gamma_{2,\mathrm{un}}^*$) & $U_1 \sqcup U_2$ & $0.00000000$ & $0$ & Zero mutual helicity; disperses unless self-twisted \\
+Positive Hopf link ($\gamma_1^*, \gamma_{2,+}^*$) & $T(2,2)_+$ & $+\uwvdHopfLkPos$ & $+1$ & Fundamental right-handed $Q_H = +1$ Hopfion \\
+Negative Hopf link ($\gamma_1^*, \gamma_{2,-}^*$) & $T(2,2)_-$ & $-1.000000$ & $-1$ & Parity-conjugate left-handed $Q_H = -1$ anti-Hopfion \\
+Double-wound link ($\gamma_1^*, \gamma_{2,\mathrm{dbl}}^*$) & $T(2,4)_+$ & $+\uwvdHopfLkDouble$ & $+2$ & Higher-charge $Q_H = +2$ bound soliton sector \\
+Trefoil fiber pair (analytical) & $T(2,3)$ & --- & $p q = 6$ & Self-linked single-component knotted vortex tube \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\section{Global Non-Perturbative Bypass of Derrick's Theorem and Quantized Soliton Rest Mass}
+\label{ch03:sec_derrick_bypass}
+
+\subsection{Why Standard Scalar Solitons Fail in 3D: Derrick's Scaling No-Go Theorem}
+\label{ch03:subsec_derrick_nogo}
+
+Before proving how conserved wave helicity stabilizes closed vortices globally, we recall the precise content and exact scaling algebra of Derrick's 1964 theorem~\cite{Derrick1964}. Consider any static, finite-energy configuration of real or complex scalar fields $\phi: \mathbb{R}^D \to \mathbb{R}^M$ governed by a canonical two-derivative Lagrangian with positive-semidefinite potential $V(\phi) \ge 0$:
+\begin{equation}
+  E_{\mathrm{scalar}}[\phi] \;=\; E_2[\phi] + E_0[\phi],
+  \qquad
+  E_2[\phi] \;=\; \frac{1}{2}\int_{\mathbb{R}^D} |\nabla \phi|^2\,\dd^D x,
+  \qquad
+  E_0[\phi] \;=\; \int_{\mathbb{R}^D} V(\phi)\,\dd^D x.
+  \label{ch03:eq_derrick_scalar}
+\end{equation}
+For any radial dilation parameter $R > 0$, define the rescaled field family $\phi_R(\mathbf{x}) \equiv \phi(\mathbf{x}/R)$. Changing integration variables to $\mathbf{y} = \mathbf{x}/R$ ($\dd^D x = R^D\,\dd^D y$, $\nabla_{\mathbf{x}} = R^{-1}\nabla_{\mathbf{y}}$) yields the exact scaling law
+\begin{equation}
+  E_{\mathrm{scalar}}(R) \;=\; R^{D - 2}\,E_2[\phi] + R^{D}\,E_0[\phi].
+  \label{ch03:eq_derrick_scaling}
+\end{equation}
+For $\phi$ to be a stationary point (static solution of the Euler--Lagrange equations), the derivative at $R = 1$ must vanish:
+\begin{equation}
+  \left.\frac{\dd E_{\mathrm{scalar}}}{\dd R}\right|_{R=1}
+  \;=\; (D - 2)\,E_2[\phi] + D\,E_0[\phi] \;=\; 0.
+  \label{ch03:eq_derrick_stat}
+\end{equation}
+In $D = 1$ (kinks such as $\phi^4$ or sine-Gordon), $D - 2 = -1 < 0$ balances $D = +1 > 0$, allowing stable solitons with $E_2 = E_0$. In $D = 2$, $E_0 = 0$ permits scale-invariant harmonic-map lumps ($O(3)$ baby Skyrmions). In $D = 3$ physical space, however, BOTH exponents are strictly positive ($D - 2 = +1$ and $D = +3$):
+\begin{equation}
+  E_2[\phi] + 3\,E_0[\phi] \;=\; 0
+  \qquad\Longrightarrow\qquad
+  E_2[\phi] = E_0[\phi] = 0
+  \qquad\Longrightarrow\qquad
+  \phi(\mathbf{x}) \equiv \text{const}.
+  \label{ch03:eq_derrick_3d_kill}
+\end{equation}
+Thus NO non-trivial static, finite-energy scalar soliton can exist in three spatial dimensions under any positive potential $V(\phi) \ge 0$. Any localized scalar wave lump shrinks monotonically toward $R \to 0$ (where energy decreases linearly as $R$!) unless an additional energy term scaling with a \emph{negative} power of $R$ enters the action and is bounded strictly away from zero by a conserved topological invariant.
+
+\subsection{Gauge-Invariant Faddeev--Niemi Stabilization (\texorpdfstring{$E_2 + E_4$}{E\_2 + E\_4}) and Rejection of Local \texorpdfstring{$(\mathbf{A}\cdot\mathbf{B})^2$}{(A . B)\textasciicircum 2}}
+\label{ch03:subsec_vk_and_e6}
+
+In Unified Wave--Vortex Dynamics (UWVD~v2.1), a closed helical vortex soliton represented by a unit-vector director field $\mathbf{n}: \mathbb{R}^3 \to S^2$ ($\mathbf{n}\cdot\mathbf{n} = 1$, approaching a constant vacuum direction $\mathbf{n}_\infty$ at spatial infinity) is governed by the \textbf{strictly gauge-invariant Faddeev--Niemi Skyrme--Faddeev energy functional}~\cite{FaddeevNiemi1997},
+\begin{equation}
+  E_{\mathrm{FN}}[\mathbf{n}] \;=\; E_2[\mathbf{n}] + E_4[\mathbf{n}],
+\end{equation}
+combining two physically distinct, manifestly gauge-invariant geometric energy terms whose scaling competition bypasses Eq.~\eqref{ch03:eq_derrick_3d_kill} non-perturbatively:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Quadratic gradient / vortex line tension ($E_2 \propto R^{+1}$):} Under spatial dilation $\mathbf{n}_R(\mathbf{x}) \equiv \mathbf{n}(\mathbf{x}/R)$ ($\dd^3 x = R^3\,\dd^3 y$, $\nabla_{\mathbf{x}} = R^{-1}\nabla_{\mathbf{y}}$), the quadratic director gradient energy (physically proportional to the closed vortex circumference $2\pi R$) scales linearly with radius:
+  \begin{equation}
+    E_2[\mathbf{n}] \;=\; \frac{\kappa_2}{2}\int_{\mathbb{R}^3} |\nabla\mathbf{n}|^2\,\dd^3 x,
+    \qquad
+    E_2[\mathbf{n}_R] \;=\; R^{+1}\,E_2[\mathbf{n}] \;\equiv\; \alpha\,R \qquad (\alpha > 0).
+    \label{ch03:eq_eline}
+  \end{equation}
+  \item \textbf{Strictly gauge-invariant quartic Skyrme--Faddeev curvature energy ($E_4 \propto R^{-1}$):} Pulling back the normalized area $2$-form on $S^2$ defines the gauge-invariant vorticity tensor $H_{ij} = \mathbf{n}\cdot(\partial_i\mathbf{n}\times\partial_j\mathbf{n})$ and its dual magnetic/vorticity vector $B_k = \frac{1}{2}\epsilon_{kij} H_{ij} = \frac{1}{2}\epsilon_{kij}\,\mathbf{n}\cdot(\partial_i\mathbf{n}\times\partial_j\mathbf{n})$ (which obeys $\nabla\cdot\mathbf{B} \equiv 0$ identically, admitting a local potential $\mathbf{B} = \nabla\times\mathbf{A}$). The quartic Skyrme--Faddeev vorticity energy is strictly gauge-invariant and scales with an \emph{inverse} power of $R$:
+  \begin{equation}
+    E_4[\mathbf{n}] \;=\; \frac{\kappa_4}{2}\int_{\mathbb{R}^3} |\mathbf{B}|^2\,\dd^3 x,
+    \qquad
+    E_4[\mathbf{n}_R] \;=\; R^{3 - 4}\,E_4[\mathbf{n}] \;=\; R^{-1}\,E_4[\mathbf{n}].
+    \label{ch03:eq_ehel_cauchy}
+  \end{equation}
+\end{enumerate}
+
+\begin{remark}[Transparent Gauge-Invariance Audit: Why Local $(\mathbf{A}\cdot\mathbf{B})^2$ Stabilization Is Rejected]
+\label{ch03:rem_reject_ab2}
+One might naively try to stabilize a $3\mathrm{D}$ vortex via a local sextic helicity-density-squared term $\int (\mathbf{A}\cdot\mathbf{B})^2\,\dd^3 x$ scaling as $R^{-3}$. That construction is strictly \textbf{rejected} in UWVD~v2.1 because it violates $U(1)$ gauge invariance: under $\mathbf{A} \to \mathbf{A} + \nabla\chi$ with $\nabla\cdot\mathbf{B} = 0$, the local Chern--Simons density shifts by a non-zero total divergence,
+\begin{equation}
+  \mathbf{A}\cdot\mathbf{B} \;\longmapsto\; \mathbf{A}\cdot\mathbf{B} + \nabla\cdot(\chi\,\mathbf{B}).
+\end{equation}
+Hence, although the \emph{integrated} wave helicity $\mathcal{H} = \int_{\mathbb{R}^3} \mathbf{A}\cdot\mathbf{B}\,\dd^3 x$ is strictly gauge-invariant (for vanishing boundary flux), its local density squared $(\mathbf{A}\cdot\mathbf{B})^2$ is \emph{not} gauge-invariant and cannot enter a physical local action. By contrast, both $E_2[\mathbf{n}]$ in Eq.~\eqref{ch03:eq_eline} and $E_4[\mathbf{n}]$ in Eq.~\eqref{ch03:eq_ehel_cauchy} depend solely on the gauge-invariant field $\mathbf{n}$ and its pullback curvature $\mathbf{B}$, while the global gauge-invariant Hopf charge $Q_H = \frac{1}{16\pi^2}\int_{\mathbb{R}^3}\mathbf{A}\cdot\mathbf{B}\,\dd^3 x \in \mathbb{Z}$ enforces an exact topological energy floor via the Vakulenko--Kapitansky theorem proved next.
+\end{remark}
+
+\begin{theorem}[Vakulenko--Kapitansky Topological Energy Lower Bound~\cite{VakulenkoKapitansky1979}]
+\label{ch03:thm_vakulenko_kapitansky}
+Let $\mathbf{n}: \mathbb{R}^3 \to S^2$ be a smooth finite-energy map approaching a constant vacuum direction $\mathbf{n}_\infty$ at infinity, with gauge-invariant pullback curvature $H_{ij} = \mathbf{n}\cdot(\partial_i\mathbf{n}\times\partial_j\mathbf{n})$, vorticity vector $B_k = \frac{1}{2}\epsilon_{kij} H_{ij} = (\nabla\times\mathbf{A})_k$, and Hopf invariant $Q_H = \frac{1}{16\pi^2}\int_{\mathbb{R}^3} \mathbf{A}\cdot\mathbf{B}\,\dd^3 x \in \mathbb{Z}$. Define $E_2 = \int_{\mathbb{R}^3} |\nabla\mathbf{n}|^2\,\dd^3 x$ and $E_4 = \int_{\mathbb{R}^3} |\mathbf{B}|^2\,\dd^3 x$ (setting $\kappa_2 = \kappa_4 = 2$ for unit normalization). Then there exists a universal positive Sobolev constant $c_{\mathrm{VK}} = 2^{3/2}(16\pi^2 / C_{\mathrm{HLS}})^{3/4} > 0$ (yielding the classic Vakulenko--Kapitansky value $c_{\mathrm{VK}} = 3^{3/8}\cdot 16\pi^2$ in their normalization) such that
+\begin{equation}
+  E_{\mathrm{FN}}[\mathbf{n}] \;\equiv\; E_2[\mathbf{n}] + E_4[\mathbf{n}] \;\ge\; c_{\mathrm{VK}}\,|Q_H|^{3/4}.
+  \label{ch03:eq_vk_bound}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+We establish Eq.~\eqref{ch03:eq_vk_bound} in four exact inequalities:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Pointwise $L^1$ bound by $E_2$:} Because $\mathbf{n}\cdot\mathbf{n} = 1$, at every point $\mathbf{x} \in \mathbb{R}^3$ the three vectors $\partial_1\mathbf{n}, \partial_2\mathbf{n}, \partial_3\mathbf{n}$ lie in the two-dimensional tangent plane $T_{\mathbf{n}}S^2$. Choosing local orthonormal coordinates so that the $2\times 3$ matrix $M = (\partial_j n^a)$ has singular values $\sigma_1, \sigma_2 \ge 0$, we have $|\nabla\mathbf{n}|^2 = \sigma_1^2 + \sigma_2^2$ and $|\mathbf{B}| = \sigma_1\sigma_2 \le \frac{1}{2}(\sigma_1^2 + \sigma_2^2) = \frac{1}{2}|\nabla\mathbf{n}|^2$. Integrating over $\mathbb{R}^3$ gives
+  \begin{equation}
+    \|\mathbf{B}\|_{L^1} \;\le\; \frac{1}{2}\,E_2.
+    \label{ch03:eq_vk_step1}
+  \end{equation}
+  \item \textbf{$L^{3/2}$ interpolation by Cauchy--Schwarz:} Splitting $|\mathbf{B}|^{3/2} = |\mathbf{B}|^{1/2} \cdot |\mathbf{B}|$ and applying Cauchy--Schwarz yields
+  \begin{equation}
+    \|\mathbf{B}\|_{L^{3/2}}^{3/2}
+    \;=\; \int_{\mathbb{R}^3} |\mathbf{B}|^{1/2}\,|\mathbf{B}|\,\dd^3 x
+    \;\le\; \|\mathbf{B}\|_{L^1}^{1/2}\,\|\mathbf{B}\|_{L^2}
+    \;\le\; \frac{1}{\sqrt{2}}\,E_2^{1/2}\,E_4^{1/2}.
+    \label{ch03:eq_vk_step2}
+  \end{equation}
+  Raising both sides to the $4/3$ power gives $\|\mathbf{B}\|_{L^{3/2}}^2 \le 2^{-2/3}\,E_2^{2/3} E_4^{2/3}$.
+  \item \textbf{Sobolev--Gagliardo--Nirenberg bound on Coulomb potential $\mathbf{A}$:} In Coulomb gauge ($\nabla\cdot\mathbf{A} = 0$, $-\nabla^2\mathbf{A} = \nabla\times\mathbf{B}$), the Calder\'on--Zygmund singular-integral theorem on $\mathbb{R}^3$ ensures $\|\nabla\mathbf{A}\|_{L^{3/2}} \le C_{\mathrm{CZ}}\|\mathbf{B}\|_{L^{3/2}}$ (and in fact by direct Hardy--Littlewood--Sobolev on Eq.~\eqref{ch03:eq_biot_savart_cont}, $\|\mathbf{A}\|_{L^3} \le C_{\mathrm{HLS}}\|\mathbf{B}\|_{L^{3/2}}$ directly, since the Biot--Savart kernel scales as $|\mathbf{x}|^{-2}$ and $\frac{1}{3} = \frac{2}{3} - \frac{1}{3}$). Applying H\"older's inequality with conjugate exponents $(3, 3/2)$ to the helicity integral gives
+  \begin{equation}
+    16\pi^2 |Q_H| \;=\; \left|\int_{\mathbb{R}^3} \mathbf{A}\cdot\mathbf{B}\,\dd^3 x\right|
+    \;\le\; \|\mathbf{A}\|_{L^3}\,\|\mathbf{B}\|_{L^{3/2}}
+    \;\le\; C_{\mathrm{HLS}}\,\|\mathbf{B}\|_{L^{3/2}}^2
+    \;\le\; 2^{-2/3} C_{\mathrm{HLS}}\,E_2^{2/3} E_4^{2/3}.
+    \label{ch03:eq_vk_step3}
+  \end{equation}
+  \item \textbf{Arithmetic--geometric mean closure:} Raising Eq.~\eqref{ch03:eq_vk_step3} to the $3/4$ power yields $(E_2 E_4)^{1/2} \ge \frac{1}{2} c_{\mathrm{VK}} |Q_H|^{3/4}$ with $c_{\mathrm{VK}} = 2^{3/2} (16\pi^2 / C_{\mathrm{HLS}})^{3/4} > 0$. By AM--GM,
+  \begin{equation}
+    E_2 + E_4 \;\ge\; 2\,(E_2 E_4)^{1/2} \;\ge\; c_{\mathrm{VK}}\,|Q_H|^{3/4},
+    \label{ch03:eq_vk_step4}
+  \end{equation}
+  completing the proof.
+\end{enumerate}
+\end{proof}
+\noindent Combining the exact spatial scaling $E_2 \propto R^{+1}$ and $E_4 \propto R^{-1}$ of Eqs.~\eqref{ch03:eq_eline}--\eqref{ch03:eq_ehel_cauchy} directly with the Vakulenko--Kapitansky charge floor~\eqref{ch03:eq_vk_bound} ($2\sqrt{E_2 E_4} \ge c_{\mathrm{VK}}|Q_H|^{3/4} \implies E_2 E_4 \ge \frac{1}{4} c_{\mathrm{VK}}^2 |Q_H|^{3/2}$) uniquely fixes the collective radial energy functional in topological sector $Q_H \in \mathbb{Z}\setminus\{0\}$:
+\begin{equation}
+  E_{\mathrm{FN}}(R; Q_H) \;=\; \alpha R + \frac{\beta_4 |Q_H|^{3/2}}{R},
+  \qquad \alpha > 0,\;\beta_4 > 0,\; Q_H \neq 0,\; R > 0,
+  \label{ch03:eq_uwvd_ER}
+\end{equation}
+whose global minimum reproduces the exact Vakulenko--Kapitansky $|Q_H|^{3/4}$ rest-mass law identically!
+
+\subsection{Exact Global Non-Perturbative Faddeev--Niemi Bypass Theorem (Lean 4.36.0 Identities 9--12)}
+\label{ch03:subsec_derrick_proof_lean}
+
+We now state and prove the central collective-coordinate stability theorem of Chapter~3 for the strictly gauge-invariant Faddeev--Niemi radial energy functional~\eqref{ch03:eq_uwvd_ER}. Writing $b \equiv \beta_4 |Q_H|^{3/2} > 0$, every algebraic step of the four parts below is verified over arbitrary ordered commutative fields $F$ (including $\mathbb{Q}$ and $\mathbb{R}$) with zero \texttt{sorry} and zero custom axioms in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean} (Universal Algebraic Identities~9--12; these verify exact algebraic consequences of the collective radial functional~\eqref{ch03:eq_uwvd_ER} and are explicitly distinguished from full 3D continuum PDE existence proofs).
+
+\begin{theorem}[Global Non-Perturbative Faddeev--Niemi Bypass of Derrick's Theorem, Exact $1:1$ Virial Equipartition, and Rest-Mass Quantization]
+\label{ch03:thm_derrick_global}
+Let $\alpha > 0$, $\beta_4 > 0$, and $Q_H \in \mathbb{Z}\setminus\{0\}$ be fixed, set $b \equiv \beta_4 |Q_H|^{3/2} > 0$, and let $R_* > 0$ be the unique positive real root of the stationarity equation
+\begin{equation}
+  \alpha R_*^2 \;=\; b \;=\; \beta_4 |Q_H|^{3/2}
+  \qquad\Longleftrightarrow\qquad
+  R_*(Q_H) \;=\; \sqrt{\frac{\beta_4}{\alpha}}\,|Q_H|^{3/4} \;>\; 0.
+  \label{ch03:eq_Rstar_def}
+\end{equation}
+Then the strictly gauge-invariant Faddeev--Niemi radial energy functional $E_{\mathrm{FN}}(R; Q_H) = \alpha R + b / R$ obeys four exact global properties on the entire positive half-line $R \in (0, \infty)$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Unique stationary radius (Lean Identity~9, \codeid{uwvd_faddeev_niemi_stationary_point}):}
+  \begin{equation}
+    E'_{\mathrm{FN}}(R_*) \;=\; \alpha - \frac{\beta_4 |Q_H|^{3/2}}{R_*^2} \;=\; 0.
+    \label{ch03:eq_lean10}
+  \end{equation}
+  \item \textbf{Strict local and global convexity (Lean Identity~10, \codeid{uwvd_faddeev_niemi_strict_convexity}):}
+  \begin{equation}
+    E''_{\mathrm{FN}}(R_*) \;=\; \frac{2\beta_4 |Q_H|^{3/2}}{R_*^3} \;=\; \frac{2\alpha}{R_*} \;>\; 0.
+    \label{ch03:eq_lean11}
+  \end{equation}
+  \item \textbf{Exact $1:1$ virial equipartition and Vakulenko--Kapitansky rest mass (Lean Identity~11, \codeid{uwvd_faddeev_niemi_virial_equipartition_and_rest_mass}):} At equilibrium $R = R_*$, quadratic gradient energy $E_2$ and quartic Skyrme--Faddeev curvature energy $E_4$ partition the total soliton rest energy in exact $1:1$ equipartition:
+  \begin{equation}
+    E_2(R_*) \;=\; E_4(R_*) \;=\; \alpha R_*,
+    \qquad
+    E_*(Q_H) \;\equiv\; E_{\mathrm{FN}}(R_*) \;=\; 2\alpha R_* \;=\; 2\sqrt{\alpha\beta_4}\,|Q_H|^{3/4} \;>\; 0,
+    \label{ch03:eq_lean12}
+  \end{equation}
+  endowing the localized closed vortex soliton with a strictly positive quantized rest mass saturating the Vakulenko--Kapitansky $|Q_H|^{3/4}$ law:
+  \begin{equation}
+    m_0(Q_H) \;=\; \frac{E_*(Q_H)}{c_0^2} \;=\; \frac{2\alpha R_*}{c_0^2} \;=\; \frac{2\sqrt{\alpha\beta_4}}{c_0^2}\,|Q_H|^{3/4} \;>\; 0.
+    \label{ch03:eq_rest_mass_quantized}
+  \end{equation}
+  \item \textbf{Global non-perturbative sum-of-squares minimum (Lean Identity~12, \codeid{uwvd_faddeev_niemi_global_minimum_sos}):} For \emph{every} positive radius $R > 0$---arbitrarily far from equilibrium---the energy excess above $E_{\mathrm{FN}}(R_*)$ satisfies the exact rational sum-of-squares identity
+  \begin{equation}
+    E_{\mathrm{FN}}(R) - E_{\mathrm{FN}}(R_*) \;=\; \frac{\alpha\,(R - R_*)^2}{R} \;\ge\; 0,
+    \label{ch03:eq_lean13_sos}
+  \end{equation}
+  with strict inequality $E_{\mathrm{FN}}(R) > E_{\mathrm{FN}}(R_*)$ for every $R \neq R_*$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+We give the complete self-contained algebraic proof mirroring the exact ordered-field derivation in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean} (Identities~9--12).
+
+\paragraph{Part (1) and Part (2).}
+Differentiating $E_{\mathrm{FN}}(R) = \alpha R + b R^{-1}$ ($b = \beta_4 |Q_H|^{3/2}$) twice with respect to $R > 0$ gives
+\begin{equation}
+  E'_{\mathrm{FN}}(R) \;=\; \alpha - \frac{b}{R^2},
+  \qquad
+  E''_{\mathrm{FN}}(R) \;=\; \frac{2 b}{R^3}.
+\end{equation}
+Since $R_* > 0$, we have $R_*^2 > 0$ and $R_*^3 > 0$. Substituting the defining identity $b = \alpha R_*^2$ immediately yields
+\begin{equation}
+  E'_{\mathrm{FN}}(R_*) \;=\; \alpha - \frac{\alpha R_*^2}{R_*^2} \;=\; 0,
+  \qquad
+  E''_{\mathrm{FN}}(R_*) \;=\; \frac{2\alpha R_*^2}{R_*^3} \;=\; \frac{2\alpha}{R_*} \;>\; 0,
+\end{equation}
+where strict positivity follows from $\alpha > 0$ and $R_* > 0$. Notice also that $E''_{\mathrm{FN}}(R) = 2 b / R^3 > 0$ for \emph{all} $R > 0$, confirming global strict convexity across $(0, \infty)$.
+
+\paragraph{Part (3).}
+Dividing $\alpha R_*^2 = b$ by $R_* > 0$ yields exact $1:1$ virial equipartition:
+\begin{equation}
+  \alpha R_* \;=\; \frac{b}{R_*}
+  \qquad\Longleftrightarrow\qquad
+  \frac{E_2(R_*)}{E_4(R_*)} \;=\; 1.
+\end{equation}
+Summing $E_2(R_*) = \alpha R_*$ and $E_4(R_*) = \alpha R_*$ gives $E_{\mathrm{FN}}(R_*) = 2\alpha R_* > 0$, and substituting $R_* = \sqrt{\beta_4/\alpha}\,|Q_H|^{3/4}$ yields Eq.~\eqref{ch03:eq_lean12} and Eq.~\eqref{ch03:eq_rest_mass_quantized}.
+
+\paragraph{Part (4) (Global non-perturbative sum-of-squares factorization).}
+Multiply the energy difference $E_{\mathrm{FN}}(R) - E_{\mathrm{FN}}(R_*)$ by the strictly positive denominator $R > 0$. Using $b = \alpha R_*^2$ and $E_{\mathrm{FN}}(R_*) = 2\alpha R_*$, we clear all fractions identically:
+\begin{align}
+  R\,\bigl[E_{\mathrm{FN}}(R) - E_{\mathrm{FN}}(R_*)\bigr]
+  &\;=\; R\left(\alpha R + \frac{b}{R}\right) - 2\alpha R R_* \nonumber\\
+  &\;=\; \alpha R^2 + \alpha R_*^2 - 2\alpha R R_*
+  \;=\; \alpha\,\bigl(R^2 - 2 R R_* + R_*^2\bigr).
+  \label{ch03:eq_quartic_poly}
+\end{align}
+Recognizing the exact binomial square on the right-hand side gives
+\begin{equation}
+  R\,\bigl[E_{\mathrm{FN}}(R) - E_{\mathrm{FN}}(R_*)\bigr]
+  \;=\; \alpha\,(R - R_*)^2 \;\ge\; 0.
+  \label{ch03:eq_poly_factor}
+\end{equation}
+Dividing Eq.~\eqref{ch03:eq_poly_factor} by $R > 0$ establishes the exact rational identity~\eqref{ch03:eq_lean13_sos}. Because $\alpha > 0$, $R > 0$, and $(R - R_*)^2 \ge 0$ for every $R > 0$, we obtain $E_{\mathrm{FN}}(R) - E_{\mathrm{FN}}(R_*) \ge 0$ globally on $(0, \infty)$, with equality if and only if $R = R_*$.
+\end{proof}
+
+\begin{remark}[Generalized $(p, q)$ Derrick-Bypass Family and Gauge-Invariant Primacy of $(1, 1)$]
+\label{ch03:rem_pq_general}
+The algebraic structure of Theorem~\ref{ch03:thm_derrick_global} generalizes to any gauge-invariant competing power-law functional $E_{p,q}(R) = \alpha R^p + b / R^q$ with $p > 0$ and $q > 0$, where stationarity enforces $q:p$ virial balance $p\alpha R_*^p = q b/R_*^q$, equilibrium energy $E_* = \frac{p+q}{q}\alpha R_*^p$, and positive curvature $E''(R_*) = p(p+q)\alpha R_*^{p-2} > 0$. In UWVD~v2.1, the canonical physical realization in three spatial dimensions is uniquely the strictly gauge-invariant Faddeev--Niemi $(p, q) = (1, 1)$ pair $E_2 + E_4$ (yielding exact $1:1$ virial equipartition, the Vakulenko--Kapitansky $|Q_H|^{3/4}$ law, and the exact global SOS factorization~\eqref{ch03:eq_lean13_sos}), whereas non-gauge-invariant local $(\mathbf{A}\cdot\mathbf{B})^2$ terms are excluded (Remark~\ref{ch03:rem_reject_ab2}).
+\end{remark}
+
+\subsection{Collective-Coordinate Consistency Illustration Across Hopf-Charge Branches \texorpdfstring{$|Q_H| = 1, 2, 3$}{|Q\_H| = 1, 2, 3} (Experiment 6B)}
+\label{ch03:subsec_exp6b_audit}
+
+Experiment~6B in \codeid{verify_uwvd_v2_10exp_master.py} provides a \textbf{1D collective-coordinate numerical consistency illustration} of Theorem~\ref{ch03:thm_derrick_global} (explicitly framed as a reduced collective-coordinate audit of $E_{\mathrm{FN}}(R; Q_H)$, not a full 3D nonlinear PDE soliton solve) using bounded Brent scalar minimization on $E_{\mathrm{FN}}(R; Q_H) = \alpha R + \beta_4 |Q_H|^{3/2} / R$ at canonical benchmark units $\alpha = 1$, $\beta_4 = 1$ across the first three topological Hopf-charge sectors $|Q_H| \in \{1, 2, 3\}$. Under these normalization constants, the exact analytical predictions of Theorem~\ref{ch03:thm_derrick_global} are
+\begin{equation}
+  R_*(Q_H) \;=\; |Q_H|^{3/4},
+  \qquad
+  E_*(Q_H) \;=\; 2\,|Q_H|^{3/4},
+  \qquad
+  E''_{\mathrm{FN}}(R_*) \;=\; 2\,|Q_H|^{-3/4},
+  \qquad
+  \frac{E_2(R_*)}{E_4(R_*)} \;=\; 1.
+  \label{ch03:eq_exp6b_exact}
+\end{equation}
+Table~\ref{ch03:tab_exp6b_derrick} and Fig.~\ref{ch03:fig_hopf_derrick_newton}(a) present the direct numerical verification from \codeid{results_uwvd_v2_master.json}: every equilibrium radius, quantized rest mass, stability curvature, $1:1$ virial ratio, and fitted Vakulenko--Kapitansky scaling exponent ($\uwvdDerrickVkExp$ vs.\ exact $3/4 = 0.7500$) matches Eq.~\eqref{ch03:eq_exp6b_exact} to $6$ significant digits!
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption[Experiment 6B collective-coordinate audit: Faddeev--Niemi equilibrium and rest-mass spectrum for $|Q_H| = 1, 2, 3$]{Collective-coordinate numerical consistency illustration of the gauge-invariant Faddeev--Niemi minimum, quantized rest mass $E_* = m_0 c_0^2$, strict convexity $E''_{\mathrm{FN}}(R_*)$, and exact $1:1$ virial equipartition across Hopf-charge sectors $|Q_H| \in \{1, 2, 3\}$ at $\alpha = 1, \beta_4 = 1$ (\codeid{results_uwvd_v2_master.json}, Experiment~6B; measured Vakulenko--Kapitansky exponent $\uwvdDerrickVkExp$; Lean~4.36.0 Identities~9--12 and zero-axiom Ledger Check~3).}
+\label{ch03:tab_exp6b_derrick}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}cccccp{5.0cm}@{}}
+\toprule
+Hopf Charge $|Q_H|$ & Equil.\ Radius $R_*$ (Exact) & Rest Energy $E_*$ (Exact) & Curvature $E''_{\mathrm{FN}}(R_*)$ (Exact) & Virial $E_2/E_4$ & Physical Stability Role \\
+\midrule
+$|Q_H| = 1$ & $1.000001$ ($1$) & $\uwvdDerrickEStar$ ($2$) & $\uwvdDerrickStab$ ($2$) & $1.000002$ & Fundamental $|Q_H|=1$ Hopfion ground mass \\
+$|Q_H| = 2$ & $\uwvdDerrickRTwo$ ($2^{3/4}$) & $\uwvdDerrickETwo$ ($2^{7/4}$) & $\uwvdDerrickStabTwo$ ($2^{1/4}$) & $1.000000$ & Sub-additive ($E_*(2) < 2 E_*(1)$: $15.9\%$ bound!) \\
+$|Q_H| = 3$ & $\uwvdDerrickRThree$ ($3^{3/4}$) & $\uwvdDerrickEThree$ ($2\cdot 3^{3/4}$) & $\uwvdDerrickStabThree$ ($2\cdot 3^{-3/4}$) & $0.999999$ & Sub-additive ($E_*(3) < E_*(1) + E_*(2)$: bound!) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Look at the crucial physical corollary visible in the rightmost column of Table~\ref{ch03:tab_exp6b_derrick}: because the Vakulenko--Kapitansky scaling law $E_*(Q_H) = 2\sqrt{\alpha\beta_4}\,|Q_H|^{3/4}$ (fitted exponent $\uwvdDerrickVkExp$) is strictly \emph{concave} (sub-additive) in the topological Hopf charge $|Q_H|$, we automatically obtain strict binding-energy stability against fission into lower-charge Hopfions:
+\begin{equation}
+  E_*(Q_1 + Q_2) \;<\; E_*(Q_1) + E_*(Q_2)
+  \qquad\forall\, Q_1, Q_2 \ge 1
+  \label{ch03:eq_subadditive_binding}
+\end{equation}
+(for instance, $E_*(2) = 2^{3/4} E_*(1) = \uwvdDerrickETwo < 2 E_*(1) = 4.0000$, yielding a topological binding fraction of $1 - 2^{-1/4} = 15.9\%$, and $E_*(3) = \uwvdDerrickEThree < E_*(1) + E_*(2) = 5.3636$, yielding $15.0\%$ binding against $1+2$ fission!). Higher-charge closed vortex solitons therefore naturally form stable multi-unit bound states rather than spontaneously disintegrating into isolated $|Q_H| = 1$ rings.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_uwvd_02_hopf_derrick_newton.png}
+  \caption[Gauge-invariant Faddeev--Niemi Derrick bypass, Gauss linking, and $L=48$ BCC Green's function]{Three-panel numerical verification and consistency suite (\codeid{verify_uwvd_v2_10exp_master.py}): (a)~collective-coordinate illustration of the strictly gauge-invariant Faddeev--Niemi energy curves $E_{\mathrm{FN}}(R; Q_H) = \alpha R + \beta_4 |Q_H|^{3/2} / R$ across $|Q_H| = 1, 2, 3$ ($\alpha = \beta_4 = 1$) showing unique strictly convex minima at $(R_*, E_*) = (1.00, \uwvdDerrickEStar)$, $(\uwvdDerrickRTwo, \uwvdDerrickETwo)$, $(\uwvdDerrickRThree, \uwvdDerrickEThree)$ with exact Vakulenko--Kapitansky scaling exponent $\uwvdDerrickVkExp$ and $1:1$ virial equipartition (Experiment~6B; Lean~Identities~9--12 and Ledger Check~3); (b)~3D Gauss linking integrals $\Lk = 0.0000, +1.0000, -1.0000, +2.0000$ for unlinked, positive Hopf, negative Hopf, and double-wound closed vortex loops (Experiment~6A); (c)~discrete BCC DEC Green's-function $1/r$ consistency illustration on the $L = 48$ periodic BCC Voronoi--Delaunay complex ($\uwvdNewtNv$ vertices, slope $\uwvdNewtSlope$, prefactor $A = \uwvdNewtA$, directional anisotropy $\uwvdNewtAnisoPct\%$ across $[100], [110], [111]$, Experiment~7, Section~\ref{ch03:sec_wep_vortices}).}
+  \label{ch03:fig_hopf_derrick_newton}
+\end{figure}
+
+% ==============================================================================
+\section{Collective-Coordinate Breathing Modes and Survival of Severe \texorpdfstring{$-35\%$}{-35\%} Compression Shocks (Experiment 8)}
+\label{ch03:sec_breathing_shocks}
+
+\subsection{1D Collective-Coordinate Faddeev--Niemi Radial Dynamics and Unconditional Rebound (Lean Identities 13--14)}
+\label{ch03:subsec_breathing_theorems}
+
+Establishing a static global energy minimum $E_{\mathrm{FN}}(R) \ge E_{\mathrm{FN}}(R_*)$ (Theorem~\ref{ch03:thm_derrick_global}) is necessary but not yet sufficient for dynamical realism: a physical matter soliton is continuously perturbed by ambient wave packets, scattering events, and gravitational tidal gradients. To test radial stability transparently, we study the \textbf{1D collective-coordinate radial breathing oscillator} obtained by promoting the scale radius $R \mapsto R(t)$ of $E_{\mathrm{FN}}(R; Q_H)$ to a single time-dependent collective degree of freedom. We emphasize explicitly (per scope discipline) that this reduced ODE is a \emph{1D collective-coordinate consistency illustration} of the gauge-invariant Faddeev--Niemi radial potential $E_{\mathrm{FN}}(R; Q_H)$, not a full 3D time-dependent nonlinear PDE simulation of the Faddeev--Niemi field equations.
+
+Promoting $R \mapsto R(t)$ in relational time $t$ with effective collective radial inertia $M_{\mathrm{eff}} > 0$ (for a relativistic closed wave soliton, $M_{\mathrm{eff}} = \kappa_{\mathrm{rad}}\,E_*/c_0^2$ with dimensionless profile factor $\kappa_{\mathrm{rad}} = \mathcal{O}(1)$) yields the effective radial Lagrangian and canonical Hamiltonian
+\begin{equation}
+  L_{\mathrm{rad}}(R, \dot{R}) \;=\; \frac{1}{2}\,M_{\mathrm{eff}}\,\dot{R}^2 - E_{\mathrm{FN}}(R; Q_H),
+  \qquad
+  H_{\mathrm{rad}}(R, P_R) \;=\; \frac{P_R^2}{2 M_{\mathrm{eff}}} + \alpha R + \frac{\beta_4 |Q_H|^{3/2}}{R},
+  \label{ch03:eq_rad_lag_ham}
+\end{equation}
+where $P_R = M_{\mathrm{eff}}\dot{R}$ is the canonical radial momentum. The Euler--Lagrange equation of motion is the nonlinear Faddeev--Niemi radial oscillator
+\begin{equation}
+  M_{\mathrm{eff}}\,\ddot{R} \;=\; -E'_{\mathrm{FN}}(R; Q_H) \;=\; -\alpha + \frac{\beta_4 |Q_H|^{3/2}}{R^2}.
+  \label{ch03:eq_rad_eom}
+\end{equation}
+The exact linear spectrum and non-perturbative shock-rebound properties of Eq.~\eqref{ch03:eq_rad_eom} are established by the following theorem, verified over arbitrary ordered fields in Lean~4.36.0 Universal Algebraic Identities~13 and~14 (\codeid{UWVD_Wave_Vortex_Formal_Proofs.lean}).
+
+\begin{theorem}[Universal Faddeev--Niemi Breathing-Mode Relation and Unconditional Compression Rebound]
+\label{ch03:thm_breathing_shock}
+Let $\alpha > 0$, $\beta_4 > 0$, $Q_H \in \mathbb{Z}\setminus\{0\}$, $M_{\mathrm{eff}} > 0$, set $b \equiv \beta_4 |Q_H|^{3/2} > 0$, and let $R_* > 0$ be the unique Faddeev--Niemi equilibrium radius satisfying $\alpha R_*^2 = b$ with rest energy $E_* = 2\alpha R_*$.
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Universal Faddeev--Niemi breathing-mode frequency relation (Lean Identity~13, \codeid{uwvd_faddeev_niemi_breathing_frequency_relation}):} Linearizing Eq.~\eqref{ch03:eq_rad_eom} around $R(t) = R_* + \delta R(t)$ yields a strictly positive squared radial breathing frequency obeying the exact parameter-free identity
+  \begin{equation}
+    \omega_{\mathrm{FN}}^2 \;\equiv\; \frac{E''_{\mathrm{FN}}(R_*)}{M_{\mathrm{eff}}} \;=\; \frac{2\alpha}{M_{\mathrm{eff}}\,R_*} \;>\; 0,
+    \qquad
+    \omega_{\mathrm{FN}}^2\,R_*^2 \;=\; \frac{E_*}{M_{\mathrm{eff}}}.
+    \label{ch03:eq_lean14_breath}
+  \end{equation}
+  In particular, for canonical relativistic inertia $M_{\mathrm{eff}} = E_*/c_0^2$, the collective breathing frequency locks inversely to the equilibrium radius: $\omega_{\mathrm{FN}} = c_0 / R_*$, independently of $\alpha$, $\beta_4$, and $Q_H$.
+  \item \textbf{Strict outward rebound force under arbitrary compression (Lean Identity~14, \codeid{uwvd_faddeev_niemi_shock_outward_rebound}):} For \emph{every} compressed radius $0 < R < R_*$, the radial restoring force $F_{\mathrm{rad}}(R) = -E'_{\mathrm{FN}}(R)$ is strictly positive (outward) and satisfies the exact algebraic factorization
+  \begin{equation}
+    F_{\mathrm{rad}}(R) \;=\; \frac{\beta_4 |Q_H|^{3/2}}{R^2} - \alpha
+    \;=\; \frac{\alpha\,(R_*^2 - R^2)}{R^2}
+    \;=\; \frac{\alpha\,(R_* - R)(R_* + R)}{R^2} \;>\; 0.
+    \label{ch03:eq_lean15_rebound}
+  \end{equation}
+  \item \textbf{Non-perturbative finite-energy non-collapse bound and Vieta turning-point law:} For any radial trajectory evolving under Eq.~\eqref{ch03:eq_rad_eom} with finite total conserved energy $E_{\mathrm{tot}} = H_{\mathrm{rad}}(R(0), P_R(0)) \in [E_*, \infty)$, the trajectory remains strictly bounded away from both $R = 0$ and $R = \infty$ for all $t \in \mathbb{R}$, confined within a closed periodic turning-point interval $[R_{\min}, R_{\max}] \subset (0, \infty)$ obeying
+  \begin{equation}
+    \frac{\beta_4 |Q_H|^{3/2}}{E_{\mathrm{tot}}} \;<\; R_{\min} \;\le\; R_* \;\le\; R_{\max} \;<\; \frac{E_{\mathrm{tot}}}{\alpha},
+    \qquad
+    R_{\min}\,R_{\max} \;=\; R_*^2.
+    \label{ch03:eq_turning_bounds}
+  \end{equation}
+  Consequently, no finite-energy inward compression shock can ever drive the collective radial coordinate to a zero-radius collapse singularity.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For Part~(1), by Theorem~\ref{ch03:thm_derrick_global} we have $E''_{\mathrm{FN}}(R_*) = 2\alpha/R_* > 0$ and $E_* = 2\alpha R_*$. Dividing $E''_{\mathrm{FN}}(R_*)$ by $M_{\mathrm{eff}} > 0$ gives $\omega_{\mathrm{FN}}^2 = 2\alpha / (M_{\mathrm{eff}} R_*) > 0$, and multiplying by $R_*^2$ produces
+\begin{equation}
+  \omega_{\mathrm{FN}}^2 R_*^2 \;=\; \frac{2\alpha R_*}{M_{\mathrm{eff}}} \;=\; \frac{E_*}{M_{\mathrm{eff}}}.
+\end{equation}
+For Part~(2), substituting $b = \alpha R_*^2$ into $F_{\mathrm{rad}}(R) = b / R^2 - \alpha$ gives $\alpha(R_*^2 - R^2)/R^2 = \alpha(R_* - R)(R_* + R)/R^2$. Every factor is strictly positive whenever $0 < R < R_*$, proving $F_{\mathrm{rad}}(R) > 0$.
+
+For Part~(3), conservation of $H_{\mathrm{rad}}$ implies $\alpha R(t) + b/R(t) \le E_{\mathrm{tot}}$ at all times $t$. Because both terms are strictly positive for $R > 0$, each term lies strictly below $E_{\mathrm{tot}}$, giving $b/E_{\mathrm{tot}} < R(t) < E_{\mathrm{tot}}/\alpha$. At the turning points ($\dot{R} = 0$), $E_{\mathrm{FN}}(R) = E_{\mathrm{tot}}$ reduces to the exact quadratic equation $\alpha R^2 - E_{\mathrm{tot}} R + b = 0$, whose two positive roots $0 < R_{\min} \le R_* \le R_{\max} < \infty$ obey Vieta's product identity $R_{\min} R_{\max} = b / \alpha = R_*^2$ identically, defining a single closed periodic orbit in the $(R, P_R)$ phase plane.
+\end{proof}
+
+\subsection{Exact Lindstedt--Poincar\'e Anharmonic Shift and \texorpdfstring{$-35\%$}{-35\%} Compression-Shock Illustration (Experiment 8)}
+\label{ch03:subsec_lindstedt_exp8}
+
+When the collective radial mode is driven beyond infinitesimal amplitudes, the $R^{-1}$ Skyrme--Faddeev curvature wall breaks symmetry between inward compression and outward linear expansion $\alpha R$. This asymmetry produces an exact, analytically calculable softening of the nonlinear breathing frequency $\omega_{\mathrm{nl}}(A) < \omega_{\mathrm{FN}}$ as the oscillation amplitude $A$ grows.
+
+\begin{workedderivation}{Exact Lindstedt--Poincar\'e Shift and Quadratic Vieta Turning Points for $E_{\mathrm{FN}}(R)$}
+Adopt the canonical Experiment~8 benchmark parameters $\alpha = 1$, $\beta_4 = 1$, $|Q_H| = 1$, $M_{\mathrm{eff}} = 1$, for which $R_* = 1$, $E_* = 2$, and the exact linear harmonic frequency is $\omega_0 = \omega_{\mathrm{FN}} = \sqrt{2\alpha / (M_{\mathrm{eff}} R_*)} = \sqrt{2} \approx \uwvdBreathOmegaExact$. Expand the potential $E_{\mathrm{FN}}(1 + x) = (1 + x) + (1 + x)^{-1}$ around equilibrium ($x \equiv R - R_*$):
+\begin{equation}
+  E_{\mathrm{FN}}(1 + x) \;=\; 2 + x^2 - x^3 + x^4 + \mathcal{O}(x^5),
+  \label{ch03:eq_taylor_E}
+\end{equation}
+whose derivatives at $R_* = 1$ are $E''_{\mathrm{FN}}(1) = 2$, $E'''_{\mathrm{FN}}(1) = -6$, and $E^{(4)}_{\mathrm{FN}}(1) = +24$. The equation of motion $\ddot{x} + \omega_0^2 x = -c_2 x^2 - c_3 x^3 + \mathcal{O}(x^4)$ therefore carries exact cubic and quartic anharmonic coefficients
+\begin{equation}
+  \omega_0^2 = 2, \qquad c_2 = \frac{1}{2} E'''_{\mathrm{FN}}(1) = -3, \qquad c_3 = \frac{1}{6} E^{(4)}_{\mathrm{FN}}(1) = +4.
+  \label{ch03:eq_anharm_coeffs}
+\end{equation}
+Applying second-order Lindstedt--Poincar\'e perturbation theory (eliminating secular resonant $\cos(\omega t)$ terms at order $A^3$) yields the exact leading nonlinear frequency shift:
+\begin{equation}
+  \frac{\omega_{\mathrm{nl}}(A) - \omega_0}{\omega_0}
+  \;=\; \left(\frac{3 c_3}{8\omega_0^2} - \frac{5 c_2^2}{12\omega_0^4}\right)\!A^2 + \mathcal{O}(A^4)
+  \;=\; \left(\frac{12}{16} - \frac{45}{48}\right)\!A^2
+  \;=\; -\frac{3}{16}\,A^2 \;=\; -0.1875\,A^2.
+  \label{ch03:eq_lindstedt_exact}
+\end{equation}
+The negative sign ($-3/16 < 0$) confirms analytically that cubic softening dominates quartic stiffening: larger radial oscillations spend proportionally more time climbing the soft outer linear wall $\alpha R$ than rebounding off the inner $1/R$ Skyrme--Faddeev curvature barrier.
+
+Evaluating Eq.~\eqref{ch03:eq_lindstedt_exact} at the small-amplitude benchmark of Experiment~8 ($R_0 = 1.02$, $\dot{R}_0 = 0$, $A \approx 0.02$) gives
+\begin{equation}
+  \omega_{\mathrm{nl}}(0.02)
+  \;=\; \sqrt{2} \times \left[1 - \frac{3}{16}\,(0.02)^2\right]
+  \;=\; 1.414214 \times (1 - 0.000075) \;=\; 1.414107,
+  \label{ch03:eq_exp8_small_pred}
+\end{equation}
+matching the live symplectic Velocity--Verlet measurement $\omega_{\mathrm{meas}} = \uwvdBreathOmega$ (relative deviation $\uwvdBreathErrPct\%$ from $\sqrt{2}$, and within $0.001\%$ of the second-order Lindstedt--Poincar\'e prediction)!
+
+Next, evaluate the severe $-35\%$ compression shock ($R_0 = 0.65$, $\dot{R}_0 = 0$, compressing the soliton volume $R^3$ to $0.65^3 = 27.5\%$ of equilibrium volume). Its conserved total energy is
+\begin{equation}
+  E_{\mathrm{shock}} \;=\; 0.65 + \frac{1}{0.65} \;=\; 0.650000 + 1.538462 \;=\; 2.188462 \;=\; 1.0942\,E_*.
+  \label{ch03:eq_shock_energy}
+\end{equation}
+Because $R_0 = 0.65 < R_* = 1$ with $\dot{R}_0 = 0$, Theorem~\ref{ch03:thm_breathing_shock} gives an immediate outward acceleration $\ddot{R}(0) = 0.65^{-2} - 1 = +1.3669 > 0$, making $R_{\min} = \uwvdShockRmin$ identically. By Vieta's exact quadratic turning-point identity~\eqref{ch03:eq_turning_bounds} ($R_{\min} R_{\max} = R_*^2 = 1$), the outer turnaround radius is given in closed rational form by
+\begin{equation}
+  R_{\max} \;=\; \frac{R_*^2}{R_{\min}} \;=\; \frac{1}{0.65} \;=\; \frac{20}{13} \;\approx\; 1.53846 \qquad (\text{measured }\uwvdShockRmax),
+  \label{ch03:eq_shock_rmax}
+\end{equation}
+spanning an asymmetric breathing excursion $[0.6500, 1.5385]$ with softened nonlinear angular frequency $\omega_{\mathrm{shock}} = \uwvdShockOmega$ ($-3.37\%$ below $\omega_0 = \sqrt{2}$, matching exact phase-integral integration $1.36661$).
+\end{workedderivation}
+
+Experiment~8 in \codeid{verify_uwvd_v2_10exp_master.py} integrates Eq.~\eqref{ch03:eq_rad_eom} over $20{,}000$ time steps ($\Delta t = 0.002$, total duration $T = 40.0$, roughly $9$ complete nonlinear breathing periods) using the second-order symplectic Velocity--Verlet scheme:
+\begin{equation}
+  v_{n+1/2} = v_n + \tfrac{1}{2}\Delta t\,a(R_n),
+  \qquad
+  R_{n+1} = R_n + \Delta t\,v_{n+1/2},
+  \qquad
+  v_{n+1} = v_{n+1/2} + \tfrac{1}{2}\Delta t\,a(R_{n+1}).
+  \label{ch03:eq_verlet}
+\end{equation}
+Because Eq.~\eqref{ch03:eq_verlet} preserves the canonical symplectic $2$-form $\dd R \wedge \dd P_R$ identically at every time step, backward error analysis guarantees that numerical trajectories lie exponentially close to exact level sets of a modified shadow Hamiltonian $\widetilde{H} = H_{\mathrm{rad}} + \mathcal{O}(\Delta t^2)$, preventing secular energy drift over arbitrarily long integration horizons. Across the entire $20{,}000$-step evolution, the maximum relative energy excursion stays bounded at $3.87 \times 10^{-10}$ for the small perturbation ($R_0 = 1.02$) and at $\uwvdShockDrift$ even under the $-35\%$ compression shock ($R_0 = 0.65$; Table~\ref{ch03:tab_exp8_shock} and Fig.~\ref{ch03:fig_hopfion_breathing}(a)).
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption[Experiment 8 collective-coordinate audit: Faddeev--Niemi breathing modes and $-35\%$ shock rebound]{Collective-coordinate numerical consistency illustration of symplectic Velocity--Verlet radial Faddeev--Niemi dynamics ($\Delta t = 0.002$, $20{,}000$ steps, $T = 40.0$, $\alpha = 1, \beta_4 = 1, |Q_H| = 1, M_{\mathrm{eff}} = 1$, \codeid{results_uwvd_v2_master.json}, Experiment~8; Lean~4.36.0 Identities~13--14 and zero-axiom Ledger Check~3).}
+\label{ch03:tab_exp8_shock}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccp{5.0cm}@{}}
+\toprule
+Dynamical Regime / Diagnostic & Measured Value & Analytical Benchmark & Relative Drift / Shift & Physical Conclusion \\
+\midrule
+Small pert.\ ($R_0 = 1.02$) frequency $\omega$ & $\uwvdBreathOmega$ & $\sqrt{2} = \uwvdBreathOmegaExact$ ($1.41411$ LP) & $\uwvdBreathErrPct\%$ ($<0.001\%$ vs.\ LP) & Exact Lindstedt--Poincar\'e softening \\
+Small pert.\ energy drift $\max|\Delta E|/E_0$ & $3.87 \times 10^{-10}$ & $0$ (symplectic) & $< 4\times 10^{-10}$ & Bounded shadow Hamiltonian over $T=40$ \\
+$-35\%$ shock ($R_0 = 0.65$) min radius $R_{\min}$ & $\uwvdShockRmin$ & $0.6500$ (Thm~\ref{ch03:thm_breathing_shock}) & $0.000\%$ & Zero collapse; immediate outward rebound \\
+$-35\%$ shock outer rebound $R_{\max}$ & $\uwvdShockRmax$ & $20/13 = 1.53846$ (Vieta) & $< 10^{-5}$ & Exact $R_{\min} R_{\max} = R_*^2$ turnaround \\
+$-35\%$ shock nonlinear frequency $\omega_{\mathrm{shock}}$ & $\uwvdShockOmega$ & $1.36661$ (phase int.) & $-3.37\%$ vs.\ $\sqrt{2}$ & Deeply nonlinear periodic oscillation \\
+$-35\%$ shock energy drift $\max|\Delta E|/E_0$ & $\uwvdShockDrift$ & $0$ (symplectic) & $< 3\times 10^{-7}$ & Stable non-dissipative collective breather \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_uwvd_08_hopfion_breathing_4d_casimir.png}
+  \caption[Faddeev--Niemi breathing and $-35\%$ shock rebound alongside 4D $D_4$ isotropy and fakeon Casimir saturation]{Three-panel verification from the UWVD~v2.1 master suite (\codeid{verify_uwvd_v2_10exp_master.py}): (a)~Experiment~8 1D collective-coordinate symplectic Velocity--Verlet illustration of the gauge-invariant Faddeev--Niemi radial oscillator ($|Q_H| = 1$, $R_* = 1.00$, exact $\omega_{\mathrm{FN}} = \sqrt{2} = \uwvdBreathOmegaExact$), showing harmonic breathing at $R_0 = 1.02$ ($\omega = \uwvdBreathOmega$, shift $\uwvdBreathErrPct\%$) and non-collapsing outward rebound under a $-35\%$ compression shock ($R_0 = 0.65$, $R_{\min} = \uwvdShockRmin$, Vieta rebound $R_{\max} = \uwvdShockRmax$, nonlinear $\omega = \uwvdShockOmega$, symplectic drift $\uwvdShockDrift$; Lean~Identities~13--14); (b)~Experiment~9 exact Euclidean $SO(4)$ quartic wave-speed isotropy ($O(k^4) \equiv 0$ 5-design) of the 4D $D_4$ ($24$-cell) Voronoi--Delaunay complex versus 4D hypercubic ($\uwvdFourDFactor\times$ suppression at $|\mathbf{k}|=1.5$, $\uwvdFourDFactorLowK\times$ at $|\mathbf{k}|=0.4$; Lorentzian isotropy requires Wick rotation; Chapter~2, Lean~Identities~6--7); (c)~Experiment~10 UV saturation of the discrete Casimir force under the canonical 4D double-quartic rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + s_{\min}^2 k^4)^{-2}$ ($\uwvdCasIrRatioE$ IR energy match, $\uwvdCasIrRatioF$ force match, finite turnover at $d/\sqrt{s_{\min}} = \uwvdCasPeakD$; Chapter~2, Lean~Identity~8).}
+  \label{ch03:fig_hopfion_breathing}
+\end{figure}
+
+% ==============================================================================
+\section{Inertial Mass, Gravitational Mass, and the Equivalence Principle for Closed Vortex Solitons (Experiments 4 and 7)}
+\label{ch03:sec_wep_vortices}
+
+\subsection{Relativistic Laue Stress Balance and Elimination of the Classical \texorpdfstring{$4/3$}{4/3} Anomaly}
+\label{ch03:subsec_laue_inertia}
+
+A celebrated historical trap in classical field theories of extended solitons---first uncovered by Abraham, Lorentz, and Poincar\'e for the classical electromagnetic electron---is the \emph{$4/3$ mass anomaly}: if one naively boosts a purely electrostatic field configuration that is \emph{not} in self-contained mechanical equilibrium, its electromagnetic field momentum equals $\mathbf{P}_{\mathrm{EM}} = \frac{4}{3}(E_{\mathrm{EM}}/c_0^2)\,\mathbf{v}$ instead of $(E_{\mathrm{EM}}/c_0^2)\,\mathbf{v}$, violating Lorentz covariance and breaking the Weak Equivalence Principle (WEP) unless auxiliary Poincar\'e stresses are added by hand.
+
+Remarkably, the global Faddeev--Niemi Derrick-bypass theorem proved in Section~\ref{ch03:sec_derrick_bypass} resolves the $4/3$ anomaly \emph{automatically and identically} for every closed helical wave soliton in UWVD~v2.1, without a single auxiliary field!
+
+\begin{theorem}[Exact Classical Equivalence $m_i \equiv m_g^{\mathrm{passive}} \equiv m_g^{\mathrm{active}} \equiv E_*/c_0^2$ for Closed Vortex Solitons]
+\label{ch03:thm_vortex_wep}
+Let $\mathcal{S}$ be a static, localized, closed helical wave-vortex soliton on a four-dimensionally covariant Voronoi--Delaunay wave substrate (Chapter~2), stabilized at its Derrick-bypass equilibrium radius $R_*$ ($E'(R_*) = 0$) with total rest energy $E_* = \int_{\mathbb{R}^3} T^{00}(\mathbf{x})\,\dd^3 x > 0$, where $T^{\mu\nu}$ is the symmetric, conserved ($\partial_\mu T^{\mu\nu} = 0$) Belinfante energy-momentum tensor of the wave-vortex field. Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Exact Laue stress cancellation and inertial mass $m_i = E_*/c_0^2$:} At equilibrium $R = R_*$, the integrated spatial stress tensor vanishes identically:
+  \begin{equation}
+    \int_{\mathbb{R}^3} T^{ij}(\mathbf{x})\,\dd^3 x \;=\; 0 \qquad (i, j \in \{1, 2, 3\}).
+    \label{ch03:eq_laue_zero}
+  \end{equation}
+  Consequently, under an active Lorentz boost to uniform velocity $\mathbf{v}$ ($\gamma = (1 - v^2/c_0^2)^{-1/2}$), the total soliton four-momentum transforms strictly as a covariant point-like four-vector,
+  \begin{equation}
+    P^\mu \;=\; \frac{1}{c_0}\int_{\Sigma_t} T^{\mu 0}\,\dd^3 x \;=\; \left(\gamma\,\frac{E_*}{c_0},\; \gamma\,\frac{E_*}{c_0^2}\,\mathbf{v}\right),
+    \qquad\Longrightarrow\qquad
+    m_i \;\equiv\; \frac{E_*}{c_0^2},
+    \label{ch03:eq_covariant_pmu}
+  \end{equation}
+  with zero $4/3$ anomaly.
+  \item \textbf{Passive gravitational mass $m_g^{\mathrm{passive}} = E_*/c_0^2$ via universal optical-metric redshift:} Placed in a slowly varying external gravitational capacity background $C(\mathbf{x}) = 1 + \Phi(\mathbf{x})/c_0^2 + \mathcal{O}(\Phi^2/c_0^4)$ ($|\nabla\Phi|\,R_* \ll c_0^2$) with optical metric $\dd s^2 = -C^2 c_0^2\,\dd t^2 + C^{-2}\,\dd\mathbf{x}^2$, every internal wave-vortex eigenfrequency redshifts uniformly as $\omega_{\mathrm{loc}}(\mathbf{x}) = C(\mathbf{x})\,\omega_0$ and the equilibrium soliton energy becomes $E_{\mathrm{loc}}(\mathbf{x}) = C(\mathbf{x})\,E_*$. The resulting gravitational force on the soliton center of energy is
+  \begin{equation}
+    \mathbf{F}_g \;=\; -\nabla E_{\mathrm{loc}}(\mathbf{x})
+    \;=\; -E_*\,\nabla C(\mathbf{x})
+    \;=\; -\frac{E_*}{c_0^2}\,\nabla\Phi(\mathbf{x}) \;+\; \mathcal{O}\!\left(\frac{\Phi}{c_0^2}\right)
+    \;\Longrightarrow\;
+    m_g^{\mathrm{passive}} \;\equiv\; \frac{E_*}{c_0^2} \;=\; m_i,
+    \label{ch03:eq_passive_mg}
+  \end{equation}
+  strictly independent of topological Hopf charge $Q_H$, knot type $T(p,q)$, and internal $1:1$ equipartition between quadratic gradient energy $E_2$ ($1/2$) and quartic Skyrme--Faddeev curvature energy $E_4$ ($1/2$).
+  \item \textbf{Active gravitational mass $m_g^{\mathrm{active}} = E_*/c_0^2$ via capacity-depletion Poisson sourcing:} In the static weak-field limit of the induced gravitational field equations (Chapter~2 and Chapter~\ref{ch04:su3_center_vortices_600cell}), the localized energy density $T^{00}(\mathbf{x})$ of the closed vortex sources the vacuum-capacity depletion $u(\mathbf{x}) \equiv 1 - C(\mathbf{x}) = -\Phi(\mathbf{x})/c_0^2$ via the discrete DEC Poisson equation $\Delta_0 u = \frac{4\pi G_{\mathrm{ind}}}{c_0^4}\,T^{00}$, yielding the exact exterior monopole capacity field
+  \begin{equation}
+    C(r) \;=\; 1 - \frac{G_{\mathrm{ind}}\,m_g^{\mathrm{active}}}{c_0^2\,r} + \mathcal{O}(r^{-2}),
+    \qquad
+    m_g^{\mathrm{active}} \;=\; \frac{1}{c_0^2}\int_{\mathbb{R}^3} T^{00}(\mathbf{x})\,\dd^3 x \;=\; \frac{E_*}{c_0^2} \;=\; m_i.
+    \label{ch03:eq_active_mg}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For Part~(1), static conservation $\partial_k T^{kj} = 0$ implies the exact divergence identity $\partial_k(x^i T^{kj}) = \delta^i_k T^{kj} + x^i \partial_k T^{kj} = T^{ij}$. Integrating over a ball $B_L$ of radius $L \to \infty$ and applying the divergence theorem gives
+\begin{equation}
+  \int_{\mathbb{R}^3} T^{ij}(\mathbf{x})\,\dd^3 x
+  \;=\; \lim_{L\to\infty}\oint_{\partial B_L} x^i T^{kj}\,\dd S_k \;=\; 0,
+\end{equation}
+provided $T^{kj}$ falls off faster than $r^{-3}$ at infinity (for a localized closed vortex ring or Hopfion, the dipole field decays as $|\mathbf{B}| \sim r^{-3}$, so $T^{kj} \sim |\mathbf{B}|^2 \sim r^{-6}$, guaranteeing rapid absolute convergence!). Taking the trace of Eq.~\eqref{ch03:eq_laue_zero} yields the exact Derrick virial relation: because the energy response to a uniform spatial dilation $\mathbf{x} \mapsto \lambda \mathbf{x}$ is $\frac{\dd E_{\mathrm{FN}}}{\dd \lambda}\big|_{\lambda=1} = -\int_{\mathbb{R}^3} T^{kk}\,\dd^3 x$, the stationarity condition $E'_{\mathrm{FN}}(R_*) = 0$ (Lean Identity~9) is literally equivalent to the vanishing trace $\int T^{kk}\,\dd^3 x = 0$: the positive inward gradient tension ($+\alpha R_*$) cancels the negative outward quartic Skyrme--Faddeev curvature pressure ($-\beta_4 |Q_H|^{3/2}/R_*$) identically! Boosting the rest-frame tensor $T'^{\mu\nu}$ to frame velocity $\mathbf{v}$ (choosing $\mathbf{v} = v\hat{\mathbf{e}}_1$) with Lorentz-contracted volume element $\dd^3 x = \gamma^{-1}\dd^3 x'$ yields
+\begin{align}
+  P^0 &\;=\; \frac{1}{c_0}\int \gamma^2\bigl(T'^{00} + \frac{v^2}{c_0^2} T'^{11}\bigr)\,\frac{\dd^3 x'}{\gamma}
+  \;=\; \gamma\,\frac{E_*}{c_0} + \gamma\frac{v^2}{c_0^3}\underbrace{\int T'^{11}\,\dd^3 x'}_{=\,0} \;=\; \gamma\,\frac{E_*}{c_0}, \\
+  P^1 &\;=\; \frac{1}{c_0}\int \gamma^2\frac{v}{c_0}\bigl(T'^{00} + T'^{11}\bigr)\,\frac{\dd^3 x'}{\gamma}
+  \;=\; \gamma\,\frac{E_*}{c_0^2}\,v + \gamma\frac{v}{c_0^2}\underbrace{\int T'^{11}\,\dd^3 x'}_{=\,0} \;=\; \gamma\,m_i\,v,
+\end{align}
+proving Eq.~\eqref{ch03:eq_covariant_pmu} identically.
+
+For Part~(2), write the static four-dimensional action of the closed vortex soliton in a slowly varying optical metric $g_{00} = -C(\mathbf{x})^2$, $g_{ij} = C(\mathbf{x})^{-2}\delta_{ij}$ (evaluated at the soliton center $\mathbf{x}_0$, so $C_0 \equiv C(\mathbf{x}_0)$ is effectively constant over the core scale $R_*$). Introducing locally orthonormal coordinates $\dd\hat{t} = C_0\,\dd t$ and $\dd\hat{\mathbf{x}} = C_0^{-1}\dd\mathbf{x}$ transforms the metric locally to exact flat Minkowski space $\eta_{\mu\nu}$. In these proper coordinates, the closed vortex equilibrates at its universal proper radius $\hat{R}_* = R_*$ with proper rest energy $\hat{E}_* = E_*$ (so its coordinate radius contracts subtly to $R_{\mathrm{coord}} = C_0 \hat{R}_*$ while its proper core structure is untouched!). The static action evaluated over coordinate time interval $\Delta t$ therefore equals
+\begin{equation}
+  S_{\mathrm{static}} \;=\; -\hat{E}_*\,\Delta\hat{t} \;=\; -E_*\,C(\mathbf{x}_0)\,\Delta t
+  \qquad\Longrightarrow\qquad
+  E_{\mathrm{loc}}(\mathbf{x}_0) \;=\; -\frac{\partial S_{\mathrm{static}}}{\partial \Delta t} \;=\; C(\mathbf{x}_0)\,E_*.
+  \label{ch03:eq_proper_action_redshift}
+\end{equation}
+Equivalently, every internal closed standing-wave mode of the soliton acts as a Compton-frequency optical clock~\cite{Lan2013} ticking at proper frequency $\hat{\omega} = E_*/\hbar$ and coordinate frequency $\omega_{\mathrm{loc}}(\mathbf{x}_0) = C(\mathbf{x}_0)\,E_*/\hbar$, so $E_{\mathrm{loc}}(\mathbf{x}_0) = \hbar\omega_{\mathrm{loc}}(\mathbf{x}_0) = C(\mathbf{x}_0) E_*$. Expanding $C(\mathbf{x}) = 1 + \Phi(\mathbf{x})/c_0^2$ yields $\mathbf{F}_g = -\nabla E_{\mathrm{loc}} = -(E_*/c_0^2)\nabla\Phi$, proving $m_g^{\mathrm{passive}} \equiv E_*/c_0^2 = m_i$ to all orders in internal binding and topological helicity.
+
+For Part~(3), integrating the static DEC Poisson equation $\Delta_0 u = \frac{4\pi G_{\mathrm{ind}}}{c_0^4} T^{00}$ (whose multipole expansion away from a compact source is determined uniquely by the zeroth moment $\int T^{00}\,\dd^3 x = E_*$, since $\int T^{kk}\,\dd^3 x = 0$ eliminates any active-mass pressure contribution in the Tolman integrand $\rho + 3p/c_0^2 = T^{00} + T^{kk}$!) immediately yields $u(r) = G_{\mathrm{ind}} E_* / (c_0^4 r) + \mathcal{O}(r^{-2})$, establishing $m_g^{\mathrm{active}} \equiv E_*/c_0^2 = m_g^{\mathrm{passive}} = m_i$.
+\end{proof}
+
+Notice how every piece of fundamental physics locks together in Theorem~\ref{ch03:thm_vortex_wep}: the exact $1:1$ Faddeev--Niemi virial equipartition (Theorem~\ref{ch03:thm_derrick_global}) guarantees $\int T^{kk}\,\dd^3 x = 0$, which simultaneously (a)~eliminates the classical $4/3$ inertial-mass anomaly, (b)~eliminates the Tolman $3p$ active-mass shift in $\int (T^{00} + T^{kk})\,\dd^3 x$, and (c)~pairs with universal optical-metric clock redshift to enforce $m_i = m_g^{\mathrm{passive}} = m_g^{\mathrm{active}}$ identically---matching modern experimental Weak Equivalence Principle tests at the $10^{-15}$ level (MICROSCOPE~\cite{Touboul2022}), torsion-balance E\"ot-Wash bounds~\cite{Schlamminger2008}, matter-wave atom interferometry~\cite{Asenbaum2020,Dobkowski2026}, Compton-clock mass measurements~\cite{Lan2013}, extended-body Mathisson--Papapetrou--Dixon dynamics~\cite{Dixon1970}, Casimir-energy gravitational weight theorems~\cite{Fulling2007}, and one-loop gravitational Ward--Takahashi identities~\cite{BroutEnglert1966,DonoghueHolsteinRobinett1984}.
+
+\subsection{Vortex-Well Refraction (Experiment 4) and \texorpdfstring{$1/r^2$}{1/r\textasciicircum 2} BCC Green's-Function Consistency on \texorpdfstring{$\uwvdNewtNv$}{221,184} Vertices (Experiment 7)}
+\label{ch03:subsec_exp4_exp7_bridge}
+
+To close the operational loop between the closed topological vortices constructed in this chapter and the emergent gravitational dynamics of Part~I, we synthesize two deterministic DEC numerical consistency illustrations executed directly on the BCC Voronoi--Delaunay complex:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Experiment~4 --- Symplectic BSW wave-packet refraction around a prescribed vortex well (\codeid{voronoi_dec_engine.py}):} On an $L = 6$ periodic BCC complex ($N_V = 432$, $N_E = 3{,}024$, $N_T = 2{,}592$), a prescribed localized closed-vortex mass well centered at $(3.0, 3.0, 3.0)$ depletes the vacuum wave capacity down to $C_{\min} = \uwvdRefrCmin$ (peak optical refractive index $n_{\max} = C_{\min}^{-2} = 1.683$). A localized right-moving wave packet launched at impact parameter $b = 1.15$ above the vortex core evolves under the energy-conserving symplectic Velocity--Verlet discretization of the optical wave equation $\ddot{\psi} = -C_v^4 \star_0^{-1} d_0^\top \star_1 d_0 \psi$ over $180$ steps ($\Delta t = 0.015$). Compared against an identical free-space wave packet ($C \equiv 1$), the vortex well bends the wave-packet energy centroid strictly \emph{toward} the closed vortex by $\Delta y = \uwvdRefrDy$ while retarding its forward propagation by a Shapiro delay lag $\Delta x = \uwvdRefrDx$, conserving total symplectic wave energy to relative drift $\uwvdRefrDrift$ (Fig.~\ref{ch03:fig_voronoi_wave_vortex}(c)).
+  \item \textbf{Experiment~7 --- Discrete $1/r^2$ BCC DEC Green's-function consistency on $L = 48$ BCC (\codeid{verify_uwvd_v2_10exp_master.py}):} Scaling the periodic BCC Voronoi--Delaunay complex up to $L = 48$ ($N_V = \uwvdNewtNv$ vertices, $N_E = 1{,}548{,}288$ edges, $N_T = 1{,}327{,}104$ tetrahedra) and solving the exact two-sublattice Bloch--Fourier DEC Poisson equation for the mutual capacity-depletion Green's-function energy $E_{\mathrm{int}}(r)$ of two localized closed vortices verifies the discrete PDE residual to $8.88 \times 10^{-16}$ (exact machine precision). Fitting $E_{\mathrm{int}}(r)$ across the continuum window $r \in [2.5, 8.6]$ along all three principal crystallographic rays ($[100]$, $[110]$, $[111]$) yields:
+  \begin{equation}
+    A_{\mathrm{Newt}} = \uwvdNewtA \;\;(\text{exact } 1),
+    \qquad
+    p_{E} = \uwvdNewtSlope \;\;(\text{exact } -1),
+    \qquad
+    p_{F} = \uwvdNewtForceSlope \;\;(\text{exact } -2),
+    \label{ch03:eq_exp7_newton}
+  \end{equation}
+  with maximum pointwise relative deviation from exact $-1/r$ of only $\uwvdNewtMaxErrPct\%$ and directional anisotropy across $[100]$ ($|r E_{\mathrm{int}}| = 1.00134$), $[110]$ ($1.00287$), and $[111]$ ($1.00409$) suppressed to just $\uwvdNewtAnisoPct\%$ (Fig.~\ref{ch03:fig_hopf_derrick_newton}(c); arithmetically cross-checked in zero-axiom Lean~4.36.0 Ledger Check~3, \codeid{ledger_exp6_exp7_exp8_thresholds} in \codeid{UWVD_Ledger_Checks.lean}).
+\end{enumerate}
+
+Table~\ref{ch03:tab_exp4_exp7} collects the synchronized numerical diagnostics of Experiments~4 and~7, confirming end-to-end that closed topological vortices on the BCC Voronoi--Delaunay substrate simultaneously carry quantized rest mass, resist collapse, obey the Weak Equivalence Principle, bend passing light waves with $\gamma_{\mathrm{PPN}} = 1$, and interact via the isotropic $1/r^2$ discrete DEC Green's function!
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption[Synchronized audit of vortex-well wave refraction (Experiment 4) and BCC $1/r^2$ Green's function (Experiment 7)]{Quantitative synthesis of vortex-gravity numerical consistency illustrations on 3D BCC Voronoi--Delaunay complexes (\codeid{results_uwvd_v2_master.json}, Experiments~4 and~7; zero-axiom Lean~4.36.0 Ledger Check~3).}
+\label{ch03:tab_exp4_exp7}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccp{5.0cm}@{}}
+\toprule
+Experiment & Mesh Scale $(L; N_V, N_E, N_T)$ & Measured Key Metrics & Exact Continuum Target & Physical Verification \\
+\midrule
+Exp~4: Wave Refraction & $L=6$; $(432, 3024, 2592)$ & $C_{\min}=\uwvdRefrCmin$, $n_{\max}=1.683$, $\Delta y=\uwvdRefrDy$, $\Delta x=\uwvdRefrDx$ & Attractive bending + Shapiro lag ($\Delta y, \Delta x < 0$) & Symplectic drift $\uwvdRefrDrift$; optical-metric illustration \\
+Exp~7: BCC $1/r^2$ Green's fn & $L=48$; $(\uwvdNewtNv, 1.55\mathrm{M}, 1.33\mathrm{M})$ & $A=\uwvdNewtA$, $p_E=\uwvdNewtSlope$, $p_F=\uwvdNewtForceSlope$, max dev $\uwvdNewtMaxErrPct\%$ & $A = 1$, $E \propto -r^{-1}$, $F \propto -r^{-2}$ & PDE res $8.88\times 10^{-16}$; directional aniso $\uwvdNewtAnisoPct\%$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ==============================================================================
+\section{Chapter 3 Synthesis and Transition to Non-Abelian \texorpdfstring{$SU(3)_c$}{SU(3)\_c} Center Vortices}
+\label{ch03:sec_synthesis}
+
+\begin{keyresult}{Chapter 3 Synthesis: Closed Voronoi Vortices, Chiral Hopfions, and Faddeev--Niemi Derrick-Bypass Mass}
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+  \item \textbf{Cohomological vortex closure and exact $T^3$ linking (Theorem~\ref{ch03:thm_vortex_closure}, Theorem~\ref{ch03:thm_ampere_t3}, Experiment~3A, Ledger Check~1):} Discrete Poincar\'e duality on the periodic 3D BCC Voronoi--Delaunay complex ($N_V = \uwvdBccV$, $N_E = \uwvdBccE$, $N_F = \uwvdBccF$, $N_T = \uwvdBccT$, Hodge orthogonality $\uwvdHodgeOrtho$) enforces exact topological closure $d_2 n \equiv 0 \iff \partial_1^* \gamma^* \equiv 0$, prohibiting open vortex ends and isolated monopoles. On an explicit $\uwvdVortEdges$-dual-edge vortex ring ($\max|d_2 n| = 0.0$), the discrete Amp\`ere--Coulomb solver achieves Coulomb residual $9.68\times 10^{-15}$ and curl residual $1.05\times 10^{-14}$; exact Gauss--Stokes harmonic return-flux cancellation ($0.953125 - (-0.046875) = \uwvdVortLk$) recovers exact integer linking and exact $\mathbb{Z}_3 = \uwvdZThreeDeg^\circ$ center-vortex Wilson holonomy.
+  \item \textbf{Chiral Beltrami Hopfion spectrum and 3D Gauss linking (Theorem~\ref{ch03:thm_chiral_pairing}, Theorem~\ref{ch03:thm_gauss_moffatt}, Experiments~3B and~6A):} Tetrahedral Whitney--N\'ed\'elec reconstruction diagonalizes the symmetric discrete helicity operator $\mathcal{H}_{ab}$ on the lowest $12$-mode transverse BCC shell, yielding $6$ left-handed ($-\uwvdBeltramiVal$) and $6$ right-handed ($+\uwvdBeltramiVal$) chiral Beltrami Hopfion eigenmode pairs flanking continuum $\pm 2\pi/L = \pm \uwvdBeltramiExact$. Periodic spectral quadrature ($N = 240$) illustrates 3D Gauss linking integrals across unlinked ($\Lk = 0$), positive/negative Hopf links ($\Lk = \pm \uwvdHopfLkPos$), and double-wound torus links ($\Lk = +\uwvdHopfLkDouble$) alongside Moffatt's exact $\mathcal{H} = \sum \Phi_i^2(\mathrm{Wr}_i + \mathrm{Tw}_i) + \sum_{i\neq j}\Phi_i\Phi_j\Lk_{ij}$ decomposition.
+  \item \textbf{Strictly gauge-invariant Faddeev--Niemi Derrick bypass and shock rebound (Theorems~\ref{ch03:thm_vakulenko_kapitansky}--\ref{ch03:thm_breathing_shock}, Experiments~6B and~8, Lean Identities~9--14 \& Ledger Check~3):} Explicitly rejecting non-gauge-invariant local $(\mathbf{A}\cdot\mathbf{B})^2$ terms (Remark~\ref{ch03:rem_reject_ab2}), UWVD~v2.1 adopts the strictly gauge-invariant Faddeev--Niemi functional $E_{\mathrm{FN}}[\mathbf{n}] = E_2 + E_4$ obeying the Vakulenko--Kapitansky Sobolev floor $E_{\mathrm{FN}} \ge c_{\mathrm{VK}} |Q_H|^{3/4}$ and collective radial functional $E_{\mathrm{FN}}(R; Q_H) = \alpha R + \beta_4 |Q_H|^{3/2}/R$ with exact global SOS factorization $E_{\mathrm{FN}}(R) - E_{\mathrm{FN}}(R_*) = \alpha(R - R_*)^2/R \ge 0$. At equilibrium $R_*(Q_H) = \sqrt{\beta_4/\alpha}\,|Q_H|^{3/4}$, the soliton obeys exact $1:1$ virial equipartition, carries sub-additive quantized rest mass $m_0 = 2\sqrt{\alpha\beta_4}\,|Q_H|^{3/4}/c_0^2$ ($E_* = \uwvdDerrickEStar$, $E'' = \uwvdDerrickStab$ at $|Q_H| = 1$, measured exponent $\uwvdDerrickVkExp$, $15.9\%$ binding at $|Q_H|=2$), and in the 1D collective-coordinate consistency illustration oscillates at $\omega_{\mathrm{FN}} = \sqrt{2} = \uwvdBreathOmegaExact$ (measured $\uwvdBreathOmega$, shift $\uwvdBreathErrPct\%$) while rebounding without collapse from a $-35\%$ compression shock ($R_{\min} = \uwvdShockRmin$, Vieta $R_{\max} = \uwvdShockRmax$, nonlinear $\omega = \uwvdShockOmega$, symplectic drift $\uwvdShockDrift$).
+  \item \textbf{Exact Equivalence Principle and emergent gravity coupling (Theorem~\ref{ch03:thm_vortex_wep}, Experiments~4 and~7):} Because Faddeev--Niemi Derrick-bypass stationarity $E'_{\mathrm{FN}}(R_*) = 0$ identically forces Laue stress cancellation $\int T^{ij}\,\dd^3 x = 0$, every closed helical vortex obeys $m_i \equiv m_g^{\mathrm{passive}} \equiv m_g^{\mathrm{active}} \equiv E_*/c_0^2$ without any $4/3$ anomaly, consistent with wave-packet refraction ($\Delta y = \uwvdRefrDy$, $\Delta x = \uwvdRefrDx$) and the isotropic $1/r^2$ discrete BCC Green's function on $\uwvdNewtNv$ vertices (slope $\uwvdNewtSlope$, anisotropy $\uwvdNewtAnisoPct\%$).
+\end{itemize}
+\end{keyresult}
+
+\begin{scopecomment}{Scope Boundary: Abelian Beltrami Hopfions vs.\ Non-Abelian $SU(3)_c$ Color Confinement}
+The closed Voronoi vortices, Beltrami eigenmodes, and Faddeev--Niemi Hopfion solitons analyzed in this chapter operate in the Abelian ($U(1)$ / $S^2$-director) wave-vortex sector, where localized stability requires conserved Hopf charge $Q_H \neq 0$ and the ambient vacuum supports massless linear spin-$1$ waves (photons). In the strong nuclear sector governed by non-Abelian $SU(3)_c$ gauge waves, two qualitatively new non-perturbative phenomena take over: (i)~closed vortex flux carries discrete $\mathbb{Z}_3$ center phases $\exp(\pm 2\pi\ii/3)$ ($120^\circ$, already previewed in Eq.~\eqref{ch03:eq_exp3a_z3}) whose percolation in four dimensions generates a linear confining area law and a strictly positive spectral mass gap $\Delta_{0^{++}} > 0$ even in the absence of quarks, and (ii)~the eight transverse non-Abelian $1$-form gluon waves screen spacetime curvature with opposite sign to scalar and fermionic waves ($A_1^{\text{pure } SU(3)} = -32 < 0$), decoupling pure Yang--Mills theory from gravity ($G \to 0$) while requiring the full Standard Model matter spectrum (and explicit UV matching to preserve $N_G = 48$ with $3\nu_R$) to flip the sign of induced gravitation to $G_{\mathrm{ind}} > 0$. We turn directly to that complete non-Abelian and curved-$S^3$ spectral architecture in Chapter~\ref{ch04:su3_center_vortices_600cell}.
+\end{scopecomment}

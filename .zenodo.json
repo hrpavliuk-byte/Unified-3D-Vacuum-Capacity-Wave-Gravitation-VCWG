@@ -1,12 +1,12 @@
 {
-  "title": "Unified 3D Vacuum-Capacity Wave Formulation of Unified Phase Dynamics (VCWG v3.0): Exact ADM/BSW Projection of the 4D Feynman Path-Contour Master-Functional, Complete 11-Chapter Monograph, Real-Data Cosmological Audit & 112 Lean 4.36.0 Theorems",
+  "title": "Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v2.1): Complete 550-Page Treatise, 10 Standalone DEC Benchmarks, Real-Data Galactic & Cosmological Audits, and Lean 4.36.0 Formal Verification",
   "upload_type": "publication",
   "publication_type": "book",
-  "publication_date": "2026-12-14",
-  "version": "3.0.0",
+  "publication_date": "2026-12-15",
+  "version": "4.0.0",
+  "language": "eng",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "language": "eng",
   "creators": [
     {
       "name": "Pavliuk, Hryhorii",
@@ -14,46 +14,51 @@
       "orcid": "0009-0000-0899-3463"
     }
   ],
-  "description": "<p><strong>VCWG v3.0.0 \u2014 Unified 3D Vacuum-Capacity Wave Formulation of Unified Phase Dynamics (Synchronized with Consolidated Monograph v2.8.3 &amp; Lean 4.36.0):</strong></p><p>This open-access 56-page, 11-chapter monograph (plus 4-page synthesis letter, 26 figures at 300 DPI, 22 verification engines, and bundled <strong>Lean 4.36.0</strong> formal verification suite of <strong>112 audited theorems / 767 exact checks, 0 sorry</strong>) transplants all fundamental 4D quantum-contour postulates of the Consolidated Research Treatise <em>Unified Phase Dynamics of Feynman Path Contours</em> (<code>v2.8.3</code>, Permanent Concept DOI <a href='https://doi.org/10.5281/zenodo.24747001'>10.5281/zenodo.24747001</a>) directly into the 3D Vacuum-Capacity Wave Gravitation framework.</p><p>Under this unification, VCWG v3.0 is proven to be the exact 3D ADM/BSW wave-optical dual representation of Unified Phase Dynamics (zero contradictions), closing all four open pathologies of standalone VCWG v2.5:</p><ul><li><strong>Derived G_ind &amp; Microphysics (G_bare &equiv; 0):</strong> Newton's constant and baseline vacuum energy &epsilon;<sub>0</sub> are derived from the 4D SM one-loop supertrace A<sub>1</sub> &gt; 0 (+0.038 Full SM; +0.521 SM+3&nu;<sub>R</sub>, curved-DEC sign flip), inheriting the dual-certified 0%-MC 4D SU(3) Voronoi&ndash;Delaunay bootstrap (<a href='https://doi.org/10.5281/zenodo.25141157'>10.5281/zenodo.25141157</a>), single-&tau;<sub>q</sub> 15-observable quark/PMNS/leptogenesis unification (&Sigma;m<sub>&nu;</sub> = 0.0609 eV), exact A<sub>4</sub> Strong CP syzygy (&theta;&#772; = 0), 11-chain SO(10) No-Go, and conformal inflation (N<sub>*</sub> = 55.57, n<sub>s</sub> = 0.9653, r = 0.0035).</li><li><strong>Retirement of 3D BPS Superluminal Scalar:</strong> Replaces Lorentz-breaking z = 3 BPS (c<sub>s</sub><sup>2</sup>/c<sup>2</sup> &isin; [10<sup>2</sup>, 6.2&times;10<sup>5</sup>]) with the 4D-covariant Schwinger form-factor E(&#9633;) and Anselmi fakeon (&lambda; &equiv; 1, &alpha; &equiv; 0, c<sub>T</sub> &equiv; c, 0 superluminal scalars, 0 fundamental gravitons).</li><li><strong>Milky Way Eilers+ (2019) Closure (0 DM Particle Params):</strong> Retires the 3-parameter 6.0 eV BEC polytrope (3.7&sigma; slope failure) in favor of horizon S<sup>1</sup><sub>&beta;H</sub>/S<sup>2</sup> null-winding Q<sub>D</sub>(Z) + collisionless cosh-dust, matching Eilers et al. (2019) to <strong>0.93% max two-sided deviation</strong> and slope <strong>&minus;1.579 km/s/kpc (+0.26&sigma;)</strong> alongside Gaia DR4 tidal screening (Diamond &chi;<sup>2</sup> = 3.09) and Cassini Q<sub>2</sub> (&minus;0.35&sigma;).</li><li><strong>Calibrator-Free Real-Data Cosmology:</strong> On Pantheon+ (N = 1,580, full 33 MB cov, no SH0ES calibrators) + DES-Dovekie (N = 1,820) + DESI DR2 (13&times;13) + Planck 2018 CHW + ACT DR6/PR4 + ISW + SDSS DR16 f&sigma;<sub>8</sub>, strictly NEC-obeying unimodular phase thawing (w &ge; &minus;1) outperforms flat &Lambda;CDM by &Delta;&chi;<sup>2</sup> = &minus;2.79 (&Delta;AIC = &minus;0.79) on Pantheon+ and &Delta;&chi;<sup>2</sup> = &minus;4.02 (&Delta;AIC = &minus;2.02) on DES-Dovekie while matching ACT DR6+PR4 CMB lensing within 0.5&sigma; (&minus;0.47&sigma; / &minus;0.52&sigma;) and A<sub>ISW</sub> within 1%.</li><li><strong>Regular Black Holes &amp; EC1:</strong> Retires Closure IV (&kappa;<sub>&minus;</sub>r<sub>&minus;</sub> = 2, 100% DEC violation) in favor of the exact S<sup>4</sup> spectral core (r<sub>0</sub><sup>dyn</sup> = 2.04 l<sub>P</sub>), smooth C<sup>&infin;</sup> core soliton, Closure III-SE (&kappa;<sub>&minus;</sub> &equiv; 0), and direct l = 2 RW echoes; unshielded R = 8.0 &mu;m <sup>208</sup>Pb QGEM (t<sub>&pi;</sub> = 0.1303 ms) tests quantized emergent geometry without a fundamental graviton.</li></ul>",
+  "description": "<p><strong>Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v2.1 / Release v4.0.0)</strong> is a comprehensive 550-page standalone monograph (5 Parts, 12 Chapters, 4 Technical Appendices, 58 publication-grade 300-DPI figures, and 411 references) presenting the dual wave-vortex exposition of <em>Unified Phase Dynamics of Feynman Path Contours</em> (UPD; Concept DOI <a href=\"https://doi.org/10.5281/zenodo.24747001\">10.5281/zenodo.24747001</a>) on isotropic 3D BCC and 4D D4 (24-cell) circumcentric Voronoi-Delaunay simplicial complexes.</p><ul><li><strong>Single Fundamental Scale &amp; Canonical 4D Double-Quartic Fakeon Filter:</strong> One microscopic dimensional input s_min = l_P^2 / N_G, regulated covariantly by F_LW^(2)(k^2) = (1 + s_min^2 k^4)^(-2) (physically representing the local superposition/sum of all short-distance virtual vacuum waves meeting symmetrically at a point rather than an independent propagating particle; OS2-violating exponential filter retired to a historical counterexample in Chapter 2; r_0 = 2 l_P framed explicitly as a benchmark core-radius ansatz).</li><li><strong>Exact 4D D4 Euclidean SO(4) Isotropy &amp; Official Field Content:</strong> Exact O(k^4) cancellation on the 24-cell D4 root-system 5-design (39.25x anisotropy suppression at k=1.5; 561.7x at k=0.4). Official field content SM + 3 nu_R retains N_G = 48 (A_1 = +1) via an explicit UV matching condition (xi_H = 1/8 in pure SM + 3 nu_R, or xi_Phi_R = 1/12 in gauged U(1)_{B-L}; uncompensated xi = 0 gives A_1 = +4 and N_G = 12).</li><li><strong>Strictly Gauge-Invariant Faddeev-Niemi Solitons:</strong> Chapter 3, Experiments 6B/8, and Lean 4 Identities 9-14 establish topological Hopfion stabilization via the gauge-invariant Skyrme-Faddeev functional E_FN = E_2 + E_4 (exact Vakulenko-Kapitansky scaling E_* proportional to |Q_H|^(3/4), exact breathing mode omega = sqrt(2), and survival of -35% collapse shocks).</li><li><strong>100% Standalone Reproducibility &amp; Real-Data Audits:</strong> Self-contained Python suite (<code>verify_uwvd_v2_10exp_master.py</code>, zero external folder dependencies) reproducing all 10 DEC wave-vortex benchmarks, the 38-bin Eilers et al. (2019, Table 1) Milky Way rotation curve (comparing both nominal M_b = 5.40e10 M_sun at 11.1% dev and 1-parameter baryonic normalization x1.41 at 0.93% vs linear fit, chi^2/dof = 11.71/37, 0 dark-matter parameters), and NEC-preserving cosmology against Pantheon+1580 (Delta AIC = -0.79) and DES-Dovekie1820 (Delta AIC = -2.02) + DESI DR2 + Planck 2018 + ACT DR6/PR4. Open frontiers (continuum 4D SU(3) crossover lemma L_cross, >3 sigma NuFIT 6.0 SK-atm tension of the tau_q branch delta_CP = +14.2 deg) are reported transparently.</li><li><strong>Stratified Lean 4.36.0 Verification:</strong> 18 universal ordered-field algebraic identities (<code>UWVD_Wave_Vortex_Formal_Proofs.lean</code>) and 4 separate zero-axiom arithmetic ledger consistency checks (<code>UWVD_Ledger_Checks.lean</code>) verified live on Lean 4.36.0 (0 sorry, 0 warnings, 0 custom axioms), bundled alongside 112 inherited companion UPD theorems whose independent external audit remains open.</li></ul>",
   "keywords": [
+    "Unified Wave-Vortex Dynamics",
     "Unified Phase Dynamics",
-    "Vacuum-Capacity Wave Gravitation",
-    "VCWG v3.0",
-    "Emergent Gravity",
-    "Feynman Path Contours",
-    "Pantheon+",
-    "DES-Dovekie",
-    "DESI DR2",
-    "Gaia DR4",
-    "Eilers Milky Way",
-    "Regular Black Holes",
-    "Lean 4 Formal Verification"
+    "Discrete Exterior Calculus",
+    "Voronoi-Delaunay complexes",
+    "4D D4 lattice isotropy",
+    "Faddeev-Niemi Hopfions",
+    "Double-quartic rational fakeon",
+    "Emergent gravity",
+    "4D SU(3) Yang-Mills",
+    "Milky Way rotation curve",
+    "Regular black holes",
+    "Lean 4 formal verification"
   ],
   "related_identifiers": [
     {
+      "identifier": "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
       "identifier": "10.5281/zenodo.24747001",
       "relation": "isSupplementTo",
-      "scheme": "doi"
+      "resource_type": "publication-book"
     },
     {
       "identifier": "10.5281/zenodo.24799502",
       "relation": "references",
-      "scheme": "doi"
+      "resource_type": "publication-article"
     },
     {
       "identifier": "10.5281/zenodo.25141157",
       "relation": "references",
-      "scheme": "doi"
+      "resource_type": "publication-article"
     },
     {
-      "identifier": "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG",
-      "relation": "isSupplementedBy",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours",
+      "identifier": "10.5281/zenodo.24500936",
       "relation": "references",
-      "scheme": "url"
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.24315867",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }

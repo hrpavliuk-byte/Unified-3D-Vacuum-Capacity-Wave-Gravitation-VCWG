@@ -1,0 +1,1225 @@
+% ==============================================================================
+% CHAPTER 1 --- UNIFIED WAVE-VORTEX DYNAMICS ON VORONOI-DELAUNAY COMPLEXES (UWVD v2.1)
+% Pure Wave & Closed-Vortex Ontology, Seven Axioms, Circumcentric BCC DEC,
+% Conformal Optical Metric (1PN/2PN), Timeless BSW Relational Time, and
+% Cartan-Maxwell-Minkowski Wave-Clock Universality / Quantum Galileo WEP.
+% ==============================================================================
+\chapter[Wave--Vortex Ontology, DEC Geometry, and BSW Relational Time]{Wave--Vortex Ontology on Voronoi--Delaunay Complexes, Discrete Exterior Calculus, Optical Metric Kinematics, and Relational Time}
+\label{ch01:ontology_dec_bsw}
+
+% ==============================================================================
+\section{The Wave--Vortex Paradigm and the End of Dualistic Spacetime}
+\label{ch01:sec_paradigm}
+
+Modern theoretical physics rests upon an unresolved fourfold ontological split. At the foundation of twentieth-century theory stand four conceptually incompatible primitives: (i)~a featureless smooth differentiable manifold $(\mathcal{M}, g_{\mu\nu})$ treated as a preexisting kinematic stage; (ii)~point-like elementary particles whose zero-radius worldlines generate infinite classical self-energies and ultraviolet quantum divergences; (iii)~an external, non-gravitating Newtonian or Minkowski clock parameter $t$ that vanishes the moment spacetime geometry becomes dynamical in canonical General Relativity~\cite{DeWitt1967}; and (iv)~an expanding roster of unobserved dark components---cold non-baryonic dark-matter particles, fundamental inflaton scalars, Peccei--Quinn axions, and elementary spin-2 gravitons---appended piecemeal to preserve continuum field equations across forty orders of magnitude in scale.
+
+Every major paradox of contemporary fundamental physics traces directly to seams between these four incompatible primitives. In perturbative quantum gravity, treating small fluctuations around a smooth manifold as elementary spin-2 point quanta produces the non-renormalizable two-loop Goroff--Sagnotti divergence proportional to the cube of the Weyl tensor~\cite{Goroff1986}. In canonical quantization, diffeomorphism invariance collapses the bulk Hamiltonian into local first-class constraints $\hat{\mathcal{H}}(\mathbf{x})\mathbf{\Psi} = 0$ and $\hat{\mathcal{D}}_i(\mathbf{x})\mathbf{\Psi} = 0$, erasing the external parameter $t$ and confronting quantum theory with the Problem of Time~\cite{Baierlein1962,DeWitt1967,PageWootters1983}. In classical field theory on flat $\mathbb{R}^3$, Derrick's scaling theorem~\cite{Derrick1964} forbids static, finite-energy, localized scalar solitons, forcing particle physics to posit structureless point sources instead of extended wave excitations. On galactic and cosmological scales, enforcing bare tree-level Einstein--Hilbert coupling without accounting for finite-bandwidth vacuum wave response forces either an invisible halo of non-baryonic dark matter or ad hoc modifications of Newtonian dynamics that shatter relativistic lensing and gravitational-wave speed bounds~\cite{Abbott2017,Boran2018}.
+
+This treatise develops a self-contained, deductive reconstruction of fundamental theoretical physics---termed \textbf{Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes (UWVD v2.1)}---that abolishes all four ontological seams at once. Rather than assembling spacetime, matter, time, and forces from separate postulates, UWVD derives every physical law from exactly two primitive mathematical objects living on a single microscopic discrete geometric substrate:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Propagating discrete $p$-form wave cochains} $\alpha^p \in C^p(K)$ supported on isotropic, circumcentric three-dimensional Body-Centered Cubic (BCC) and four-dimensional $D_4$ (24-cell) Voronoi--Delaunay simplicial complexes $(K, K^*)$ equipped with strictly positive circumcentric Hodge stars $\star_p > 0$~\cite{DesbrunDEC,ConwaySloane1999}; and
+  \item \textbf{Strictly closed topological dual vortices} $n \in \ker d_2 \subset C^2(K;\mathbb{Z}) \cong C_1(K^*;\mathbb{Z})$ ($d_2 n \equiv 0$)---quantized, monopole-free circulation cycles on the dual Voronoi 1-skeleton stabilized globally against three-dimensional collapse by the strictly gauge-invariant Faddeev--Niemi functional $E_{\mathrm{FN}}[\mathbf{n}] = E_2 + E_4$ carrying integer Hopf charge $Q_H \in \pi_3(S^2) = \mathbb{Z}$ ($E_* \propto |Q_H|^{3/4}$, Vakulenko--Kapitansky).
+\end{enumerate}
+
+Within this pure wave--vortex ontology, there are \emph{no} bare point particles, \emph{no} external background clock parameter $t$, \emph{no} bare tree-level gravitational coupling ($G_{\mathrm{bare}}^{-1} \equiv 0$), \emph{no} elementary spin-2 gravitons ($N_{\mathrm{grav}} \equiv 0$), \emph{no} bare cosmological constant ($\Lambda_{\mathrm{bare}} \equiv 0$), and \emph{no} non-baryonic dark-matter particles. Localized rest mass is the equilibrium standing-wave energy $m_0 = E(R_*)/c_0^2 > 0$ of a topologically closed, helically stabilized wave vortex. Macroscopic gravitation is the refractive optical response of the Voronoi--Delaunay wave substrate---parameterized by the dimensionless vacuum wave capacity $C(x) \in (0, 1]$ with conformal optical line element $\dd s^2 = -C(x)^2 c_0^2 \dd t^2 + C(x)^{-2}\dd\mathbf{x}^2$ and refractive index $n(x) = C(x)^{-2}$---whose nonlinear continuum dynamics locks uniquely into the induced unimodular Einstein field equations once vacuum standing-wave fluctuations are integrated out. Physical time is the relational Baierlein--Sharp--Wheeler (BSW) change parameter registered internally by the standing-wave phase oscillation of every closed vortex soliton.
+
+\begin{scopecomment}{Discrete Poincar\'e--Hodge Duality with Unified Phase Dynamics (UPD)}
+Throughout this monograph, UWVD~v2.1 is developed autonomously from its seven wave--vortex axioms on $(K, K^*)$ without subordination to external entropic-gravity conjectures or prize-problem framing. At the same time, UWVD stands in exact mathematical equivalence---via discrete Poincar\'e--Hodge duality on a circumcentric Voronoi--Delaunay complex $(K, K^*)$---to our companion loop-space formulation, \emph{Unified Phase Dynamics of Feynman Path Contours} (UPD; permanent Concept DOI \href{https://doi.org/10.5281/zenodo.24747001}{\texttt{10.5281/zenodo.24747001}})~\cite{PavliukMonograph}. Under the isomorphism $C^p(K) \cong C_{D-p}(K^*)$ induced by the circumcentric Hodge star $\star_p$, every primal Wilson-loop holonomy contour $\Sigma \subset K$ in UPD corresponds bijectively to the dual vortex flux cycle $n \in C_1(K^*;\mathbb{Z})$ piercing its bounding Stokes sheet, while the contour master-functional $\mathbf{\Psi}[\Sigma]$ maps directly onto the propagating wave-cochain amplitude on $(K, K^*)$. Readers familiar with the path-contour formulation~\cite{PavliukMonograph,PavliukSAEG,PavliukYM4D} will therefore recognize every physical observable and every verified numerical invariant across both dual languages, while the present treatise executes the complete deductive chain strictly within the wave--vortex Discrete Exterior Calculus framework.
+\end{scopecomment}
+
+The architecture of this opening chapter establishes the complete kinematic and variational foundation of UWVD~v2.1 in six logical stages. Section~\ref{ch01:sec_seven_axioms} codifies the seven axioms of the theory in formal mathematical statements, pairing each axiom with its discrete operator, empirical diagnostic, and Lean~4.36.0 machine-checked algebraic identity. Section~\ref{ch01:sec_dec_bcc} constructs the periodic 3D BCC Voronoi--Delaunay simplicial complex from first principles, proves its strict circumcentric positivity ($\star_0, \star_1, \star_2, \star_3 > 0$), proves the discrete Hodge--de~Rham orthogonal decomposition theorem on $C^1(K)$, and audits Live DEC Experiment~1 ($\uwvdBccV$ vertices, $\uwvdBccE$ edges, $\uwvdBccF$ faces, $\uwvdBccT$ tetrahedra, exact nilpotency, exact $T^3$ Betti numbers, and curl--grad orthogonality residual $\uwvdHodgeOrtho$). Section~\ref{ch01:sec_optical_metric} derives the vacuum wave capacity $C(x)$, the conformal optical metric $n(x) = C(x)^{-2}$, exact first-order post-Newtonian matching $\gamma_{\mathrm{PPN}} \equiv 1$, strict Shapiro wave slowdown, and 1PN-exact ($\beta_{\mathrm{PPN}} = \gamma_{\mathrm{PPN}} = 1$) plus 2PN temporal Schwarzschild matching (Lean~4.36.0 Identities~1--3), confronting Solar System optical-deflection and timing benchmarks. Section~\ref{ch01:sec_bsw_time} resolves the Problem of Time via the timeless Baierlein--Sharp--Wheeler variational principle, proves global minimization of the relational lapse via exact square factorization (Lean~4.36.0 Identity~4), establishes closure of the classical Dirac hypersurface-deformation algebra, derives unitary Page--Wootters conditional evolution inside a timeless wave state, and proves bare vacuum-energy decoupling under unimodular volume-preserving diffeomorphisms $\mathrm{SDiff}(\mathcal{M})$. Section~\ref{ch01:sec_wave_clocks_wep} establishes Cartan--Maxwell--Minkowski wave-clock universality from moving standing-wave cavities, audits precision atomic, muon-ring, and orbital clock benchmarks, derives universal WKB free fall and the UV-finite one-loop gravitational Ward--Takahashi identity ($m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}} \equiv 1$), and confronts all five landmark classical and Quantum Galileo Equivalence Principle experiments. Section~\ref{ch01:sec_synthesis} synthesizes the chapter's verified results and frames the covariant four-dimensional completion developed in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}.
+
+% ==============================================================================
+\section{The Seven Foundational Axioms of UWVD v2.1}
+\label{ch01:sec_seven_axioms}
+
+To place the entire 450-page treatise on an airtight deductive footing---where no hidden assumptions, free dark-sector parameters, or unstated regularization choices can enter later chapters---we state all seven axioms of \emph{Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes} at the outset. Each axiom specifies a single irreducible mathematical structure; every subsequent theorem, differential equation, particle-spectrum bound, galactic rotation curve, cosmological fit, and laboratory signal in Chapters~1--12 is a logical consequence of Axioms~\ref{ch01:ax_substrate}--\ref{ch01:ax_clocks_qgem}.
+
+\begin{axiom}[Isotropic Circumcentric Voronoi--Delaunay Simplicial Substrate]
+\label{ch01:ax_substrate}
+Physical space (in three-dimensional canonical slices) and Euclideanized spacetime (in four-dimensional covariant histories) are fundamentally discrete, well-centered, circumcentric Voronoi--Delaunay dual cell complexes $(K, K^*)$ governed by a \textbf{single fundamental dimensional scale}: the minimal elementary four-cell area scale $s_{\min} = \ell_P^2 / N_G$ ($s_{\min} = \ell_P^2 / 48 = \MfSminVal\,\mathrm{m}^2$ at the UV-matched canonical channel count $N_G = 48$). Whenever a strong-field saturation core radius is introduced phenomenologically, the treatise uses the derived benchmark ansatz $r_0 = \kappa_0\ell_P = 2\sqrt{N_G s_{\min}} = \MfRZeroVal\,\mathrm{m}$ with dimensionless benchmark parameter $\kappa_0 = 2$, which is \emph{not} a second independent fundamental scale. In the flat infrared background, the primal Delaunay triangulation $K$ and its circumcentric Voronoi dual $K^*$ realize the maximally isotropic three-dimensional Body-Centered Cubic (BCC) honeycomb (truncated-octahedron Voronoi cells) on spatial slices $\Sigma_3$ and the four-dimensional $D_4$ root lattice (self-dual regular 24-cell Voronoi honeycomb, coordination number $z = 24$) in four Euclidean dimensions, curving smoothly into regular spherical polytopal complexes (such as the 600-cell $S^3$) under positive curvature. Every primal $p$-simplex $\sigma^p \in K$ ($0 \le p \le D$) and its dual $(D-p)$-cell $\star\sigma^p \in K^*$ satisfy strict circumcentric positivity:
+\begin{equation}
+  \star_p(\sigma^p) \;\equiv\; \frac{|\star\sigma^p|}{|\sigma^p|} \;>\; 0
+  \qquad \forall\,\sigma^p \in K,\quad p \in \{0, 1, \dots, D\}.
+  \label{ch01:eq_ax1_hodge_pos}
+\end{equation}
+\end{axiom}
+
+Axiom~\ref{ch01:ax_substrate} immediately replaces naive simple-cubic ($\mathbb{Z}^3$) and hypercubic ($\mathbb{Z}^4$) lattices---which suffer permanent $\mathcal{O}(k^4)$ rotational symmetry breaking---with circumcentric Voronoi--Delaunay complexes. As proved in Section~\ref{ch01:sec_dec_bcc} and Chapter~\ref{ch02:covariant_4d_isotropy_gravity}, the strict positivity~\eqref{ch01:eq_ax1_hodge_pos} guarantees positive-definite wave kinetic norms and exact discrete Hodge--de~Rham splitting, while the 4D $D_4$ (24-cell) root-system 5-design and Weyl group $W(F_4)$ annihilate $\mathcal{O}(k^4)$ \textbf{Euclidean $SO(4)$} dispersion anisotropy \emph{identically} (Lean~4.36.0 Identity~6, \codeid{uwvd_4d_d4_voronoi_exact_o4_isotropy}; passage to Lorentzian isotropy requires Wick rotation of the 4D Euclidean lattice).
+
+\begin{axiom}[Pure $p$-Form Wave Cochain Kinematics and Exact Nilpotency]
+\label{ch01:ax_waves}
+All fundamental field degrees of freedom are discrete differential $p$-form wave cochains $\alpha^p \in C^p(K;\mathbb{R})$ (or Lie-algebra-valued 1-form connections on the unified bundle $\mathcal{G} = U(1)_Y \times SU(2)_L \times SU(3)_c \times \mathrm{Spin}(3,1)$) assigning real or algebra-valued circulation integrals to oriented $p$-simplices $\sigma^p \in K$. Spatial differential operators are realized exclusively by the metric-independent topological coboundary matrices $d_p : C^p(K) \to C^{p+1}(K)$ and their metric-dependent Hodge codifferentials $\delta_p : C^p(K) \to C^{p-1}(K)$:
+\begin{equation}
+  d_{p+1} \circ d_p \;\equiv\; 0,
+  \qquad
+  \delta_p \;\equiv\; (-1)^{D(p-1)+1}\,\star_{p-1}^{-1}\,d_{p-1}^\top\,\star_p,
+  \qquad
+  \Delta_p \;\equiv\; d_{p-1}\delta_p + \delta_{p+1} d_p,
+  \label{ch01:eq_ax2_dec_ops}
+\end{equation}
+which preserve discrete gauge invariance, exact Bianchi identities, and exact orthogonal separation of longitudinal ($\operatorname{im} d_{p-1}$), transverse ($\operatorname{im} \delta_{p+1}$), and topological harmonic ($\ker \Delta_p \cong H^p(K;\mathbb{R})$) wave polarizations at every lattice scale.
+\end{axiom}
+
+\begin{axiom}[Topological Closure of Dual Vortices and Gauge-Invariant Faddeev--Niemi Rest-Mass Quantization]
+\label{ch01:ax_vortices}
+All localized matter excitations---leptons, quarks, glueballs, and composite hadrons---arise strictly as \textbf{closed topological vortices} on the dual Voronoi 1-skeleton $K^*$, represented by integer-valued primal 2-cocycles $n \in C^2(K;\mathbb{Z}) \cong C_1(K^*;\mathbb{Z})$ obeying exact topological closure (zero open vortex endpoints or bare magnetic monopoles):
+\begin{equation}
+  d_2 n \;\equiv\; 0,
+  \qquad
+  \oint_{\gamma} A \;=\; 2\pi\,\Lk(\gamma, \gamma^*) \;\in\; 2\pi\mathbb{Z}
+  \quad \bigl(\text{or } \tfrac{2\pi}{3}\mathbb{Z}\text{ for }SU(3)_c\text{ center vortices}\bigr).
+  \label{ch01:eq_ax3_closure}
+\end{equation}
+Three-dimensional knotted vortex solitons modeled by a unit-vector order parameter $\mathbf{n} : \mathbb{R}^3 \to S^2$ carrying integer Hopf invariant $Q_H \in \pi_3(S^2) = \mathbb{Z}$ are stabilized globally against Derrick collapse by the strictly gauge-invariant Faddeev--Niemi Skyrme--Faddeev energy functional $E_{\mathrm{FN}}[\mathbf{n}] = E_2[\mathbf{n}] + E_4[\mathbf{n}] = \frac{\kappa_2}{2}\int |\nabla\mathbf{n}|^2\,\dd^3 x + \frac{\kappa_4}{2}\int |\mathbf{B}|^2\,\dd^3 x$ with $B_k \equiv \frac{1}{2}\epsilon_{kij}\,\mathbf{n}\cdot(\partial_i\mathbf{n}\times\partial_j\mathbf{n})$ (with zero gauge-noninvariant $(\mathbf{A}\cdot\mathbf{B})^2$ or $\mathcal{H}^2/R^3$ terms). Under radial rescaling, $E_2 \propto R^{+1}$ and $E_4 \propto |Q_H|^{3/2} R^{-1}$ yield the strictly convex collective potential $E_{\mathrm{FN}}(R) = \alpha R + \beta_4 |Q_H|^{3/2}/R$ ($E''(R_*) = 2\alpha/R_* > 0$, exact virial equipartition $E_2(R_*) = E_4(R_*)$) with quantized positive rest mass obeying the Vakulenko--Kapitansky scaling $m_0 = E_*/c_0^2 \propto |Q_H|^{3/4}$ (Chapter~3, Lean~4.36.0 Identities~9--14).
+\end{axiom}
+
+\begin{axiom}[Vacuum Wave Capacity $C(x)$, Conformal Optical Metric, and Zero Bare Gravity]
+\label{ch01:ax_capacity}
+The microscopic action contains \textbf{zero bare Einstein--Hilbert coupling} ($G_{\mathrm{bare}}^{-1} \equiv 0$), \textbf{zero fundamental spin-2 gravitons} ($N_{\mathrm{grav}} \equiv 0$), and \textbf{zero bare cosmological constant} ($\Lambda_{\mathrm{bare}} \equiv 0$). Localized closed-vortex energy density depletes the dimensionless vacuum wave capacity $C(x) \in (0, 1]$ from its flat-vacuum ceiling $C = 1$, subject to the non-negative vacuum-depletion floor $\varepsilon_{\mathrm{vac}} = \varepsilon_0 - \rho_{\mathrm{eff}} \ge 0$, parametrized in strong-field phenomenology by the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$; $\varepsilon_0 = \frac{3c_0^4}{8\pi G_{\mathrm{ind}} r_0^2} = \MfEpsZeroVal\,\mathrm{J\,m}^{-3}$, not a second fundamental scale beyond $s_{\min} = \ell_P^2/N_G$). In the static weak-to-intermediate optical regime, spatial gradients of $C(x)$ govern all wave propagation through a single conformal optical metric with isotropic refractive index $n(x) = C(x)^{-2}$ and local phase speed $c_{\mathrm{loc}}(x) = C(x)^2 c_0$:
+\begin{equation}
+  \dd s^2 \;=\; -C(x)^2 c_0^2\,\dd t^2 + C(x)^{-2}\,\dd\mathbf{x}^2,
+  \qquad
+  n(x) \;=\; \frac{c_0}{c_{\mathrm{loc}}(x)} \;=\; C(x)^{-2}.
+  \label{ch01:eq_ax4_optical}
+\end{equation}
+At the macroscopic level, integrating out the one-loop standing-wave spectrum of the treatise's official field content $\mathrm{SM} + 3\nu_R$ ($N_s = 4$, $N_W = 48$, $N_v = 12$) on a dynamical coframe $e^a{}_\mu$ induces the finite attractive Newton constant $G_{\mathrm{ind}}^{-1} = A_1 / (48 s_{\min}) > 0$ ($N_G = 48 / A_1$, $A_1 = N_s(1-6\xi_H) + N_W - 4 N_v$) and locks nonlinear infrared geometry uniquely to the Einstein field equations. At $\xi_H = 0$, uncompensated $\mathrm{SM} + 3\nu_R$ yields $A_1 = +4 \implies N_G = 12$ ($M_{\mathrm{UV}} = 2\sqrt{3}\,M_{\mathrm{Pl}}$), whereas minimal SM ($N_W = 45, \xi_H = 0$) yields $A_1 = +1 \implies N_G = 48$; retaining canonical $N_G = 48$ ($A_1^{\mathrm{tot}} = +1$) with $3\nu_R$ requires an explicit UV matching condition: either $\xi_H(M_{\mathrm{UV}}) = 1/8$ in pure $\mathrm{SM} + 3\nu_R$ ($4(1 - 6/8) + 48 - 48 = +1$) or $\xi_{\Phi_R}^* = 1/12$ in gauged $U(1)_{B-L}$ ($4 + 2(1 - 6/12) + 48 - 4\cdot 13 = +1$; Lean~4.36.0 Identity~15, \codeid{uwvd_induced_gravity_supertrace_and_uv_matching}).
+\end{axiom}
+
+\begin{axiom}[Covariant 4D Double-Quartic Rational Fakeon Propagator $G_{\mathrm{LW}}^{(2)}(k)$ and Unitarity]
+\label{ch01:ax_covariant_uv}
+Ultraviolet wave propagation across minimal Voronoi 4-cells is regulated strictly covariantly in four dimensions by the \textbf{sole canonical UV regulator} of the treatise: the covariant 4D double-quartic rational fakeon propagator (with dimensionless $s_{\min}^2 k^4$ and $s_{\min}^2 \Box^2$ in natural units $\hbar = c_0 = 1$, where $[s_{\min}] = L^2$), operating below the OS2-reflection-positive discrete depletion floor $\mu_{\mathrm{floor}} = \hbar c_0 / r_0 = \EgMuFloorGeV\,\mathrm{GeV}$ (set by the derived benchmark core ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, $\kappa_0 = 2$):
+\begin{equation}
+  G_{\mathrm{LW}}^{(2)}(k) \;=\; \frac{1}{k^2\bigl(1 + s_{\min}^2 k^4\bigr)^2},
+  \qquad
+  \mathcal{A}_{\mathrm{fakeon}}(s) \;=\; \frac{1}{2}\Bigl[\mathcal{A}(s + \ii\epsilon) + \mathcal{A}(s - \ii\epsilon)\Bigr]_{\text{heavy cuts}}.
+  \label{ch01:eq_ax5_fakeon}
+\end{equation}
+Physically, subtracting the single propagating massless wave $1/k^2$ leaves the pure short-distance fakeon sector $\Delta G_{\mathrm{fakeon}}(x-y) = \int \frac{\dd^4 k}{(2\pi)^4}\ee^{\ii k\cdot(x-y)}[F_{\mathrm{LW}}^{(2)}(k^2) - 1]/k^2$, which is not an independent propagating particle but the \textbf{local superposition (sum) of all short-distance virtual vacuum waves meeting symmetrically at a given point $x$} inside an elementary 4D Voronoi four-volume ($\sqrt{s_{\min}} \times \tau_{\mathrm{acausal}}$). Because incoming (retarded) and outgoing (advanced) virtual modes superpose symmetrically at $x$, they enter via the half-sum~\eqref{ch01:eq_ax5_fakeon} with $\operatorname{Im}\mathcal{A}_{\mathrm{fakeon}}^{\mathrm{heavy}} \equiv 0$, smoothing point singularities without radiating energy to infinity. The earlier entire exponential filter $\mathcal{E}(\Box) = \exp(-s_{\min}^2 \Box^2)$ was explicitly \textbf{retired} because it violates Euclidean Osterwalder--Schrader reflection positivity (OS2) and suffers complex-$k_0$ Wick-rotation blow-up; it appears in Chapter~\ref{ch02:covariant_4d_isotropy_gravity} solely as a historical counterexample. Four-dimensional covariance together with the unique spin-2/spin-0 curvature projector lock ($C\mathcal{F}_{\mathrm{UV}}(\Box)C - \frac{1}{3}R\mathcal{F}_{\mathrm{UV}}(\Box)R$) eliminates the pathological 3D BPS superluminal scalar identically ($\lambda \equiv 1$, $\alpha \equiv 0$), locks tensor gravitational-wave speed to $c_T \equiv c_0$, renders all multi-loop diagrams ($L \ge 2$) and Casimir wave channels ultraviolet-finite, and preserves optical-theorem unitarity ($S^\dagger S = \mathbf{1}$) without Ostrogradsky ghosts across the shielding margin $M_{\mathrm{UV}}/\mu_{\mathrm{floor}} = 8\sqrt{3} = \EgShieldMargin$ (at benchmark $\kappa_0 = 2$ and UV-matched $N_G = 48$).
+\end{axiom}
+
+\begin{axiom}[Timeless BSW Relational Lapse and Unimodular Volume Preservation $\mathrm{SDiff}(\mathcal{M})$]
+\label{ch01:ax_bsw_sdiff}
+No external background time coordinate $t$ enters the fundamental dynamics. Configuration histories on foliated Voronoi--Delaunay slices $\Sigma_\lambda$ extremize the foliation-reparametrization-invariant Baierlein--Sharp--Wheeler (BSW) variational action,
+\begin{equation}
+  S_{\mathrm{BSW}} \;=\; \int \dd\lambda\;\mathcal{L}_{\mathrm{BSW}},
+  \qquad
+  \mathcal{L}(N) \;=\; \frac{T}{N} + N V
+  \;\xrightarrow{\;N = N_* = \sqrt{T/V}\;}\;
+  \mathcal{L}_{\mathrm{BSW}} \;=\; 2\sqrt{T\,V},
+  \label{ch01:eq_ax6_bsw}
+\end{equation}
+subject to volume-preserving unimodular diffeomorphisms $\mathrm{SDiff}(\mathcal{M})$ fixing the four-volume density $\det(e^a{}_\mu) = \omega_0(x)$. Unimodular invariance algebraically decouples all constant zero-point vacuum energy from spacetime curvature ($\Omega_\Lambda^{\mathrm{bare}} \equiv 0$), while internal physical time emerges relationally from Page--Wootters phase correlations between standing-wave clock subsystems inside a timeless constrained state $\hat{\mathcal{H}}\mathbf{\Psi} = 0$.
+\end{axiom}
+
+\begin{axiom}[Single-Frame Wave-Clock Universality and Two-Boundary Standing-Wave Correlations]
+\label{ch01:ax_clocks_qgem}
+All Standard Model matter vortices and gauge wave cochains solder universally to the single emergent coframe $e^a{}_\mu(x)$ (inducing $g_{\mu\nu} = \eta_{ab} e^a{}_\mu e^b{}_\nu$) with identically vanishing non-universal scalar dilaton couplings ($d_e \equiv d_g \equiv d_{\hat{m}} \equiv 0$). Consequently: (i)~every massive closed-vortex clock experiences universal optical/kinematic time dilation $\dd\tau/\dd t = C(\mathbf{x})\sqrt{1 - v^2/(C^4 c_0^2)}$; (ii)~monopole free fall obeys the classical and UV-finite one-loop quantum Weak Equivalence Principle $m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}} \equiv 1$ via the $\mathrm{SDiff}(\mathcal{M})$ gravitational Ward--Takahashi identity; and (iii)~quantum entanglement---including Bell/CHSH/GHZ correlations and mesoscopic gravitational entanglement witnesses (QGEM, $\Phi_{\mathrm{ent}} = G_{\mathrm{ind}} m_1 m_2 \tau / (\hbar d) > 0$)---arises from two-boundary standing-wave boundary quantization on $(K, K^*)$ without retrocausal signaling, where specifically QGEM entanglement is mediated by the branch-dependent constrained Newtonian potential (a non-classical longitudinal gravitational mediator in coherent branch superposition, requiring no on-shell radiative spin-2 gravitons, $N_{\mathrm{grav}} = 0$).
+\end{axiom}
+
+Table~\ref{ch01:tab_seven_axioms} summarizes the seven foundational axioms of UWVD~v2.1 alongside their core mathematical operators, deterministic verification benchmarks, and Lean~4.36.0 algebraic identities and arithmetic ledger checks.
+
+\begin{table}[!htbp]
+\centering
+\caption[The Seven Foundational Axioms of UWVD v2.1]{Complete architectural map of the Seven Foundational Axioms of Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes (UWVD~v2.1), linking each postulate to its discrete DEC/continuum operator, numerical benchmark, and Lean~4.36.0 algebraic identity or ledger check.}
+\label{ch01:tab_seven_axioms}
+\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{4.3cm}X@{}}
+\toprule
+Axiom & Core Structure & Key Mathematical Identity & Verification \& Lean~4.36.0 Link \\
+\midrule
+Axiom~\ref{ch01:ax_substrate} & Circumcentric BCC / 4D $D_4$ ($s_{\min}$ sole scale) & $\star_p = |\star\sigma^p|/|\sigma^p| > 0$; Eucl.\ $SO(4)$ $\mathcal{O}(k^4) \equiv 0$ on $D_4$ & Exp~1 ($\min\star_1 = 0.125$), Exp~2 ($\uwvdIsoFactor\times$), Exp~9 ($\uwvdFourDFactor\times$/$\uwvdFourDFactorLowK\times$); Lean Ids~5--7; LC~1 \\
+Axiom~\ref{ch01:ax_waves} & Discrete $p$-form wave cochains & $d_{p+1}d_p \equiv 0$; $C^1 = \operatorname{im}d_0 \oplus_\perp \operatorname{im}\delta_2 \oplus_\perp \mathcal{H}^1$ & Exp~1 ($\max|d_{p+1}d_p| = 0$, ortho $\uwvdHodgeOrtho$, $b_0=1, b_1=3$) \\
+Axiom~\ref{ch01:ax_vortices} & Closed dual vortices (Faddeev--Niemi) & $d_2 n \equiv 0$; $E_{\mathrm{FN}}[\mathbf{n}] = E_2 + E_4$; $E_* \propto |Q_H|^{3/4}$ & Exp~3 ($\Lk = 1$, $\mathbb{Z}_3 = 120^\circ$, 6 chiral pairs), Exps~6 \& 8; Lean Ids~9--14; LC~1, 3 \\
+Axiom~\ref{ch01:ax_capacity} & Capacity $C(x)$ \& $\mathrm{SM}+3\nu_R$ induced $G$ & $n = C^{-2}$, $\gamma = \beta = 1$; $G_{\mathrm{bare}}^{-1}\equiv 0$; $N_G = 48/A_1$ & Exp~4 ($\Delta y = \uwvdRefrDy$), Exp~5 ($\uwvdSixScreenPct\%$ at $t=0.15$), Exp~7 (slope $\uwvdNewtSlope$); Lean Ids~1--3, 15; LC~2--3 \\
+Axiom~\ref{ch01:ax_covariant_uv} & Sole canonical 4D fakeon $G_{\mathrm{LW}}^{(2)}$ & $\lambda \equiv 1, \alpha \equiv 0, c_T \equiv c_0$; $G_{\mathrm{LW}}^{(2)} = [k^2(1+s_{\min}^2 k^4)^2]^{-1}$ & Exp~10 (IR $\uwvdCasIrRatioE$, UV peak $\uwvdCasPeakD$); $I_{\mathrm{GS}}^{(2)} = \EgIGSLW$; exp retired; Lean Id~8 \\
+Axiom~\ref{ch01:ax_bsw_sdiff} & Timeless BSW \& $\mathrm{SDiff}(\mathcal{M})$ & $L(N) - 2N_*V = V(N-N_*)^2/N \ge 0$; $\Omega_\Lambda^{\mathrm{bare}}\equiv 0$ & Symplectic Verlet drift $\uwvdRefrDrift$; PW residual $\StOnePWRes$; Lean Ids~4, 17 \\
+Axiom~\ref{ch01:ax_clocks_qgem} & Single-frame clocks \& QGEM & $d_e \equiv 0 \implies m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}} \equiv 1$; constrained $\Phi_{\mathrm{ent}} > 0$ & 5/5 WEP/SEP tests ($\le \EgMaxPullSigma\sigma$); Ward $< \qgWardMaxErr$; no radiative gravitons ($N_{\mathrm{grav}}=0$) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\section{Discrete Exterior Calculus on Circumcentric 3D BCC Voronoi--Delaunay Complexes}
+\label{ch01:sec_dec_bcc}
+
+Before deriving optical gravitation or relational time, we must construct the microscopic mathematical arena of Axioms~\ref{ch01:ax_substrate} and~\ref{ch01:ax_waves} with complete geometric and algebraic precision. Standard lattice field theory defaults to Cartesian hypercubic grids $\mathbb{Z}^D$ solely for programming convenience, accepting severe rotational anisotropy and metric rigidity as unavoidable artifacts. Discrete Exterior Calculus (DEC) on a circumcentric Voronoi--Delaunay complex $(K, K^*)$~\cite{DesbrunDEC} replaces rigid Cartesian finite differences with an exact combinatorial counterpart of de~Rham cohomology and Hodge theory. Crucially, however, an arbitrary Delaunay triangulation in three dimensions is \emph{not} automatically well-centered: obtuse tetrahedra whose circumcenters fall outside the simplex produce negative dual edge lengths ($\star_1 < 0$ or $\star_2 < 0$), destroying positive-definiteness of wave kinetic energy and triggering unphysical numerical instabilities. The canonical three-dimensional \textbf{Body-Centered Cubic (BCC) Delaunay triangulation} resolves this obstruction completely: every tetrahedron is congruent, acute-centered, and strictly well-centered, guaranteeing positive circumcentric Hodge stars of every degree.
+
+\subsection{Exact Combinatorial and Metric Geometry of the Periodic 3D BCC Complex}
+\label{ch01:subsec_bcc_geometry}
+
+Consider the three-dimensional flat torus $T^3 = [0, L)^3$ of integer side length $L \ge 2$ (measured in BCC unit-cell lattice units $a = 1$, with total Euclidean volume $V(T^3) = L^3$). The periodic BCC vertex set $V = V_A \sqcup V_B$ partitions into two interleaved simple-cubic sublattices of $L^3$ sites each:
+\begin{align}
+  V_A &\;=\; \bigl\{(x, y, z) \in \mathbb{Z}^3 \bmod L\bigr\}, \nonumber\\
+  V_B &\;=\; \bigl\{(x + \tfrac{1}{2},\, y + \tfrac{1}{2},\, z + \tfrac{1}{2}) \bmod L \;:\; (x, y, z) \in \mathbb{Z}^3 \bmod L\bigr\},
+  \label{ch01:eq_bcc_verts}
+\end{align}
+giving total vertex count $N_V = 2 L^3$ and uniform vertex number density $n_V = 2$ per unit volume.
+
+To construct the unique canonical Delaunay triangulation $K$ of $V$ (the Coxeter--Freudenthal / Kuhn BCC decomposition), observe that each vertex $v \in V_A$ has $14$ nearest-shell Voronoi neighbors: $6$ axial $A$--$A$ neighbors at displacement $\pm \hat{\mathbf{e}}_1, \pm \hat{\mathbf{e}}_2, \pm \hat{\mathbf{e}}_3$ (edge length $\ell_{\mathrm{ax}} = 1$) and $8$ body-diagonal $A$--$B$ neighbors at displacement $(\pm\tfrac{1}{2}, \pm\tfrac{1}{2}, \pm\tfrac{1}{2})$ (edge length $\ell_{\mathrm{dg}} = \frac{\sqrt{3}}{2}$). By translational equivalence between sublattices $A$ and $B$, every $B$-vertex likewise possesses $6$ axial $B$--$B$ edges of length $1$ and $8$ diagonal $B$--$A$ edges of length $\frac{\sqrt{3}}{2}$. Around each directed axial $A$--$A$ edge---for instance $a_0 = (x, y, z) \to a_1 = (x+1, y, z)$---the four adjacent $B$-vertices in the bisecting plane $x' = x + \tfrac{1}{2}$,
+\begin{equation}
+  \begin{aligned}
+    b_0 &= (x+\tfrac{1}{2}, y-\tfrac{1}{2}, z-\tfrac{1}{2}), &
+    b_1 &= (x+\tfrac{1}{2}, y+\tfrac{1}{2}, z-\tfrac{1}{2}), \\
+    b_2 &= (x+\tfrac{1}{2}, y+\tfrac{1}{2}, z+\tfrac{1}{2}), &
+    b_3 &= (x+\tfrac{1}{2}, y-\tfrac{1}{2}, z+\tfrac{1}{2}),
+  \end{aligned}
+  \label{ch01:eq_bcc_bloop}
+\end{equation}
+form a closed square of $B$--$B$ axial edges of side $1$ encircling the midpoint of $(a_0, a_1)$. Joining $(a_0, a_1)$ to each consecutive pair $(b_k, b_{k+1 \bmod 4})$ ($k = 0, 1, 2, 3$) defines $4$ congruent tetrahedra per axial $A$--$A$ edge. Repeating across the three coordinate axes ($x, y, z$) generates $3 \times 4 = 12$ tetrahedra per unit cell $(x, y, z)$, for a total simplex count across $T^3$:
+\begin{equation}
+  N_V \;=\; 2 L^3, \qquad
+  N_E \;=\; 14 L^3 \;=\; 7 N_V, \qquad
+  N_F \;=\; 24 L^3 \;=\; 12 N_V, \qquad
+  N_T \;=\; 12 L^3 \;=\; 6 N_V.
+  \label{ch01:eq_bcc_fvector}
+\end{equation}
+Notice immediately that the alternating Euler--Poincar\'e sum vanishes identically for every $L \ge 2$,
+\begin{equation}
+  \chi(K) \;=\; N_V - N_E + N_F - N_T \;=\; (2 - 14 + 24 - 12)\,L^3 \;=\; 0 \;=\; \chi(T^3),
+  \label{ch01:eq_bcc_euler}
+\end{equation}
+matching the exact topology of the three-torus $T^3$.
+
+\begin{workedderivation}{Circumcentric Positivity and Exact Hodge Stars of the 3D BCC Complex}
+Consider the canonical reference tetrahedron $\tau_0 = [a_0, a_1, b_2, b_3]$ with vertices
+\[
+  a_0 = (0, 0, 0), \qquad
+  a_1 = (1, 0, 0), \qquad
+  b_2 = \bigl(\tfrac{1}{2}, \tfrac{1}{2}, \tfrac{1}{2}\bigr), \qquad
+  b_3 = \bigl(\tfrac{1}{2}, -\tfrac{1}{2}, \tfrac{1}{2}\bigr).
+\]
+\textbf{Step 1 --- Exact Tetrahedron Volume and Edge Lengths.} The three edge vectors radiating from $a_0$ are $\mathbf{u}_1 = (1,0,0)$, $\mathbf{u}_2 = (\tfrac{1}{2}, \tfrac{1}{2}, \tfrac{1}{2})$, and $\mathbf{u}_3 = (\tfrac{1}{2}, -\tfrac{1}{2}, \tfrac{1}{2})$. Their oriented volume is
+\begin{equation}
+  V_T \;=\; \frac{1}{6}\left|\det\begin{pmatrix} 1 & 0 & 0 \\ 1/2 & 1/2 & 1/2 \\ 1/2 & -1/2 & 1/2 \end{pmatrix}\right|
+  \;=\; \frac{1}{6}\left|\frac{1}{4} - \left(-\frac{1}{4}\right)\right| \;=\; \frac{1}{12}.
+  \label{ch01:eq_bcc_tet_vol}
+\end{equation}
+Since $N_T = 12 L^3$ and all tetrahedra are isometric under the BCC space group, the total triangulated volume is $N_T V_T = 12 L^3 \cdot \frac{1}{12} = L^3$ identically. The six edges of $\tau_0$ consist of two orthogonal opposite axial edges of length $1$ ($|a_1 - a_0| = |b_2 - b_3| = 1$) and four congruent diagonal edges of length $\frac{\sqrt{3}}{2}$ ($|b_2 - a_0| = |b_3 - a_0| = |b_2 - a_1| = |b_3 - a_1| = \frac{\sqrt{3}}{2}$). Every face of $\tau_0$ is therefore a congruent isosceles triangle with base $1$ and two equal sides $\frac{\sqrt{3}}{2}$, altitude $h_f = \sqrt{\frac{3}{4} - \frac{1}{4}} = \frac{\sqrt{2}}{2}$, and exact primal area
+\begin{equation}
+  A_f \;=\; \frac{1}{2} \cdot 1 \cdot \frac{\sqrt{2}}{2} \;=\; \frac{\sqrt{2}}{4}.
+  \label{ch01:eq_bcc_face_area}
+\end{equation}
+
+\textbf{Step 2 --- Exact Circumcenter and Circumradius.} Let $\mathbf{c}_T = (c_x, c_y, c_z)$ denote the circumcenter of $\tau_0$, solving $|\mathbf{c}_T - \mathbf{p}_i|^2 = R_T^2$ for all four vertices:
+\begin{align}
+  |\mathbf{c}_T - a_1|^2 = |\mathbf{c}_T - a_0|^2 &\implies 2 c_x = 1 \implies c_x = \frac{1}{2}, \nonumber\\
+  |\mathbf{c}_T - b_2|^2 = |\mathbf{c}_T - b_3|^2 &\implies 2 c_y = 0 \implies c_y = 0, \nonumber\\
+  |\mathbf{c}_T - b_2|^2 = |\mathbf{c}_T - a_0|^2 &\implies c_x + c_y + c_z = \frac{3}{4} \implies c_z = \frac{1}{4}.
+\end{align}
+Thus $\mathbf{c}_T = (\tfrac{1}{2}, 0, \tfrac{1}{4})$, with squared circumradius $R_T^2 = \frac{1}{4} + 0 + \frac{1}{16} = \frac{5}{16}$ ($R_T = \frac{\sqrt{5}}{4}$). Writing $\mathbf{c}_T$ in barycentric coordinates $\mathbf{c}_T = \lambda_0 a_0 + \lambda_1 a_1 + \lambda_2 b_2 + \lambda_3 b_3$ yields
+\begin{equation}
+  \lambda_0 = \lambda_1 = \frac{1}{4} > 0,
+  \qquad
+  \lambda_2 = \lambda_3 = \frac{1}{4} > 0,
+  \qquad
+  \sum_{i=0}^3 \lambda_i = 1.
+  \label{ch01:eq_bcc_barycentric}
+\end{equation}
+Because every barycentric coordinate is \emph{strictly positive} ($\lambda_i = \frac{1}{4} > 0$), the circumcenter $\mathbf{c}_T$ lies at the exact centroid strictly in the interior of $\tau_0$! Equally, every isosceles triangular face $(a_0, a_1, b_2)$ has acute angles ($\cos\theta_{\mathrm{apex}} = \frac{3/4 + 3/4 - 1}{2(3/4)} = \frac{1}{3} > 0$, $\cos\theta_{\mathrm{base}} = \frac{1/\sqrt{3}}{1} > 0$), so every face circumcenter lies strictly inside its triangle. Hence the 3D BCC triangulation is $100\%$ well-centered.
+
+\textbf{Step 3 --- Exact Closed-Form Hodge Stars $\star_0, \star_1, \star_2, \star_3$.}
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{0-form Hodge star ($\star_0$):} The dual Voronoi cell $\star v$ of every vertex is the uniform \textbf{truncated octahedron} (Kelvin's space-filling polytope) tiling $T^3$ with $2 L^3$ identical cells, so its volume is
+  \begin{equation}
+    \star_0(v) \;=\; \frac{|\star v|}{|v|} \;=\; \frac{L^3}{2 L^3} \;=\; \frac{1}{2}.
+    \label{ch01:eq_bcc_star0}
+  \end{equation}
+  \item \textbf{1-form Hodge star ($\star_1$):} The boundary of each truncated octahedron consists of $6$ congruent squares perpendicular to the $6$ axial edges ($\ell_{\mathrm{ax}} = 1$) and $8$ congruent regular hexagons perpendicular to the $8$ diagonal edges ($\ell_{\mathrm{dg}} = \frac{\sqrt{3}}{2}$). Around the axial edge $(a_0, a_1)$, the four adjacent tetrahedron circumcenters are $(\tfrac{1}{2}, \pm\tfrac{1}{4}, 0)$ and $(\tfrac{1}{2}, 0, \pm\tfrac{1}{4})$, forming a square of side $s_{\mathrm{vor}} = \sqrt{(\tfrac{1}{4})^2 + (\tfrac{1}{4})^2} = \frac{\sqrt{2}}{4}$ and dual area $A_{\mathrm{sq}} = s_{\mathrm{vor}}^2 = \frac{1}{8}$. Around each diagonal edge, six adjacent tetrahedron circumcenters form a regular hexagon of the identical edge length $s_{\mathrm{vor}} = \frac{\sqrt{2}}{4}$ and dual area $A_{\mathrm{hex}} = \frac{3\sqrt{3}}{2} s_{\mathrm{vor}}^2 = \frac{3\sqrt{3}}{16}$. Dividing each dual Voronoi polygon area by its orthogonal primal edge length gives two exact rational Hodge weights:
+  \begin{equation}
+    \star_{1,\mathrm{ax}} \;=\; \frac{A_{\mathrm{sq}}}{\ell_{\mathrm{ax}}} \;=\; \frac{1/8}{1} \;=\; \frac{1}{8} \;=\; 0.125,
+    \qquad
+    \star_{1,\mathrm{dg}} \;=\; \frac{A_{\mathrm{hex}}}{\ell_{\mathrm{dg}}} \;=\; \frac{3\sqrt{3}/16}{\sqrt{3}/2} \;=\; \frac{3}{8} \;=\; 0.375.
+    \label{ch01:eq_bcc_star1}
+  \end{equation}
+  \item \textbf{2-form Hodge star ($\star_2$):} Every primal triangle $f$ is shared by two adjacent tetrahedra whose circumcenters are separated by the exact Voronoi edge length $\ell_f^* = s_{\mathrm{vor}} = \frac{\sqrt{2}}{4}$. Dividing by the primal face area~\eqref{ch01:eq_bcc_face_area} yields unity identically on every face of the BCC complex:
+  \begin{equation}
+    \star_2(f) \;=\; \frac{\ell_f^*}{A_f} \;=\; \frac{\sqrt{2}/4}{\sqrt{2}/4} \;=\; 1.
+    \label{ch01:eq_bcc_star2}
+  \end{equation}
+  \item \textbf{3-form Hodge star ($\star_3$):} The dual of a primal tetrahedron $\tau$ is its circumcenter point (0-cell of unit weight), so
+  \begin{equation}
+    \star_3(\tau) \;=\; \frac{1}{V_T} \;=\; 12.
+    \label{ch01:eq_bcc_star3}
+  \end{equation}
+\end{enumerate}
+Every circumcentric Hodge star is strictly positive, bounded away from zero, and completely free of tunable discretization weights!
+\end{workedderivation}
+
+\subsection{Discrete Cochain Complex, Hodge--de~Rham Decomposition, and Live DEC Experiment 1}
+\label{ch01:subsec_dec_hodge_exp1}
+
+With the oriented simplices $\{v\} \in K_0$, $\{e\} \in K_1$, $\{f\} \in K_2$, $\{\tau\} \in K_3$ ordered canonically, the discrete exterior derivatives $d_p : C^p(K) \to C^{p+1}(K)$ are sparse incidence matrices with entries in $\{-1, 0, +1\}$ representing the adjoints of the oriented simplicial boundary operators $\partial_{p+1}$:
+\begin{equation}
+  (d_0 \phi)_{(u,v)} \;=\; \phi_v - \phi_u,
+  \qquad
+  (d_1 A)_{(a,b,c)} \;=\; A_{(a,b)} + A_{(b,c)} - A_{(a,c)},
+  \qquad
+  (d_2 F)_{\tau} \;=\; \sum_{f \subset \partial\tau} \mathrm{sgn}(f, \tau)\,F_f,
+  \label{ch01:eq_dec_d012}
+\end{equation}
+for canonically sorted vertices $u < v$ and $a < b < c$, with $\mathrm{sgn}(f, \tau) = (-1)^k \mathrm{parity}(\pi_k)$ for the face opposite the $k$-th vertex of positively oriented $\tau$. Because the boundary of a boundary vanishes topologically ($\partial_p \circ \partial_{p+1} \equiv 0$), the transpose coboundary matrices obey exact algebraic nilpotency:
+\begin{equation}
+  d_1 d_0 \;\equiv\; 0 \quad (\text{curl} \circ \text{grad} \equiv 0),
+  \qquad
+  d_2 d_1 \;\equiv\; 0 \quad (\text{div} \circ \text{curl} \equiv 0).
+  \label{ch01:eq_dec_nilpotency}
+\end{equation}
+
+Equipping each cochain space $C^p(K)$ with the positive-definite circumcentric Hodge inner product
+\begin{equation}
+  \langle \alpha, \beta \rangle_p \;\equiv\; \alpha^\top \star_p \beta
+  \;=\; \sum_{\sigma^p \in K_p} \star_p(\sigma^p)\,\alpha(\sigma^p)\,\beta(\sigma^p)
+  \label{ch01:eq_hodge_inner}
+\end{equation}
+uniquely determines the discrete codifferential $\delta_p : C^p(K) \to C^{p-1}(K)$ as the metric adjoint of $d_{p-1}$, satisfying $\langle \delta_p \alpha, \beta \rangle_{p-1} = \langle \alpha, d_{p-1}\beta \rangle_p$ for all $\alpha \in C^p$, $\beta \in C^{p-1}$ (up to the standard orientation sign):
+\begin{equation}
+  \delta_1 \;=\; \star_0^{-1} d_0^\top \star_1,
+  \qquad
+  \delta_2 \;=\; \star_1^{-1} d_1^\top \star_2,
+  \qquad
+  \delta_3 \;=\; \star_2^{-1} d_2^\top \star_3,
+  \label{ch01:eq_dec_codiff}
+\end{equation}
+where we adopt the positive-semidefinite Laplacian sign convention $\Delta_p = d_{p-1}\delta_p + \delta_{p+1} d_p$. Transforming to orthonormal cochain variables $\tilde{\alpha}^p \equiv \star_p^{1/2}\alpha^p$ converts the discrete Hodge--de~Rham Laplacians into real symmetric positive-semidefinite matrices:
+\begin{align}
+  L_0^{\mathrm{sym}} &\;=\; \star_0^{-1/2}\,d_0^\top\,\star_1\,d_0\,\star_0^{-1/2}, \label{ch01:eq_L0_sym}\\
+  L_1^{\mathrm{sym}} &\;=\; \underbrace{\star_1^{-1/2}\,d_1^\top\,\star_2\,d_1\,\star_1^{-1/2}}_{L_{1,\mathrm{curl}}}
+                         \;+\; \underbrace{\star_1^{1/2}\,d_0\,\star_0^{-1}\,d_0^\top\,\star_1^{1/2}}_{L_{1,\mathrm{grad}}}.
+  \label{ch01:eq_L1_sym}
+\end{align}
+
+\begin{theorem}[Discrete Hodge--de~Rham Orthogonal Decomposition on Circumcentric Complexes]
+\label{ch01:thm_hodge_decomp}
+Let $(K, K^*)$ be any closed orientable circumcentric Voronoi--Delaunay $3$-complex with strictly positive Hodge stars $\star_0, \star_1, \star_2 > 0$ and coboundaries $d_0, d_1$ obeying $d_1 d_0 = 0$. Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item The transverse (curl--curl) and longitudinal (grad--div) symmetric operators in Eq.~\eqref{ch01:eq_L1_sym} annihilate one another identically:
+  \begin{equation}
+    L_{1,\mathrm{curl}}\,L_{1,\mathrm{grad}} \;\equiv\; 0,
+    \qquad
+    L_{1,\mathrm{grad}}\,L_{1,\mathrm{curl}} \;\equiv\; 0.
+    \label{ch01:eq_curl_grad_ortho}
+  \end{equation}
+  \item The space of discrete 1-form wave cochains admits a unique $\star_1$-orthogonal three-way direct-sum decomposition into longitudinal (pure-gauge), transverse (physical radiative/vortex), and global harmonic subspaces:
+  \begin{equation}
+    C^1(K) \;=\; \operatorname{im}(d_0) \;\oplus_{\star_1}\; \operatorname{im}(\delta_2) \;\oplus_{\star_1}\; \mathcal{H}^1(K),
+    \qquad
+    \mathcal{H}^1(K) \;\equiv\; \ker(\Delta_1) \;=\; \ker(d_1) \cap \ker(\delta_1).
+    \label{ch01:eq_hodge_decomp}
+  \end{equation}
+  \item The mode dimensions satisfy the exact topological sum rule
+  \begin{equation}
+    \dim\mathcal{H}^1(K) + \dim\operatorname{im}(d_0) + \dim\operatorname{im}(\delta_2) \;=\; N_E,
+    \qquad
+    \dim\mathcal{H}^p(K) \;=\; b_p(K),
+    \label{ch01:eq_hodge_sumrule}
+  \end{equation}
+  where $b_p(K)$ is the $p$-th Betti number of the underlying manifold (for the 3-torus $T^3$: $b_0 = 1$, $b_1 = 3$, $b_2 = 3$, $b_3 = 1$, $\dim\operatorname{im}(d_0) = N_V - 1$, and $\dim\operatorname{im}(\delta_2) = N_E - N_V - 2$).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Multiplying $L_{1,\mathrm{curl}}$ and $L_{1,\mathrm{grad}}$ from Eq.~\eqref{ch01:eq_L1_sym} yields
+\begin{equation}
+  L_{1,\mathrm{curl}}\,L_{1,\mathrm{grad}}
+  \;=\; \star_1^{-1/2}\,d_1^\top\,\star_2\,\bigl(d_1\,d_0\bigr)\,\star_0^{-1}\,d_0^\top\,\star_1^{1/2}
+  \;\equiv\; 0,
+\end{equation}
+because $\star_1^{-1/2}\star_1^{1/2} = \mathbf{I}$ cancels identically and $d_1 d_0 \equiv 0$; taking the transpose gives $L_{1,\mathrm{grad}} L_{1,\mathrm{curl}} = 0$. For any $\alpha = d_0 \phi \in \operatorname{im}(d_0)$ and $\beta = \delta_2 \eta = \star_1^{-1} d_1^\top \star_2 \eta \in \operatorname{im}(\delta_2)$, their $\star_1$-inner product vanishes identically:
+\begin{equation}
+  \langle d_0\phi,\, \delta_2\eta \rangle_1
+  \;=\; (d_0\phi)^\top \star_1 \bigl(\star_1^{-1} d_1^\top \star_2 \eta\bigr)
+  \;=\; \phi^\top (d_1 d_0)^\top \star_2 \eta \;\equiv\; 0.
+\end{equation}
+Next, for any $h \in C^1(K)$, $\langle h, \Delta_1 h \rangle_1 = \langle d_1 h, d_1 h \rangle_2 + \langle \delta_1 h, \delta_1 h \rangle_0$. Since $\star_0, \star_1, \star_2 > 0$, both norms are strictly non-negative, so $\Delta_1 h = 0 \iff d_1 h = 0 \text{ and } \delta_1 h = 0$. Consequently, $h \in \mathcal{H}^1(K)$ is $\star_1$-orthogonal to both $\operatorname{im}(d_0)$ (since $\langle h, d_0\phi\rangle_1 = \langle \delta_1 h, \phi\rangle_0 = 0$) and $\operatorname{im}(\delta_2)$ (since $\langle h, \delta_2\eta\rangle_1 = \langle d_1 h, \eta\rangle_2 = 0$). Conversely, any vector orthogonal to both $\operatorname{im}(d_0)$ and $\operatorname{im}(\delta_2)$ lies in $\ker(\delta_1) \cap \ker(d_1) = \mathcal{H}^1(K)$. Since $C^1(K)$ is finite-dimensional, Eq.~\eqref{ch01:eq_hodge_decomp} and the dimension identity~\eqref{ch01:eq_hodge_sumrule} follow immediately. Finally, every cohomology class $[\omega] \in H^1(K;\mathbb{R}) = \ker(d_1)/\operatorname{im}(d_0)$ has a unique harmonic representative in $\ker(d_1) \cap \operatorname{im}(d_0)^{\perp_{\star_1}} = \mathcal{H}^1(K)$, establishing $\dim\mathcal{H}^1(K) = b_1(K)$.
+\end{proof}
+
+Physically, Theorem~\ref{ch01:thm_hodge_decomp} is the discrete structural guarantee of gauge-invariant wave mechanics on $(K, K^*)$: longitudinal pure-gauge modes $\operatorname{im}(d_0)$ can \emph{never} leak into physical transverse wave polarizations $\operatorname{im}(\delta_2)$ at any wavenumber up to the Brillouin boundary, eliminating spurious longitudinal gauge ghosts automatically.
+
+We verify every assertion of Section~\ref{ch01:subsec_bcc_geometry} and Theorem~\ref{ch01:thm_hodge_decomp} directly in \textbf{Live DEC Experiment~1} (\codeid{voronoi_dec_engine.py} / \codeid{verify_uwvd_v2_10exp_master.py}) on the $L = 4$ periodic 3D BCC complex without mocks or analytic shortcuts: all circumcenters, dual areas, dual edge lengths, incidence matrices $d_0, d_1, d_2$, and full dense eigenspectra of $L_0^{\mathrm{sym}}, L_{1,\mathrm{curl}}, L_{1,\mathrm{grad}}, L_1^{\mathrm{sym}}$ are computed numerically from vertex coordinates. Table~\ref{ch01:tab_exp1_dec} records the exact output ledger from \codeid{results_uwvd_v2_master.json}.
+
+\begin{table}[!htbp]
+\centering
+\caption[Live DEC Experiment 1 verification on the $L = 4$ periodic 3D BCC complex]{Deterministic numerical audit of Live DEC Experiment~1 on the $L = 4$ periodic 3D BCC Voronoi--Delaunay complex (\codeid{voronoi_dec_engine.py}), verifying exact simplicial topology, strict circumcentric positivity, algebraic nilpotency, $T^3$ Betti numbers, and machine-precision transverse--longitudinal Hodge orthogonality.}
+\label{ch01:tab_exp1_dec}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccp{5.0cm}@{}}
+\toprule
+DEC Structural Diagnostic & Formula / Theory & Live Exp~1 Value & Status & Physical Meaning in UWVD~v2.1 \\
+\midrule
+Simplex counts $(N_V, N_E, N_F, N_T)$ & $(2, 14, 24, 12)\,L^3$ & $(\uwvdBccV, \uwvdBccE, \uwvdBccF, \uwvdBccT)$ & EXACT & $L=4$ periodic BCC 3-torus \\
+Euler characteristic $\chi(T^3)$ & $N_V - N_E + N_F - N_T = 0$ & $0$ & EXACT & Closed orientable $T^3$ manifold \\
+Min Hodge stars $(\star_0, \star_1, \star_2)$ & $(1/2, 1/8, 1)$ & $(0.500, 0.125, 1.000)$ & PASS & Strictly positive wave kinetic norms \\
+Nilpotency $\max|d_1 d_0|$ & $0$ (exact) & $0.0$ & EXACT & Discrete $\nabla\times(\nabla\phi) \equiv 0$ \\
+Nilpotency $\max|d_2 d_1|$ & $0$ (exact) & $0.0$ & EXACT & Discrete $\nabla\cdot(\nabla\times\mathbf{A}) \equiv 0$ \\
+Hodge orthogonality $\max|L_{1,\mathrm{curl}} L_{1,\mathrm{grad}}|$ & $0$ (Theorem~\ref{ch01:thm_hodge_decomp}) & $\uwvdHodgeOrtho$ & PASS & Zero gauge--transverse leakage \\
+Zero-mode Betti numbers $(b_0, b_1)$ & $(1, 3)$ on $T^3$ & $(1, 3)$ & EXACT & 1 constant 0-form, 3 harmonic 1-forms \\
+Longitudinal 1-form modes & $N_V - 1 = 127$ & $127$ & EXACT & Pure-gauge subspace $\operatorname{im}(d_0)$ \\
+Transverse 1-form modes & $N_E - N_V - 2 = 766$ & $766$ & EXACT & Physical radiative / vortex waves $\operatorname{im}(\delta_2)$ \\
+Hodge sum rule $b_1 + N_{\mathrm{long}} + N_{\mathrm{trans}}$ & $N_E = \uwvdBccE$ & $3 + 127 + 766 = 896$ & EXACT & Complete orthogonal basis of $C^1(K)$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Figure~\ref{ch01:fig_voronoi_wave_vortex} displays the four-panel master computational portrait generated by the live 3D BCC Voronoi--Delaunay DEC engine (\codeid{voronoi_dec_engine.py}), illustrating how the single circumcentric simplicial architecture verified in Table~\ref{ch01:tab_exp1_dec} simultaneously powers isotropic wave dispersion (panel~a, analyzed in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}), closed chiral Beltrami/Hopfion vortex eigenmodes with exact $d_2 n \equiv 0$ and $\oint A = 2\pi$ (panel~b, Chapter~3), live symplectic BSW wave-packet refraction and Shapiro lag around a prescribed capacity well (panel~c, Chapter~\ref{ch02:covariant_4d_isotropy_gravity}), and the $t$-dependent 1-form vs.\ 0-form heat-trace ratio on the curved 600-cell $S^3$ (panel~d, Chapter~\ref{ch02:covariant_4d_isotropy_gravity} and Chapter~4).
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_uwvd_01_voronoi_wave_vortex.png}
+  \caption[Four-panel synthesis of the live 3D Voronoi--Delaunay DEC wave--vortex engine]{Live zero-mock computational synthesis of the circumcentric Voronoi--Delaunay DEC wave--vortex engine (\codeid{voronoi_dec_engine.py}): (a)~Bloch--Floquet 0-form phase-speed isotropy $c_{\mathrm{eff}}(\mathbf{k}) = \omega/|\mathbf{k}|$ along {$[100]$} and {$[111]$} on 3D BCC Voronoi--Delaunay vs.\ density-matched Simple Cubic ($\uwvdIsoFactor\times$ anisotropy suppression, Experiment~2, Chapter~\ref{ch02:covariant_4d_isotropy_gravity}); (b)~exact closed vortex closure ($d_2 n \equiv 0, \oint A = 2\pi$) and 6+6 chiral Beltrami Hopfion helicity eigenmodes ($\lambda_B = \pm \uwvdBeltramiVal$ vs.\ exact continuum $\pm 2\pi/L = \pm\uwvdBeltramiExact$, Experiment~3, Chapter~3); (c)~live symplectic BSW wave-packet centroid trajectories across the $L = 6$ BCC mesh ($432$ vertices) illustrating simultaneous attractive deflection ($\Delta y = \uwvdRefrDy$) and Shapiro delay ($\Delta x = \uwvdRefrDx$) around a prescribed capacity-well profile ($C_{\min} = \uwvdRefrCmin$, Experiment~4 consistency benchmark, Chapter~\ref{ch02:covariant_4d_isotropy_gravity}); (d)~regulated standing-wave heat traces per polarization on the curved regular 600-cell $S^3$ ($120$ vertices, $720$ edges, $600$ tetrahedra) exhibiting the $t$-dependent 1-form vs.\ 0-form heat-trace shift $\uwvdSixScreenPct\%$ at $t = 0.15$ (Experiment~5, Chapter~\ref{ch02:covariant_4d_isotropy_gravity} and Chapter~4).}
+  \label{ch01:fig_voronoi_wave_vortex}
+\end{figure}
+
+% ==============================================================================
+\section{Vacuum Wave Capacity, the Conformal Optical Metric, and 1PN-Exact / 2PN-Temporal Matching}
+\label{ch01:sec_optical_metric}
+
+Having built the flat circumcentric wave complex $(K, K^*)$, we now establish the kinematic mechanism by which localized closed vortices curve the propagation of every wave passing nearby. In pure wave--vortex dynamics (Axiom~\ref{ch01:ax_capacity}), gravitation is neither an action-at-a-distance Newtonian force nor an exchange of elementary spin-2 particles on a fixed flat stage. Instead, a localized closed vortex depletes the local phase-oscillation bandwidth of the surrounding Voronoi--Delaunay complex, lowering the dimensionless \textbf{vacuum wave capacity} $C(\mathbf{x}) \in (0, 1]$ below its flat-vacuum ceiling $C_\infty = 1$.
+
+\subsection{Derivation of the Conformal Optical Metric \texorpdfstring{$n = C^{-2}$}{n = C\textasciicircum(-2)} from Discrete Wave Impedance}
+\label{ch01:subsec_optical_derivation}
+
+Consider a propagating discrete 0-form or transverse 1-form wave cochain on a gently inhomogeneous 3D BCC complex whose local cell capacity varies smoothly on scales much larger than the derived benchmark coherence-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$). In a vacuum wave medium, a local depletion of capacity $C(\mathbf{x}) < 1$ modifies two complementary geometric quantities simultaneously:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Local temporal phase rate (wave-clock rate):} Because the maximum available phase-update rate per elementary Voronoi cell scales linearly with $C(\mathbf{x})$, the proper period of any internal standing wave lengthens by $C(\mathbf{x})^{-1}$, fixing the time-time metric component $g_{00}(\mathbf{x}) = -C(\mathbf{x})^2$.
+  \item \textbf{Local spatial wave wavelength (conformal impedance preservation):} In an isotropic relativistic vacuum medium with no preferred direction and constant local wave impedance $Z_0 = \sqrt{\mu_{\mathrm{eff}}/\varepsilon_{\mathrm{eff}}} \equiv \mathrm{const}$ (preventing spurious vacuum birefringence or scalar impedance reflections between electromagnetic polarizations), the effective dielectric permittivity and magnetic permeability of the Voronoi links scale identically as $\varepsilon_{\mathrm{eff}}(\mathbf{x}) = \mu_{\mathrm{eff}}(\mathbf{x}) = C(\mathbf{x})^{-2}$. Consequently, the local coordinate phase speed drops to $c_{\mathrm{loc}}(\mathbf{x}) = (\varepsilon_{\mathrm{eff}}\mu_{\mathrm{eff}})^{-1/2} c_0 = C(\mathbf{x})^2 c_0$, while the physical wavelength of a standing wave of fixed proper frequency contracts in coordinate measure by $C(\mathbf{x})$, fixing the spatial metric component $g_{ij}(\mathbf{x}) = C(\mathbf{x})^{-2}\delta_{ij}$!
+\end{enumerate}
+
+Combining both factors produces the \textbf{conformal optical metric} of UWVD~v2.1~\cite{PavliukVCWG3}:
+\begin{equation}
+  \dd s^2 \;=\; -C(\mathbf{x})^2\,c_0^2\,\dd t^2 \;+\; C(\mathbf{x})^{-2}\,\dd\mathbf{x}^2,
+  \qquad
+  n(\mathbf{x}) \;\equiv\; \frac{c_0}{c_{\mathrm{loc}}(\mathbf{x})} \;=\; \sqrt{\frac{g_{rr}}{-g_{00}}} \;=\; C(\mathbf{x})^{-2}.
+  \label{ch01:eq_optical_metric}
+\end{equation}
+Notice a remarkable geometric consequence of Eq.~\eqref{ch01:eq_optical_metric}: along every radial ray, the two-dimensional longitudinal determinant obeys $\sqrt{-g_{00}\,g_{rr}} = \sqrt{C^2 \cdot C^{-2}} \equiv 1$ identically, while the spatial wave operator of a massless scalar wave $\Box_g \psi = 0$ reduces in static coordinates to
+\begin{equation}
+  \frac{1}{C(\mathbf{x})^4\,c_0^2}\,\frac{\partial^2 \psi}{\partial t^2} \;-\; \nabla^2\psi
+  \;=\; \frac{n(\mathbf{x})^2}{c_0^2}\,\frac{\partial^2 \psi}{\partial t^2} \;-\; \nabla^2\psi \;=\; 0,
+  \label{ch01:eq_optical_wave_eq}
+\end{equation}
+whose exact discrete BCC counterpart (replacing $-\nabla^2 \to \star_0^{-1} d_0^\top \star_1 d_0$) is precisely the energy-conserving symplectic wave equation simulated live in Experiment~4 (Chapter~\ref{ch02:covariant_4d_isotropy_gravity}).
+
+It is vital to contrast Eq.~\eqref{ch01:eq_optical_metric} with naive ``purely temporal'' scalar-gravity theories that set $g_{00} = -C^2$ while keeping flat Euclidean space $g_{ij} = \delta_{ij}$. In a purely temporal model, the coordinate speed of light scales only as $c_{\mathrm{loc}} = C c_0$ ($n = C^{-1} \simeq 1 - \Phi/c_0^2$), yielding PPN spatial-curvature parameter $\gamma_{\mathrm{PPN}} = 0$, predicting only half of Einstein's solar light deflection ($\EgSolarDeflZero''$ instead of $\EgSolarDeflOne''$), and failing the Cassini Shapiro-delay measurement~\cite{Bertotti2003} by $\EgCassiniSigZero\sigma$! In UWVD~v2.1, because spatial ruler contraction $g_{ij} = C^{-2}\delta_{ij}$ is forced by equal electric and magnetic vacuum wave-capacity scaling ($\varepsilon_{\mathrm{eff}} = \mu_{\mathrm{eff}} = C^{-2}$), the refractive index squares automatically to $n = C^{-2}$, locking $\gamma_{\mathrm{PPN}} \equiv 1$ without a single adjustable parameter.
+
+\subsection{1PN-Exact (\texorpdfstring{$\beta_{\mathrm{PPN}} = \gamma_{\mathrm{PPN}} = 1$}{beta\_PPN = gamma\_PPN = 1}), Strict Shapiro Slowdown, and 2PN Temporal Schwarzschild Matching}
+\label{ch01:subsec_ppn_lean_theorems}
+
+We now formalize the exact post-Newtonian kinematics of the vacuum wave-capacity metric in three algebraic theorems that hold over \emph{any} ordered commutative field $F$ (including $\mathbb{Q}$ and $\mathbb{R}$) and are machine-checked with zero \texttt{sorry} and zero custom axioms in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean} (Identities~1--3).
+
+\begin{theorem}[Exact Optical Metric Conformal Identity and 1PN $\gamma_{\mathrm{PPN}} = 1$ (Lean~4.36.0 Identity~1)]
+\label{ch01:thm_ppn_gamma}
+Let $C > 0$, $c_0 > 0$, and $\Phi$ be elements of any ordered commutative field $F$ satisfying the weak-field wave-capacity relation
+\begin{equation}
+  C^2 \;=\; 1 + \frac{2\Phi}{c_0^2}
+  \qquad \bigl(\Phi < 0 \text{ in an attractive gravitational well}\bigr).
+  \label{ch01:eq_cap_weak}
+\end{equation}
+Then the spatial conformal factor $g_{ii} = C^{-2}$ satisfies the exact algebraic reciprocal identities
+\begin{equation}
+  \frac{1}{C^2}\left(1 + \frac{2\Phi}{c_0^2}\right) \;=\; 1,
+  \qquad
+  \left(1 + \frac{2\Phi}{c_0^2}\right)\!\left(1 - \frac{2\Phi}{c_0^2}\right) \;=\; 1 - \frac{4\Phi^2}{c_0^4},
+  \label{ch01:eq_lean_thm1}
+\end{equation}
+which expand the optical metric~\eqref{ch01:eq_optical_metric} identically to first post-Newtonian (1PN) isotropic standard form with $\gamma_{\mathrm{PPN}} \equiv 1$:
+\begin{equation}
+  \dd s^2 \;=\; -\left(1 + \frac{2\Phi}{c_0^2}\right) c_0^2\,\dd t^2
+                + \left(1 - \frac{2\gamma_{\mathrm{PPN}}\Phi}{c_0^2} + \mathcal{O}\!\left(\frac{\Phi^2}{c_0^4}\right)\right)\dd\mathbf{x}^2,
+  \qquad
+  \gamma_{\mathrm{PPN}} \;\equiv\; 1.
+  \label{ch01:eq_1pn_metric}
+\end{equation}
+(Machine-checked in Lean~4.36.0 as \codeid{uwvd_optical_metric_ppn_gamma_unity}.)
+\end{theorem}
+
+\begin{proof}
+Since $C > 0$ and $c_0 > 0$ in the ordered field $F$, both $C^2 > 0$ and $c_0^2 > 0$ are non-zero invertible elements. Substituting $1 + 2\Phi/c_0^2 = C^2$ into $C^{-2}(1 + 2\Phi/c_0^2)$ yields $C^{-2} C^2 = 1$, proving the first identity of~\eqref{ch01:eq_lean_thm1}. Expanding the difference of squares gives $(1 + 2\Phi/c_0^2)(1 - 2\Phi/c_0^2) = 1 - 4\Phi^2/c_0^4$, so dividing both sides by $C^2 = 1 + 2\Phi/c_0^2$ yields
+\begin{equation}
+  \frac{1}{C^2} \;=\; 1 - \frac{2\Phi}{c_0^2} + \frac{4\Phi^2}{c_0^4 C^2} \;=\; 1 - \frac{2\Phi}{c_0^2} + \mathcal{O}\!\left(\frac{\Phi^2}{c_0^4}\right).
+\end{equation}
+Comparing the coefficient of $-2\Phi/c_0^2$ in $g_{ij} = C^{-2}\delta_{ij}$ with the Parametrized Post-Newtonian isotropic metric~\eqref{ch01:eq_1pn_metric} locks $\gamma_{\mathrm{PPN}} \equiv 1$ identically.
+\end{proof}
+
+\begin{theorem}[Speed--Index Reciprocity and Strict Shapiro Wave Slowdown (Lean~4.36.0 Identity~2)]
+\label{ch01:thm_shapiro_slowdown}
+For any depleted vacuum wave capacity $0 < C < 1$ and asymptotic light speed $c_0 > 0$ over any ordered field $F$, the optical refractive index $n = C^{-2}$ and local coordinate wave speed $c_{\mathrm{loc}} = C^2 c_0$ satisfy exact reciprocity and strict subluminal coordinate propagation (Shapiro delay):
+\begin{equation}
+  n \cdot c_{\mathrm{loc}} \;=\; \frac{1}{C^2}\bigl(C^2 c_0\bigr) \;=\; c_0,
+  \qquad
+  c_{\mathrm{loc}} \;=\; C^2 c_0 \;<\; c_0.
+  \label{ch01:eq_lean_thm2}
+\end{equation}
+(Machine-checked in Lean~4.36.0 as \codeid{uwvd_optical_speed_index_and_shapiro_slowdown}.)
+\end{theorem}
+
+\begin{proof}
+Since $0 < C < 1$, we have $C^2 > 0$, $1 - C > 0$, and $1 + C > 0$. By order-preservation of multiplication in $F$, $(1 - C)(1 + C) = 1 - C^2 > 0$, and multiplying by $c_0 > 0$ yields $(1 - C^2) c_0 = c_0 - C^2 c_0 > 0$, i.e., $c_{\mathrm{loc}} = C^2 c_0 < c_0$. The reciprocal product $C^{-2}(C^2 c_0) = c_0$ holds immediately since $C^2 \neq 0$.
+\end{proof}
+
+Extending from 1PN light deflection and Shapiro delay to 2PN orbital dynamics (Mercury perihelion precession) requires the exact nonlinear profile of $C(r)$ around a static spherically symmetric mass $M$ (gravitational radius $r_g \equiv G_{\mathrm{ind}} M / c_0^2$, dimensionless Newtonian potential $u(r) \equiv -\Phi(r)/c_0^2 = r_g / r > 0$). In exact isotropic Schwarzschild coordinates---which Chapter~\ref{ch02:covariant_4d_isotropy_gravity} derives from the induced nonlinear Einstein field equations---the temporal capacity $C(r)$ takes the rational Cayley--M\"obius form
+\begin{equation}
+  C(r) \;=\; \frac{1 - u/2}{1 + u/2},
+  \qquad
+  u \;\equiv\; \frac{G_{\mathrm{ind}} M}{c_0^2 r} \;=\; -\frac{\Phi(r)}{c_0^2},
+  \label{ch01:eq_exact_C_iso}
+\end{equation}
+which approaches $C \to 1$ asymptotically as $u \to 0$ and vanishes smoothly at the isotropic Schwarzschild horizon $r_H = r_g / 2$ ($u = 2$).
+
+\begin{theorem}[1PN-Exact ($\beta = \gamma = 1$) and 2PN Temporal Schwarzschild Matching (Lean~4.36.0 Identity~3)]
+\label{ch01:thm_2pn_beta}
+For any element $u$ of a commutative field $F$ (with $1 + u/2 \neq 0$), the Cayley--M\"obius wave capacity~\eqref{ch01:eq_exact_C_iso} obeys the exact polynomial remainder identity
+\begin{equation}
+  \left(1 - \frac{u}{2}\right)^2 - \bigl(1 - 2u + 2u^2\bigr)\left(1 + \frac{u}{2}\right)^2
+  \;=\; -\frac{1}{2}\,u^3 (3 + u).
+  \label{ch01:eq_lean_thm3}
+\end{equation}
+Consequently, the temporal metric component $-g_{00} = C(r)^2$ matches the exact second-order post-Newtonian isotropic expansion through $\mathcal{O}(u^2)$ with $\beta_{\mathrm{PPN}} \equiv 1$ (yielding 1PN-exact $\beta_{\mathrm{PPN}} = \gamma_{\mathrm{PPN}} = 1$ together with Theorem~\ref{ch01:thm_ppn_gamma}, while spatial 2PN curvature is discussed in Remark~\ref{ch01:rem_2pn_spatial}):
+\begin{equation}
+  C(r)^2 \;=\; \left(\frac{1 - u/2}{1 + u/2}\right)^2
+  \;=\; 1 - 2u + 2\beta_{\mathrm{PPN}}\,u^2 - \frac{u^3(3+u)}{2(1 + u/2)^2},
+  \qquad
+  \beta_{\mathrm{PPN}} \;\equiv\; 1.
+  \label{ch01:eq_2pn_beta_expand}
+\end{equation}
+(Machine-checked in Lean~4.36.0 as \codeid{uwvd_optical_metric_1pn_beta_2pn_temporal}.)
+\end{theorem}
+
+\begin{proof}
+Expanding both products explicitly over $F$:
+\begin{align}
+  \left(1 - \frac{u}{2}\right)^2 &\;=\; 1 - u + \frac{1}{4} u^2, \nonumber\\
+  \bigl(1 - 2u + 2u^2\bigr)\left(1 + u + \frac{1}{4} u^2\right)
+  &\;=\; 1 + (1 - 2)u + \left(\frac{1}{4} - 2 + 2\right)u^2 + \left(-\frac{1}{2} + 2\right)u^3 + \frac{1}{2} u^4 \nonumber\\
+  &\;=\; 1 - u + \frac{1}{4} u^2 + \frac{3}{2} u^3 + \frac{1}{2} u^4.
+\end{align}
+Subtracting the second expression from the first cancels the $1$, $-u$, and $+\frac{1}{4}u^2$ terms identically, leaving $-\frac{3}{2} u^3 - \frac{1}{2} u^4 = -\frac{1}{2} u^3 (3 + u)$. Dividing through by $(1 + u/2)^2$ yields Eq.~\eqref{ch01:eq_2pn_beta_expand} with exact 2PN coefficient $+2\beta_{\mathrm{PPN}} = +2 \implies \beta_{\mathrm{PPN}} \equiv 1$.
+\end{proof}
+
+\begin{remark}[Exact Comparison Between Conformal Optical $C^{-2}$ and Nonlinear Schwarzschild Spatial Factor $(1 + u/2)^4$]
+\label{ch01:rem_2pn_spatial}
+Precision requires distinguishing the linear/1PN conformal optical metric~\eqref{ch01:eq_optical_metric} from the full nonlinear isotropic Schwarzschild metric obtained in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}. For $C(r) = (1 - u/2)/(1 + u/2)$, the conformal reciprocal $C(r)^{-2}$ expands as
+\begin{equation}
+  C(r)^{-2} \;=\; \left(\frac{1 + u/2}{1 - u/2}\right)^2 \;=\; 1 + 2u + 2u^2 + \mathcal{O}(u^3),
+  \label{ch01:eq_c_inv2_exp}
+\end{equation}
+whereas the exact nonlinear isotropic Schwarzschild spatial factor $B(r) = (1 + u/2)^4$ expands as
+\begin{equation}
+  B(r) \;=\; \left(1 + \frac{u}{2}\right)^4 \;=\; 1 + 2u + \frac{3}{2}\,u^2 + \mathcal{O}(u^3),
+  \label{ch01:eq_B_iso_exp}
+\end{equation}
+so the exact optical refractive index of Schwarzschild geometry is $n_{\mathrm{GR}}(r) = \sqrt{B(r)}/C(r) = (1 + u/2)^3/(1 - u/2) = 1 + 2u + \frac{7}{4}u^2 + \mathcal{O}(u^3)$, compared with $C(r)^{-2} = 1 + 2u + 2u^2 + \mathcal{O}(u^3)$. Notice that \emph{both} metrics share identical 1PN spatial curvature ($\gamma_{\mathrm{PPN}} \equiv 1$) and identical 2PN temporal potential ($\beta_{\mathrm{PPN}} \equiv 1$), so they agree identically on all 1PN Solar System tests (light deflection, Cassini Shapiro delay, Mercury perihelion advance, geodetic precession). The tiny $\Delta n^{(2)} = -\frac{1}{4} u^2$ difference enters solely at 2PN spatial-curvature order (specifically shifting 2PN grazing solar light deflection by $\mathcal{O}(1\,\mu\mathrm{as})$), and arises because the pure scalar optical ansatz $g_{ij} = C^{-2}\delta_{ij}$ omits the nonlinear tensor self-coupling of spatial curvature resolved in full by the Feynman--Deser induced Einstein equations in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}.
+\end{remark}
+
+\subsection{Fermat Optical Refraction, 1PN/2PN Light Deflection, and Solar System PPN Benchmarks}
+\label{ch01:subsec_fermat_ppn}
+
+In the geometric-optics (eikonal) limit of Eq.~\eqref{ch01:eq_optical_wave_eq}, a monochromatic wave $\psi(\mathbf{x}, t) = \mathcal{A}(\mathbf{x})\exp[\ii(\mathcal{S}(\mathbf{x}) - \omega t)]$ obeys the eikonal equation $|\nabla\mathcal{S}|^2 = n(\mathbf{x})^2 \omega^2 / c_0^2$, whose rays extremize Fermat's optical path-length functional $\delta \int n(\mathbf{x})\,\dd\ell = 0$. We derive both the 1PN deflection and the full 2PN Epstein--Shapiro deflection~\cite{EpsteinShapiro1980} directly from this optical variational principle.
+
+\begin{workedderivation}{Fermat Optical Ray Bending (1PN) and Full 2PN Solar Light Deflection}
+\textbf{Part 1 --- Fermat Optical Integration (1PN).} Let a ray of asymptotic impact parameter $b$ pass a spherical mass $M$ along the $x$-axis at $y \simeq b$ ($r = \sqrt{x^2 + b^2}$). The Euler--Lagrange equation of $\delta \int n(\mathbf{x})\,\dd\ell = 0$ is the optical ray equation
+\begin{equation}
+  \frac{\dd}{\dd\ell}\!\left(n\,\frac{\dd\mathbf{x}}{\dd\ell}\right) \;=\; \nabla n(\mathbf{x}).
+  \label{ch01:eq_fermat_ray}
+\end{equation}
+Substituting $n(r) = 1 + (1 + \gamma_{\mathrm{PPN}}) r_g / r + \mathcal{O}(r_g^2/r^2)$ with $\gamma_{\mathrm{PPN}} = 1$ gives $\nabla_\perp n \simeq -2 r_g b / (x^2 + b^2)^{3/2}\,\hat{\mathbf{e}}_y$. Integrating along the unperturbed ray $x \in (-\infty, +\infty)$ yields the total 1PN bending angle toward the mass:
+\begin{equation}
+  \alpha_{\mathrm{1PN}}
+  \;=\; -\int_{-\infty}^{+\infty} \frac{\partial n}{\partial y}\,\dd x
+  \;=\; 2 r_g b \int_{-\infty}^{+\infty} \frac{\dd x}{(x^2 + b^2)^{3/2}}
+  \;=\; \frac{4 G_{\mathrm{ind}} M}{b c_0^2}.
+  \label{ch01:eq_alpha_1pn_fermat}
+\end{equation}
+Simultaneously, the excess coordinate travel time (one-way Shapiro delay) between emitter distance $r_E$ and receiver distance $r_S$ ($r_E, r_S \gg b$) evaluates directly from $\Delta t_{\mathrm{Shapiro}} = c_0^{-1}\int (n(r) - 1)\,\dd x$:
+\begin{equation}
+  \Delta t_{\mathrm{Shapiro}}
+  \;=\; \frac{2 G_{\mathrm{ind}} M}{c_0^3}\int_{-r_E}^{+r_S} \frac{\dd x}{\sqrt{x^2 + b^2}}
+  \;\simeq\; \frac{(1 + \gamma_{\mathrm{PPN}}) G_{\mathrm{ind}} M}{c_0^3}\ln\!\left(\frac{4 r_E r_S}{b^2}\right),
+  \label{ch01:eq_shapiro_fermat}
+\end{equation}
+evaluating to $\EgShapiroUs\,\mu\mathrm{s}$ (round-trip $283.4\,\mu\mathrm{s}$) at grazing solar conjunction ($b = R_\odot$) for $\gamma_{\mathrm{PPN}} = 1$.
+
+\textbf{Part 2 --- Exact 2PN Deflection via Optical Snell Conservation.} On the nonlinear isotropic Schwarzschild optical geometry ($n(r) = (1 + u/2)^3 / (1 - u/2)$), passing to Schwarzschild areal radius $r_S = r(1 + u/2)^2$ and inverse coordinate $y \equiv r_g / r_S$ turns Snell's angular-momentum conservation law $r\,n(r)\sin\psi = b$ into the exact null Binet equation $(dy/d\phi)^2 + y^2 - 2 y^3 = \epsilon^2$ ($\epsilon \equiv r_g / b \ll 1$). Solving the turning point $y_{\max}^2(1 - 2 y_{\max}) = \epsilon^2$ yields $y_{\max} = \epsilon + \epsilon^2 + \frac{5}{2}\epsilon^3 + \mathcal{O}(\epsilon^4)$. Substituting $y = y_{\max}\sin\theta$ ($\theta \in [0, \pi/2]$) factors $\cos^2\theta$ out via $1 - \sin^3\theta = \cos^2\theta\,f(\theta)$ with $f(\theta) \equiv \sin\theta + (1 + \sin\theta)^{-1}$, giving
+\begin{equation}
+  \Delta\phi \;=\; 2\int_0^{\pi/2}\Bigl[1 - 2 y_{\max} f(\theta)\Bigr]^{-1/2}\dd\theta
+  \;=\; \pi + 2 y_{\max}\int_0^{\pi/2} f(\theta)\,\dd\theta + 3 y_{\max}^2\int_0^{\pi/2} f(\theta)^2\,\dd\theta + \mathcal{O}(\epsilon^3).
+\end{equation}
+Using $\int_0^{\pi/2} f(\theta)\,\dd\theta = 2$ and $\int_0^{\pi/2} f(\theta)^2\,\dd\theta = \frac{\pi}{4} + (\pi - 2) + \frac{2}{3} = \frac{5\pi}{4} - \frac{4}{3}$, inserting $y_{\max} = \epsilon + \epsilon^2 + \mathcal{O}(\epsilon^3)$ cancels $\pm 4\epsilon^2$ identically:
+\begin{equation}
+  \alpha \;=\; \Delta\phi - \pi \;=\; 4\left(\frac{G_{\mathrm{ind}} M}{b c_0^2}\right) + \frac{15\pi}{4}\left(\frac{G_{\mathrm{ind}} M}{b c_0^2}\right)^2 + \mathcal{O}(\epsilon^3).
+  \label{ch01:eq_alpha_2pn}
+\end{equation}
+At the solar limb ($b = R_\odot$), Eq.~\eqref{ch01:eq_alpha_2pn} yields $\alpha_{\mathrm{1PN}} = \StTwoDeflOneArcsec''$ plus the 2PN relativistic correction $\alpha_{\mathrm{2PN}} = \StTwoDeflTwoUas\,\mu\mathrm{as}$ in impact-parameter expansion~\cite{EpsteinShapiro1980} (or $\FlDeflTwoPN\,\mu\mathrm{as}$ expressed in closest-approach coordinate $r_0 = b[1 - \epsilon]$).
+\end{workedderivation}
+
+For bound timelike test-vortex orbits in the 2PN optical metric ($\gamma_{\mathrm{PPN}} = \beta_{\mathrm{PPN}} = 1$), the anomalous perihelion advance per orbit of semi-major axis $a$ and eccentricity $e$ evaluates to
+\begin{equation}
+  \Delta\varpi \;=\; \frac{2\pi G_{\mathrm{ind}} M_\odot}{a(1 - e^2) c_0^2}\bigl(2 + 2\gamma_{\mathrm{PPN}} - \beta_{\mathrm{PPN}}\bigr)
+  \;\xrightarrow{\;\gamma = \beta = 1\;}\;
+  \frac{6\pi G_{\mathrm{ind}} M_\odot}{a(1 - e^2) c_0^2},
+  \label{ch01:eq_mercury_advance}
+\end{equation}
+yielding $\StTwoMercArcsecCent''/\mathrm{century}$ for Mercury, in exact agreement with MESSENGER spacecraft ranging ($\beta - 1 = (\StTwoMercBetaVal \pm \StTwoMercBetaErr)\times 10^{-5}$, pull $\StTwoMercBetaPull\sigma$~\cite{Park2017}). Table~\ref{ch01:tab_ppn_audit} compiles all six precision Solar System and multi-messenger post-Newtonian checks cleared by the optical metric (inherited from the induced $\gamma = \beta = 1$, $c_T \equiv c_0$ geometry completed in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}).
+
+\begin{table}[!htbp]
+\centering
+\caption[Precision Solar System and multi-messenger post-Newtonian benchmarks for UWVD v2.1]{Confrontation of UWVD~v2.1 optical-metric kinematics ($\gamma_{\mathrm{PPN}} \equiv 1$, $\beta_{\mathrm{PPN}} \equiv 1$, $c_T \equiv c_0$; Lean~4.36.0 Identities~1--3) against six landmark Solar System and multi-messenger tests. Pulls follow $(\text{pred} - \text{obs})/\sigma$.}
+\label{ch01:tab_ppn_audit}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.4cm}cccp{5.0cm}@{}}
+\toprule
+Experiment & Observable & UWVD ($\gamma=\beta=1$) & Empirical Bound & Pull & Ref. \\
+\midrule
+Cassini conjunction & $\gamma - 1$ ($\EgShapiroUs\,\mu\mathrm{s}$ delay) & $0$ & $(\StTwoCassiniVal \pm \StTwoCassiniErr)\times 10^{-5}$ & $\StTwoCassiniPull\sigma$ & \cite{Bertotti2003} \\
+VLBI astrometry & $\gamma - 1$ ($\StTwoDeflOneArcsec'' + \StTwoDeflTwoUas\,\mu\mathrm{as}$) & $0$ & $(\StTwoVlbiVal \pm \StTwoVlbiErr)\times 10^{-4}$ & $\StTwoVlbiPull\sigma$ & \cite{Lambert2011,EpsteinShapiro1980} \\
+MESSENGER Mercury & $\beta - 1$ ($\StTwoMercArcsecCent''/\mathrm{cy}$ 1PN) & $0$ & $(\StTwoMercBetaVal \pm \StTwoMercBetaErr)\times 10^{-5}$ & $\StTwoMercBetaPull\sigma$ & \cite{Park2017} \\
+Gravity Probe B & Geodetic [$\mathrm{mas/yr}$] & $\StTwoGpbGeoPred$ & $\StTwoGpbGeoObs \pm \StTwoGpbGeoErr$ & $\StTwoGpbGeoPull\sigma$ & \cite{Everitt2011} \\
+Gravity Probe B & Lense--Thirring [$\mathrm{mas/yr}$] & $\StTwoGpbFdPred$ & $\StTwoGpbFdObs \pm \StTwoGpbFdErr$ & $\StTwoGpbFdPull\sigma$ & \cite{Everitt2011} \\
+GW170817 / GRB & $\Delta t_{\mathrm{GW}-\gamma}$ ($c_T/c_0 - 1$) & $0\,\mathrm{s}$ (vs.\ $\EgDisformalDays\,\mathrm{d}$) & $|c_T/c_0 - 1| \lesssim 10^{-15}$ & PASS & \cite{Abbott2017,Boran2018} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ==============================================================================
+\section{Timeless BSW Relational Lapse, Global Minimization, and Dirac Constraint Closure}
+\label{ch01:sec_bsw_time}
+
+In the preceding section, coordinate time $t$ served as a convenient bookkeeping parameter for static optical rays. Fundamentally, however, Axiom~\ref{ch01:ax_bsw_sdiff} forbids any external, non-dynamical clock standing outside the Voronoi--Delaunay wave universe. When the wave capacity $C(x)$, spatial 3-geometry $\gamma_{ij}$ (encoding circumcentric Hodge stars $\star_p$), and $p$-form wave cochains $\alpha^p$ all evolve dynamically, only the \emph{relative change} of wave configurations between successive spatial slices $\Sigma_\lambda$ is physically observable. We now derive the complete relational mechanics of time from the Baierlein--Sharp--Wheeler (BSW) variational principle~\cite{Baierlein1962,BarbourBSW}, prove its global lapse minimization theorem (Lean~4.36.0 Identity~4), establish closure of the canonical Dirac constraint algebra, reconstruct unitary Schr\"odinger evolution via Page--Wootters conditional states, and prove unimodular bare vacuum-energy decoupling.
+
+\subsection{The BSW Action and Global Minimization of the Relational Lapse (Lean Identity 4)}
+\label{ch01:subsec_bsw_global_min}
+
+Foliate a four-dimensional history into a one-parameter family of spatial three-complexes $\Sigma_\lambda$ labeled by an arbitrary monotonic parameter $\lambda \in [\lambda_{\mathrm{in}}, \lambda_{\mathrm{out}}]$. Introducing a positive local lapse function $N(\mathbf{x}, \lambda) > 0$ (which reduces to the vacuum wave capacity $C(\mathbf{x})$ in the static optical gauge) and a spatial shift vector $N^i(\mathbf{x}, \lambda)$, the ADM-decomposed wave-plus-geometry Lagrangian density takes the universal quadratic-plus-potential form
+\begin{equation}
+  \mathcal{L}_{\mathrm{ADM}}(N) \;=\; \frac{T_{\mathrm{kin}}}{N} \;+\; N\,V_{\mathrm{eff}},
+  \label{ch01:eq_adm_generic}
+\end{equation}
+where $T_{\mathrm{kin}} > 0$ collects the $\lambda$-derivative kinetic energies of all propagating $p$-form wave cochains and geometric shear velocities,
+\begin{equation}
+  T_{\mathrm{kin}} \;=\; \frac{1}{2}\sum_{p}\bigl\langle \partial_\lambda\alpha^p - \mathcal{L}_{\vec{N}}\alpha^p,\; \partial_\lambda\alpha^p - \mathcal{L}_{\vec{N}}\alpha^p \bigr\rangle_{\star_p}
+  \;+\; \frac{c_0^4}{16\pi G_{\mathrm{ind}}}\sqrt{\gamma}\,G^{ijkl}\,\tilde{K}_{ij}\tilde{K}_{kl},
+  \label{ch01:eq_Tkin_def}
+\end{equation}
+with $\tilde{K}_{ij} \equiv \frac{1}{2}(\partial_\lambda\gamma_{ij} - D_i N_j - D_j N_i)$ and DeWitt supermetric $G^{ijkl} \equiv \frac{1}{2}(\gamma^{ik}\gamma^{jl} + \gamma^{il}\gamma^{jk} - 2\gamma^{ij}\gamma^{kl})$, while $V_{\mathrm{eff}}$ collects the spatial curl/gradient energies of all wave cochains together with the spatial curvature potential (on a circumcentric 3-complex, $\frac{1}{2}\sum_p \langle d_p\alpha^p, d_p\alpha^p\rangle_{\star_{p+1}} + V_{\mathrm{geom}}$).
+
+Because no $\lambda$-derivative $\partial_\lambda N$ appears anywhere in Eq.~\eqref{ch01:eq_adm_generic}, the lapse $N$ is an algebraic relational multiplier rather than an independent propagating degree of freedom. The following theorem proves that the BSW relational lapse $N_* = \sqrt{T_{\mathrm{kin}}/V_{\mathrm{eff}}}$ is not merely a local stationary point of $\mathcal{L}_{\mathrm{ADM}}(N)$, but its \textbf{strict unique global minimum} across all positive lapses $N > 0$.
+
+\begin{theorem}[Exact BSW Relational Lapse Global Minimization (Lean~4.36.0 Identity~4)]
+\label{ch01:thm_bsw_global_min}
+Let $T > 0$, $V > 0$, and $N_* > 0$ be elements of any ordered commutative field $F$ obeying the relational stationarity equation $N_*^2 V = T$. Then for every positive lapse $N > 0$, the ADM Lagrangian $L(N) \equiv T/N + N V$ satisfies the exact sum-of-squares factorization
+\begin{equation}
+  \left(\frac{T}{N} + N V\right) - 2 N_* V \;=\; \frac{V\,(N - N_*)^2}{N},
+  \label{ch01:eq_bsw_square_fact}
+\end{equation}
+and hence the strict global lower bound
+\begin{equation}
+  L(N) \;\ge\; 2 N_* V \;=\; 2\sqrt{T\,V} \qquad \forall\, N > 0,
+  \label{ch01:eq_bsw_lower_bound}
+\end{equation}
+with equality if and only if $N = N_* = \sqrt{T/V}$. (Machine-checked in Lean~4.36.0 as \codeid{uwvd_bsw_relational_lapse_global_min}.)
+\end{theorem}
+
+\begin{proof}
+Since $N > 0$ is invertible in $F$, multiply the left-hand side of Eq.~\eqref{ch01:eq_bsw_square_fact} by $N$ and substitute $T = N_*^2 V$:
+\begin{equation}
+  N\left(\frac{T}{N} + N V - 2 N_* V\right)
+  \;=\; T + N^2 V - 2 N N_* V
+  \;=\; V\bigl(N_*^2 - 2 N N_* + N^2\bigr)
+  \;=\; V\,(N - N_*)^2.
+\end{equation}
+Dividing both sides by $N > 0$ establishes the algebraic identity~\eqref{ch01:eq_bsw_square_fact}. In any ordered commutative field $F$, squares are non-negative ($(N - N_*)^2 \ge 0$); since $V > 0$ and $N > 0$, the quotient $V(N - N_*)^2 / N \ge 0$, proving Eq.~\eqref{ch01:eq_bsw_lower_bound}. Moreover, since $V > 0$ and $N > 0$, the right-hand side vanishes if and only if $N - N_* = 0$, proving uniqueness of the global minimum.
+\end{proof}
+
+Substituting the unique global minimizer $N_* = \sqrt{T_{\mathrm{kin}}/V_{\mathrm{eff}}}$ back into Eq.~\eqref{ch01:eq_adm_generic} eliminates external time completely and yields the \textbf{timeless Baierlein--Sharp--Wheeler (BSW) action}~\cite{Baierlein1962,BarbourBSW} (retaining the two-boundary Gibbons--Hawking--York term $S_{\mathrm{GHY}}[\Sigma_{\mathrm{in}}, \Sigma_{\mathrm{out}}]$ for a well-posed Dirichlet variational principle):
+\begin{equation}
+  S_{\mathrm{BSW}} \;=\; 2\int_{\lambda_{\mathrm{in}}}^{\lambda_{\mathrm{out}}} \dd\lambda \int_{\Sigma_\lambda} \dd^3 x\;\sqrt{T_{\mathrm{kin}}(\mathbf{x})\,V_{\mathrm{eff}}(\mathbf{x})}
+  \;+\; S_{\mathrm{GHY}}[\Sigma_{\mathrm{in}}, \Sigma_{\mathrm{out}}].
+  \label{ch01:eq_bsw_action}
+\end{equation}
+Note that in cosmological or spatially curved regimes where the indefinite DeWitt supermetric $G^{ijkl}$ (signature $-+++++$) drives $T_{\mathrm{kin}} < 0$ alongside $V_{\mathrm{eff}} < 0$, the ratio $T_{\mathrm{kin}}/V_{\mathrm{eff}} > 0$ remains strictly positive and $N_* = \sqrt{T_{\mathrm{kin}}/V_{\mathrm{eff}}} > 0$ stays real; for pure wave cochains on a fixed circumcentric spatial background (such as Experiment~4 in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}), both $T_{\mathrm{kin}}$ and $V_{\mathrm{eff}}$ are strictly positive-definite by Axiom~\ref{ch01:ax_substrate}.
+
+Under any smooth, orientation-preserving relabeling of the slice label $\lambda \mapsto \tilde{\lambda}(\lambda)$ with positive Jacobian $J \equiv \dd\lambda/\dd\tilde{\lambda} > 0$, every $\lambda$-velocity rescales as $\partial_\lambda \mapsto J^{-1}\partial_{\tilde{\lambda}}$, so $T_{\mathrm{kin}} \mapsto J^{-2} T_{\mathrm{kin}}$ and $\sqrt{T_{\mathrm{kin}} V_{\mathrm{eff}}} \mapsto J^{-1}\sqrt{T_{\mathrm{kin}} V_{\mathrm{eff}}}$, cancelling $\dd\lambda = J\,\dd\tilde{\lambda}$ identically ($J \cdot J^{-1} \equiv 1$). Thus $S_{\mathrm{BSW}}$ is strictly \textbf{foliation-reparametrization invariant}: the physical ephemeris time interval $\dd\tau_{\mathrm{BSW}} \equiv N_*\,\dd\lambda = \sqrt{T_{\mathrm{kin}}/V_{\mathrm{eff}}}\,\dd\lambda$ is completely independent of the arbitrary coordinate label $\lambda$, measuring instead the intrinsic square-root ratio of total wave-and-geometry change to potential energy!
+
+\subsection{Canonical Legendre Collapse and Explicit Closure of the Dirac Constraint Algebra}
+\label{ch01:subsec_dirac_closure}
+
+Passing from the timeless BSW Lagrangian~\eqref{ch01:eq_bsw_action} to canonical Hamiltonian mechanics reveals how the Wheeler--DeWitt constraints emerge algebraically without extra postulates.
+
+\begin{workedderivation}{Canonical Legendre Transform of $S_{\mathrm{BSW}}$ and First-Class Constraint Algebra}
+\textbf{Step 1 --- Minisuperspace and Field-Theory Legendre Collapse.} In finite-dimensional superspace coordinates $q^a$ (representing discrete cochain amplitudes $\alpha^p(\sigma^p)$ and simplicial edge/metric variables) with $T_{\mathrm{kin}} = \frac{1}{2}\mathcal{G}_{ab}\dot{q}^a\dot{q}^b$ and $L_{\mathrm{BSW}} = 2\sqrt{V(q)\,T_{\mathrm{kin}}}$, the canonical momentum conjugate to $q^a$ is
+\begin{equation}
+  p_a \;\equiv\; \frac{\partial L_{\mathrm{BSW}}}{\partial \dot{q}^a}
+  \;=\; \sqrt{\frac{V(q)}{T_{\mathrm{kin}}}}\,\mathcal{G}_{ab}\,\dot{q}^b
+  \;=\; \frac{1}{N_*}\,\mathcal{G}_{ab}\,\dot{q}^b.
+  \label{ch01:eq_bsw_pa}
+\end{equation}
+Contracting $p_a$ with the inverse supermetric $\mathcal{G}^{ab}$ eliminates the unphysical velocity normalization identically:
+\begin{equation}
+  \frac{1}{2}\mathcal{G}^{ab} p_a p_b
+  \;=\; \frac{V(q)}{2 T_{\mathrm{kin}}}\,\mathcal{G}_{cd}\dot{q}^c\dot{q}^d
+  \;=\; V(q)
+  \quad\Longrightarrow\quad
+  \mathcal{H}(q, p) \;\equiv\; \frac{1}{2}\mathcal{G}^{ab} p_a p_b - V(q) \;=\; 0,
+  \label{ch01:eq_wdw_mini}
+\end{equation}
+while Euler's homogeneous-function theorem collapses the canonical Hamiltonian identically to zero: $H_{\mathrm{can}} \equiv p_a \dot{q}^a - L_{\mathrm{BSW}} \equiv 0$.
+
+In the continuum infrared limit of the induced gravitational sector ($16\pi G_{\mathrm{ind}} = c_0 = 1$), varying Eq.~\eqref{ch01:eq_bsw_action} with respect to $\partial_\lambda \gamma_{ij}(\mathbf{x})$ produces the canonical metric momentum density $\pi^{ij}(\mathbf{x}) = \sqrt{\gamma}\,G^{ijkl} K_{kl}(\mathbf{x})$, yielding one local Hamiltonian constraint and three local spatial-diffeomorphism constraints at every point $\mathbf{x} \in \Sigma_3$ (with matter wave-cochain energy and momentum densities $\mathcal{H}_{\mathrm{wave}}, \mathcal{D}_{i,\mathrm{wave}}$):
+\begin{equation}
+  \mathcal{H}(\mathbf{x}) \;=\; \frac{1}{\sqrt{\gamma}}\,G_{ijkl}\,\pi^{ij}\pi^{kl} - \sqrt{\gamma}\,{}^{(3)}R + \mathcal{H}_{\mathrm{wave}} \;=\; 0,
+  \qquad
+  \mathcal{D}_i(\mathbf{x}) \;=\; -2\gamma_{ij} D_k\pi^{jk} + \mathcal{D}_{i,\mathrm{wave}} \;=\; 0.
+  \label{ch01:eq_local_constraints}
+\end{equation}
+
+\textbf{Step 2 --- Explicit Proof of Classical Dirac Closure.} Define the smeared constraints $\mathcal{H}[N] \equiv \int_{\Sigma_3} \dd^3 x\,N(\mathbf{x})\mathcal{H}(\mathbf{x})$ and $\mathcal{D}[\vec{N}] \equiv \int_{\Sigma_3} \dd^3 x\,N^i(\mathbf{x})\mathcal{D}_i(\mathbf{x})$ for smooth compactly supported test functions $N, N^i$, under the canonical Poisson bracket $\{\gamma_{ij}(\mathbf{x}), \pi^{kl}(\mathbf{y})\} = \frac{1}{2}(\delta^k_i\delta^l_j + \delta^l_i\delta^k_j)\delta^{(3)}(\mathbf{x}-\mathbf{y})$. Because $\mathcal{D}[\vec{N}] = \int \dd^3 x\,\pi^{ij}\mathcal{L}_{\vec{N}}\gamma_{ij}$ generates spatial Lie derivatives, integration by parts immediately gives
+\begin{equation}
+  \bigl\{\mathcal{D}[\vec{N}_1],\; \mathcal{D}[\vec{N}_2]\bigr\} \;=\; \mathcal{D}\bigl[\mathcal{L}_{\vec{N}_1}\vec{N}_2\bigr],
+  \qquad
+  \bigl\{\mathcal{D}[\vec{N}],\; \mathcal{H}[M]\bigr\} \;=\; \mathcal{H}\bigl[\mathcal{L}_{\vec{N}} M\bigr].
+  \label{ch01:eq_dirac_DD_DH}
+\end{equation}
+For the Hamiltonian--Hamiltonian bracket $\{\mathcal{H}[N_1], \mathcal{H}[N_2]\}$, split $\mathcal{H}[N] = T[N] - V[N]$ ($T$ ultra-local in $\gamma,\pi$; $V$ independent of $\pi$), so $\{T[N_1], T[N_2]\} = \{V[N_1], V[N_2]\} = 0$. The cross-terms require $\delta T[N_1]/\delta\pi^{ij} = (2N_1/\sqrt{\gamma})G_{ijkl}\pi^{kl}$ and the Palatini variation
+\begin{equation}
+  \frac{\delta V[N_2]}{\delta\gamma_{ij}} \;=\; \sqrt{\gamma}\Bigl[-N_2\,{}^{(3)}G^{ij} + \bigl(D^i D^j N_2 - \gamma^{ij} D^2 N_2\bigr)\Bigr].
+\end{equation}
+The undifferentiated $-2 N_1 N_2 G_{ijkl}\pi^{kl}\,{}^{(3)}G^{ij}$ cancels identically under $N_1 \leftrightarrow N_2$. Contracting $G_{ijkl} = \frac{1}{2}(\gamma_{ik}\gamma_{jl} + \gamma_{il}\gamma_{jk} - \gamma_{ij}\gamma_{kl})$ with $(D^i D^j N_2 - \gamma^{ij} D^2 N_2)$ cancels the trace Laplacian identically:
+\begin{equation}
+  G_{ijkl}\bigl(D^i D^j N_2 - \gamma^{ij} D^2 N_2\bigr)
+  \;=\; \left(D_k D_l N_2 - \tfrac{1}{2}\gamma_{kl} D^2 N_2\right) - \left(-\tfrac{1}{2}\gamma_{kl} D^2 N_2\right)
+  \;=\; D_k D_l N_2.
+\end{equation}
+Integrating $D_k$ once by parts cancels the symmetric term $-2\pi^{kl}(D_k N_1 D_l N_2 - D_k N_2 D_l N_1) \equiv 0$, yielding the exact closed Dirac hypersurface-deformation algebroid~\cite{DeWitt1967}:
+\begin{equation}
+  \bigl\{\mathcal{H}[N_1],\; \mathcal{H}[N_2]\bigr\} \;=\; \mathcal{D}\!\Bigl[\gamma^{-1}\bigl(N_1\nabla N_2 - N_2\nabla N_1\bigr)\Bigr].
+  \label{ch01:eq_dirac_HH}
+\end{equation}
+Minimally coupled $p$-form wave cochains add ultra-local kinetic pieces and first-derivative spatial flux terms whose cross-brackets close identically onto $\mathcal{D}_{i,\mathrm{wave}}$, preserving first-class closure without anomalies.
+\end{workedderivation}
+
+\subsection{Page--Wootters Conditional Wave Evolution and Unimodular Vacuum Decoupling}
+\label{ch01:subsec_pw_unimodular}
+
+Upon quantization, the BSW primary constraint~\eqref{ch01:eq_local_constraints} becomes the timeless Wheeler--DeWitt constraint $\hat{\mathcal{H}}_{\mathrm{tot}}|\Psi\rangle\rangle = 0$ acting on the global wave-vortex physical state. Following Page and Wootters~\cite{PageWootters1983} and the quantum-information formulation of Giovannetti, Lloyd, and Maccone~\cite{Giovannetti2015}, partition the physical Hilbert space into an internal standing-wave clock vortex $C$ and the observed remainder $S$: $\mathcal{H}_{\mathrm{tot}} = \mathcal{H}_C \otimes \mathcal{H}_S$ with decoupled constraint $\hat{H}_{\mathrm{tot}} = \hat{H}_C \otimes \mathbb{I}_S + \mathbb{I}_C \otimes \hat{H}_S$. Defining covariant clock-reading POVM states $|\tau\rangle_C \equiv e^{-\ii\hat{H}_C\tau/\hbar}|0\rangle_C$ (obeying $\langle\tau|\hat{H}_C = -\ii\hbar\,\partial_\tau\langle\tau|$) and the normalized conditional system state $|\psi_S(\tau)\rangle \equiv \langle\tau|\Psi\rangle\rangle / \sqrt{\mathcal{N}(\tau)}$, contracting $\hat{H}_{\mathrm{tot}}|\Psi\rangle\rangle = 0$ from the left with $\langle\tau|_C$ immediately gives
+\begin{equation}
+  \left(-\ii\hbar\,\frac{\partial}{\partial\tau} + \hat{H}_S\right)\langle\tau|\Psi\rangle\rangle \;=\; 0
+  \quad\Longrightarrow\quad
+  \ii\hbar\,\frac{\partial}{\partial\tau}|\psi_S(\tau)\rangle \;=\; \hat{H}_S|\psi_S(\tau)\rangle,
+  \label{ch01:eq_pw_schrodinger}
+\end{equation}
+with $\dd\mathcal{N}/\dd\tau = (\ii/\hbar)\langle\tilde{\psi}_S|(\hat{H}_S^\dagger - \hat{H}_S)|\tilde{\psi}_S\rangle \equiv 0$ by Hermiticity of $\hat{H}_S$.
+
+Two refinements render Eq.~\eqref{ch01:eq_pw_schrodinger} completely operational: (i)~including an internal memory register $M \subset \mathcal{H}_S$ that unitarily records an earlier measurement outcome $a$ at clock tick $\tau_1$ reproduces standard two-time Born transition probabilities $|\langle b|e^{-\ii\hat{H}_S(\tau_2-\tau_1)/\hbar}|a\rangle|^2$ upon simultaneous conditioning at $\tau_2$, resolving Kucha\v{r}'s multi-time objection without violating $\hat{H}_{\mathrm{tot}}|\Psi\rangle\rangle = 0$~\cite{Giovannetti2015}; and (ii)~introducing weak optical-capacity coupling $\hat{H}_{\mathrm{int}} = (\Phi/c_0^2)\hat{H}_C \otimes \mathbb{I}_S$ rescales the conditional derivative to $\ii\hbar(1 + \Phi/c_0^2)\partial_\tau|\psi_S\rangle = \hat{H}_S|\psi_S\rangle$, reproducing gravitational redshift directly inside the timeless state. Constructive numerical verification on an explicit bipartite finite-dimensional system ($\dim\mathcal{H}_C = \StOnePWClockDim$, $\dim\mathcal{H}_S = \StOnePWSysDim$) yields global constraint residual $\|\hat{H}_{\mathrm{tot}}|\Psi\rangle\rangle\| = \StOnePWRes$ and exact unitary evolution across every discrete clock tick to error $\StOnePWSchrErr$.
+
+Simultaneously, Axiom~\ref{ch01:ax_bsw_sdiff} restricts metric/coframe variations of the four-dimensional Voronoi--Delaunay action to \textbf{volume-preserving unimodular diffeomorphisms} $\mathrm{SDiff}(\mathcal{M})$ holding the four-volume density fixed, $\sqrt{-g} = \det(e^a{}_\mu) = \omega_0(x)$~\cite{Weinberg1989,Ellis2011,PadillaSaltas2015}.
+
+\begin{proposition}[Exact Unimodular Decoupling of Bare Standing-Wave Vacuum Energy]
+\label{ch01:prop_unimodular}
+Varying the unimodular induced gravitational action
+\begin{equation}
+  S_{\mathrm{UG}}[g, \lambda, \alpha] \;=\; \frac{c_0^4}{16\pi G_{\mathrm{ind}}}\int_{\mathcal{M}} \dd^4 x\Bigl[\sqrt{-g}\,R - 2\lambda(x)\bigl(\sqrt{-g} - \omega_0(x)\bigr)\Bigr] + S_{\mathrm{wave}}[g, \alpha]
+  \label{ch01:eq_ug_action}
+\end{equation}
+eliminates $\lambda(x)$ algebraically and yields the trace-free unimodular Einstein equations
+\begin{equation}
+  R_{\mu\nu} - \frac{1}{4}\,g_{\mu\nu} R \;=\; \frac{8\pi G_{\mathrm{ind}}}{c_0^4}\left(T_{\mu\nu} - \frac{1}{4}\,g_{\mu\nu} T\right).
+  \label{ch01:eq_unimodular_eom}
+\end{equation}
+Every spatially uniform vacuum zero-point energy $T_{\mu\nu}^{\mathrm{vac}} = -\rho_{\mathrm{vac}} g_{\mu\nu}$ (including the enormous ultraviolet standing-wave supertrace $A_0 = -68$ for $\mathrm{SM} + 3\nu_R$, or $-62$ for minimal SM, evaluated in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}) is pure trace ($T^{\mathrm{vac}} = -4\rho_{\mathrm{vac}}$) and cancels identically from Eq.~\eqref{ch01:eq_unimodular_eom}, enforcing $\Omega_\Lambda^{\mathrm{bare}} \equiv 0$. Taking the covariant divergence of Eq.~\eqref{ch01:eq_unimodular_eom} together with the contracted Bianchi identity $\nabla^\mu(R_{\mu\nu} - \frac{1}{2}g_{\mu\nu} R) \equiv 0$ and wave stress-energy conservation $\nabla^\mu T_{\mu\nu} = 0$ recovers the full Einstein equations with a single global infrared integration constant $\Lambda_{\mathrm{IR}}$ determined by cosmological horizon boundary conditions rather than ultraviolet zero-point sums:
+\begin{equation}
+  R_{\mu\nu} - \frac{1}{2}\,g_{\mu\nu} R + \Lambda_{\mathrm{IR}}\,g_{\mu\nu} \;=\; \frac{8\pi G_{\mathrm{ind}}}{c_0^4}\,T_{\mu\nu},
+  \qquad
+  \partial_\nu\!\left(\frac{1}{4} R + \frac{2\pi G_{\mathrm{ind}}}{c_0^4} T\right) \;=\; 0.
+  \label{ch01:eq_unimodular_bianchi}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Setting $\delta S_{\mathrm{UG}} / \delta g^{\mu\nu} = 0$ gives $R_{\mu\nu} - \frac{1}{2} g_{\mu\nu} R + \lambda(x) g_{\mu\nu} = \frac{8\pi G_{\mathrm{ind}}}{c_0^4} T_{\mu\nu}$. Contracting with $g^{\mu\nu}$ solves algebraically for the multiplier: $\lambda(x) = \frac{1}{4} R + \frac{2\pi G_{\mathrm{ind}}}{c_0^4} T$. Substituting $\lambda(x)$ back cancels the trace identically and yields Eq.~\eqref{ch01:eq_unimodular_eom}. Any shift $T_{\mu\nu} \mapsto T_{\mu\nu} - \rho_{\mathrm{vac}} g_{\mu\nu}$ leaves $T_{\mu\nu} - \frac{1}{4} g_{\mu\nu} T$ strictly invariant. Rewriting Eq.~\eqref{ch01:eq_unimodular_eom} as $G_{\mu\nu} + \lambda(x) g_{\mu\nu} = \frac{8\pi G_{\mathrm{ind}}}{c_0^4} T_{\mu\nu}$ and applying $\nabla^\mu$ annihilates both $G_{\mu\nu}$ (by the contracted Bianchi identity) and $T_{\mu\nu}$ (since $S_{\mathrm{wave}}[g,\alpha]$ is invariant under full $\mathrm{Diff}(\mathcal{M})$), forcing $\partial_\nu \lambda(x) = 0 \implies \lambda(x) \equiv \Lambda_{\mathrm{IR}} = \mathrm{const}$ on any connected spacetime.
+\end{proof}
+
+\subsection{Discrete Symplectic BSW Wave-Cochain Dynamics on Circumcentric Complexes}
+\label{ch01:subsec_symplectic_dec}
+
+To connect the timeless BSW variational principle~\eqref{ch01:eq_bsw_action} directly to live numerical evolution on a circumcentric 3D BCC complex $(K, K^*)$, consider a propagating scalar 0-form wave cochain $\psi \in C^0(K)$ (or transverse 1-form wave cochain $A \in C^1(K)$) moving across a static, spatially varying vacuum wave-capacity background $C_v \in (0, 1]$ assigned to vertices $v \in K_0$. In the optical metric~\eqref{ch01:eq_optical_metric}, the local coordinate wave speed squared is $c_{\mathrm{loc},v}^2 = C_v^4 c_0^2$, so the discrete wave kinetic energy and spatial gradient energy on the circumcentric BCC complex read (setting $c_0 = 1$ in lattice units)
+\begin{equation}
+  T_{\mathrm{wave}}[\dot{\psi}] \;=\; \frac{1}{2}\sum_{v \in K_0} \frac{\star_{0,v}}{C_v^4}\,\dot{\psi}_v^2
+  \;=\; \frac{1}{2}\,\dot{\psi}^\top \mathbf{M}_C\,\dot{\psi},
+  \qquad
+  V_{\mathrm{wave}}[\psi] \;=\; \frac{1}{2}\sum_{e \in K_1} \star_{1,e}\,(d_0 \psi)_e^2
+  \;=\; \frac{1}{2}\,\psi^\top \mathbf{K}_0\,\psi,
+  \label{ch01:eq_dec_TV_wave}
+\end{equation}
+where $\mathbf{M}_C \equiv \mathrm{diag}(\star_{0,v} / C_v^4)$ is the strictly positive-definite optical inertia matrix and $\mathbf{K}_0 \equiv d_0^\top \star_1 d_0$ is the positive-semidefinite circumcentric stiffness matrix. Fixing the ephemeris time gauge $N_* \equiv 1$ along the stationary BSW trajectory (so $\dd\lambda = \dd\tau_{\mathrm{BSW}}$ tracks relational wave change directly), the Euler--Lagrange equations of $L = T_{\mathrm{wave}} - V_{\mathrm{wave}}$ define a linear canonical Hamiltonian system on phase space $(\psi, \pi)$ with conjugate momentum $\pi = \mathbf{M}_C \dot{\psi}$:
+\begin{equation}
+  H_{\mathrm{DEC}}(\psi, \pi) \;=\; \frac{1}{2}\,\pi^\top \mathbf{M}_C^{-1}\,\pi + \frac{1}{2}\,\psi^\top \mathbf{K}_0\,\psi,
+  \qquad
+  \frac{\dd^2 \psi}{\dd\lambda^2} \;=\; -\mathbf{M}_C^{-1}\mathbf{K}_0\,\psi
+  \;=\; -C_v^4\,\star_0^{-1} d_0^\top \star_1 d_0\,\psi.
+  \label{ch01:eq_dec_wave_eom}
+\end{equation}
+
+\begin{proposition}[Symplectic Preservation and Exact Flux Closure of DEC Wave-Cochain Evolution]
+\label{ch01:prop_symplectic_dec}
+Discretizing Eq.~\eqref{ch01:eq_dec_wave_eom} in relational step $\Delta\lambda$ via the St\"ormer--Verlet (velocity-Verlet) leapfrog map $(\psi^n, v^n) \mapsto (\psi^{n+1}, v^{n+1})$ ($v^n \equiv \dot{\psi}^n$, $a^n \equiv -\mathbf{M}_C^{-1}\mathbf{K}_0 \psi^n$):
+\begin{equation}
+  v^{n+1/2} = v^n + \frac{\Delta\lambda}{2}\,a^n,
+  \qquad
+  \psi^{n+1} = \psi^n + \Delta\lambda\,v^{n+1/2},
+  \qquad
+  v^{n+1} = v^{n+1/2} + \frac{\Delta\lambda}{2}\,a^{n+1},
+  \label{ch01:eq_verlet_dec}
+\end{equation}
+satisfies three exact structural conservation laws:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Exact symplectic 2-form invariance:} The Jacobian of $(\psi^n, \pi^n) \mapsto (\psi^{n+1}, \pi^{n+1})$ preserves the canonical symplectic 2-form $\Omega = \sum_v \dd\pi_v \wedge \dd\psi_v$ identically ($\det J \equiv 1$), guaranteeing zero secular phase-space volume drift and bounded $\mathcal{O}(\Delta\lambda^2)$ energy oscillation for all $\Delta\lambda < 2/\omega_{\max}$, where $\omega_{\max} = \sqrt{\lambda_{\max}(\mathbf{M}_C^{-1}\mathbf{K}_0)}$.
+  \item \textbf{Modified shadow Hamiltonian:} For every $\Delta\lambda < 2/\omega_{\max}$, Eq.~\eqref{ch01:eq_verlet_dec} preserves identically the exact modified quadratic energy
+  \begin{equation}
+    \widetilde{H}_{\Delta\lambda}(\psi, v) \;=\; \frac{1}{2}\,v^\top \mathbf{M}_C\,v + \frac{1}{2}\,\psi^\top \mathbf{K}_0\,\psi - \frac{\Delta\lambda^2}{8}\,(\mathbf{K}_0\psi)^\top \mathbf{M}_C^{-1}(\mathbf{K}_0\psi)
+    \;\equiv\; \mathrm{const}.
+    \label{ch01:eq_shadow_H}
+  \end{equation}
+  \item \textbf{Exact discrete Gauss and Bianchi conservation for 1-form gauge waves:} When the identical leapfrog integrates a 1-form gauge cochain $A \in C^1(K)$ with electric cochain $E = -\dot{A}$ and magnetic 2-form $B = d_1 A$, nilpotency $d_2 d_1 \equiv 0$ preserves exact magnetic flux closure $d_2 B^n \equiv 0$ identically at every time step, while $d_0^\top \star_1 \dot{E} = -d_0^\top d_1^\top \star_2 B = -(d_1 d_0)^\top \star_2 B \equiv 0$ preserves the discrete Gauss constraint $\delta_1 E^n \equiv \delta_1 E^0$ to machine precision without Lagrange-multiplier projection!
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Splitting Eq.~\eqref{ch01:eq_verlet_dec} into the composition $\Phi_{\Delta\lambda} = \Phi_K(\Delta\lambda/2) \circ \Phi_D(\Delta\lambda) \circ \Phi_K(\Delta\lambda/2)$ of kick shear maps $\Phi_K(h): (\psi, \pi) \mapsto (\psi, \pi - h\mathbf{K}_0\psi)$ and drift shear maps $\Phi_D(h): (\psi, \pi) \mapsto (\psi + h\mathbf{M}_C^{-1}\pi, \pi)$, each elementary shear has block-triangular Jacobian preserving $\Omega = \dd\pi^\top \wedge \dd\psi$ identically (since $\mathbf{K}_0 = \mathbf{K}_0^\top$ and $\mathbf{M}_C^{-1} = (\mathbf{M}_C^{-1})^\top$); their composition is therefore strictly symplectic. For Eq.~\eqref{ch01:eq_shadow_H}, substituting $\psi^{n+1} = \psi^n + \Delta\lambda\,v^{n+1/2}$ and $v^{n+1} - v^n = -\frac{\Delta\lambda}{2}\mathbf{M}_C^{-1}\mathbf{K}_0(\psi^{n+1} + \psi^n)$ into $\widetilde{H}_{\Delta\lambda}(\psi^{n+1}, v^{n+1}) - \widetilde{H}_{\Delta\lambda}(\psi^n, v^n)$ cancels every term algebraically via symmetry of $\mathbf{K}_0$ and $\mathbf{M}_C^{-1}$. Finally, for 1-form Maxwell/Yang--Mills cochains on $(K, K^*)$, $B^{n+1} = d_1 A^{n+1} \implies d_2 B^{n+1} = (d_2 d_1) A^{n+1} \equiv 0$, and the electric update $E^{n+1} - E^n = -\Delta\lambda\,\star_1^{-1} d_1^\top \star_2 B^{n+1/2}$ obeys
+\begin{equation}
+  \delta_1\bigl(E^{n+1} - E^n\bigr)
+  \;=\; -\Delta\lambda\,\star_0^{-1} d_0^\top \star_1 \bigl(\star_1^{-1} d_1^\top \star_2 B^{n+1/2}\bigr)
+  \;=\; -\Delta\lambda\,\star_0^{-1}\,(d_1 d_0)^\top \star_2 B^{n+1/2} \;\equiv\; 0,
+\end{equation}
+proving exact discrete Gauss-law conservation at every relational tick.
+\end{proof}
+
+Proposition~\ref{ch01:prop_symplectic_dec} explains why Experiment~4 in Chapter~\ref{ch02:covariant_4d_isotropy_gravity} achieves fractional energy drift $\uwvdRefrDrift$ over $180$ leapfrog steps on the $432$-vertex $L = 6$ BCC mesh while tracking live optical deflection and Shapiro delay of a localized wave packet.
+
+% ==============================================================================
+\section{Cartan--Maxwell--Minkowski Wave-Clock Universality, Coframe Soldering, and CPT Bounds}
+\label{ch01:sec_wave_clocks_wep}
+
+In a pure wave--vortex universe with no external clock parameter $t$, every physical clock---from an oscillating electron or decaying positive muon to a $^{133}\mathrm{Cs}$ microwave atomic fountain or an optical lattice clock---is itself a localized standing-wave / closed-vortex resonator propagating through the Voronoi--Delaunay wave substrate. A crucial consistency test therefore confronts UWVD~v2.1: \emph{Why do clocks constructed from radically different microscopic wave sectors---electromagnetic optical cavities, hyperfine magnetic transitions, weak muon decays, and strong chromodynamic nuclear oscillators---all dilate at the exact same special-relativistic and gravitational rate, with zero measurable dependence on velocity direction or internal binding composition?}
+
+\subsection{Cartan--Maxwell--Minkowski Wave-Clock Universality in an Optical Capacity Field}
+\label{ch01:subsec_cmm_wave_clocks}
+
+Consider an idealized standing-wave clock (an optical/Maxwell cavity or a closed Beltrami vortex soliton of rest diameter $\ell_0$) residing in a static inhomogeneous vacuum wave-capacity background $C(\mathbf{x}) \in (0, 1]$, and moving with coordinate three-velocity $\mathbf{v} = \dd\mathbf{x}/\dd t$ of magnitude $v < c_{\mathrm{loc}}(\mathbf{x}) = C(\mathbf{x})^2 c_0$. In the local rest frame of the Voronoi--Delaunay optical medium, every propagating wave front moves isotropically with coordinate speed $c_{\mathrm{loc}} = C^2 c_0$, while any stationary rod of proper length $\ell_0$ spans coordinate length $\Delta x_{\mathrm{stat}} = C\,\ell_0$ by Eq.~\eqref{ch01:eq_optical_metric} ($\dd s_{\mathrm{spatial}} = C^{-1}\dd x = \ell_0$).
+
+\begin{workedderivation}{Exact Moving Standing-Wave Clock Dilation and Wave-Equilibrium Contraction}
+\textbf{Step 1 --- Transverse Standing-Wave Arm ($\perp \mathbf{v}$).} Let a standing-wave clock bounce a massless wave pulse perpendicularly to $\mathbf{v}$ across proper mirror separation $\ell_0$, corresponding to transverse coordinate separation $\Delta y = C\,\ell_0$. During half a round-trip coordinate interval $\Delta t_\perp / 2$, the clock translates horizontally by $v\,\Delta t_\perp / 2$ while the wave travels diagonally at coordinate speed $c_{\mathrm{loc}} = C^2 c_0$:
+\begin{equation}
+  \left(c_{\mathrm{loc}}\,\frac{\Delta t_\perp}{2}\right)^2 \;=\; \left(v\,\frac{\Delta t_\perp}{2}\right)^2 + (C\,\ell_0)^2.
+\end{equation}
+Solving for the coordinate round-trip period $\Delta t_\perp$ and dividing by the proper flat-space rest period $\Delta\tau_0 \equiv 2\ell_0 / c_0$ gives
+\begin{equation}
+  \Delta t_\perp \;=\; \frac{2 C\,\ell_0}{\sqrt{C^4 c_0^2 - v^2}}
+  \;=\; \frac{2\ell_0 / c_0}{C\sqrt{1 - \dfrac{v^2}{C^4 c_0^2}}}
+  \;=\; \frac{\Delta\tau_0}{C(\mathbf{x})\sqrt{1 - \dfrac{v^2}{C(\mathbf{x})^4 c_0^2}}}.
+  \label{ch01:eq_clock_transverse}
+\end{equation}
+
+\textbf{Step 2 --- Longitudinal Standing-Wave Arm ($\parallel \mathbf{v}$) and Equilibrium Wave Contraction.} Now orient an identical standing-wave arm parallel to $\mathbf{v}$ with moving coordinate length $\Delta x_\parallel$. Because the wave travels at coordinate speed $c_{\mathrm{loc}} - v$ on the forward leg and $c_{\mathrm{loc}} + v$ on the return leg, the total coordinate round-trip period is
+\begin{equation}
+  \Delta t_\parallel \;=\; \frac{\Delta x_\parallel}{c_{\mathrm{loc}} - v} + \frac{\Delta x_\parallel}{c_{\mathrm{loc}} + v}
+  \;=\; \frac{2\,\Delta x_\parallel\,c_{\mathrm{loc}}}{c_{\mathrm{loc}}^2 - v^2}
+  \;=\; \frac{2\,\Delta x_\parallel}{C^2 c_0\left(1 - \dfrac{v^2}{C^4 c_0^2}\right)}.
+  \label{ch01:eq_clock_long}
+\end{equation}
+Why does $\Delta t_\parallel$ equal $\Delta t_\perp$ identically? Because the physical walls of the cavity---or the equilibrium flux ring of a closed Beltrami/Hopfion vortex soliton---are themselves bound by propagating electromagnetic, electroweak, and color wave cochains obeying the identical hyperbolic wave operator $(\partial_t^2 / c_{\mathrm{loc}}^2 - \nabla^2)\alpha = 0$! Transforming the static equilibrium solution $\alpha_{\mathrm{eq}}(x', y', z')$ of a moving wave-bound soliton via the convective derivative $\partial_t = -v\,\partial_x$ converts the wave equation into
+\begin{equation}
+  \left[\left(1 - \frac{v^2}{c_{\mathrm{loc}}^2}\right)\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}\right]\alpha_{\mathrm{moving}} \;=\; 0,
+\end{equation}
+whose exact stationary solution is $\alpha_{\mathrm{moving}}(x - vt, y, z) = \alpha_{\mathrm{eq}}\bigl(\gamma_{\mathrm{loc}}(x - vt),\, y,\, z\bigr)$ with local Lorentz factor $\gamma_{\mathrm{loc}} \equiv (1 - v^2 / c_{\mathrm{loc}}^2)^{-1/2}$! Every wave-bound rod and closed vortex therefore contracts dynamically along its velocity vector to coordinate length
+\begin{equation}
+  \Delta x_\parallel \;=\; C(\mathbf{x})\,\ell_0\,\sqrt{1 - \frac{v^2}{C(\mathbf{x})^4 c_0^2}},
+  \label{ch01:eq_wave_contraction}
+\end{equation}
+which substitutes into Eq.~\eqref{ch01:eq_clock_long} to yield $\Delta t_\parallel \equiv \Delta t_\perp$ identically!
+
+\textbf{Step 3 --- Universal Proper-Time Tick Rate.} Taking the reciprocal $\dd\tau/\dd t = \Delta\tau_0 / \Delta t_\perp = \Delta\tau_0 / \Delta t_\parallel$ recovers the universal relativistic proper-time line element of the optical metric~\eqref{ch01:eq_optical_metric}:
+\begin{equation}
+  \frac{\omega(\mathbf{x}, v)}{\omega_C}
+  \;=\; \frac{\dd\tau}{\dd t}
+  \;=\; C(\mathbf{x})\sqrt{1 - \frac{v^2}{C(\mathbf{x})^4 c_0^2}}
+  \;=\; \frac{1}{c_0}\sqrt{-g_{\mu\nu}(\mathbf{x})\,\dot{x}^\mu \dot{x}^\nu}.
+  \label{ch01:eq_universal_clock_rate}
+\end{equation}
+In the weak gravitational field $C(\mathbf{x}) \simeq 1 + \Phi(\mathbf{x})/c_0^2$ ($|\Phi|/c_0^2 \ll 1$) while retaining full special-relativistic velocity dependence $v < c_0$, Eq.~\eqref{ch01:eq_universal_clock_rate} expands to
+\begin{equation}
+  \frac{\omega(\mathbf{x}, v)}{\omega_C}
+  \;=\; \left(1 + \frac{\Phi(\mathbf{x})}{c_0^2}\right)\sqrt{1 - \frac{v^2}{c_0^2}} + \mathcal{O}\!\left(\frac{\Phi v^2}{c_0^4}, \frac{\Phi^2}{c_0^4}\right)
+  \;=\; \left(1 + \frac{\Phi(\mathbf{x})}{c_0^2}\right)\frac{m_0 c_0^2}{E}.
+  \label{ch01:eq_weak_clock_rate}
+\end{equation}
+\end{workedderivation}
+
+This derivation crystallizes \textbf{Cartan--Maxwell--Minkowski Wave-Clock Universality}: because \emph{every} fundamental gauge and matter wave cochain on $(K, K^*)$ shares the single vacuum wave capacity $C(\mathbf{x})$ (and, at the covariant four-dimensional level, the single $\mathrm{Spin}(3,1)$ coframe $e^a{}_\mu(x)$), the internal Compton frequency $\omega_C = m_0 c_0^2/\hbar$ cancels identically from the fractional clock-rate ratio~\eqref{ch01:eq_universal_clock_rate}. Direct numerical verification across four radically different physical species ($e^-$, $p$, $^{28}\mathrm{Si}$, and $^{133}\mathrm{Cs}$) confirms fractional universality to floating-point machine epsilon ($\MfClockSpread$). Massless wave packets propagating along the null cone $v = c_{\mathrm{loc}} = C^2 c_0$ satisfy $\dd\tau/\dd t \equiv 0$ identically, accumulating zero proper phase and carrying no internal rest clock.
+
+As an interpretive quantum-information benchmark, the Margolus--Levitin quantum speed limit~\cite{MargolusLevitin1998} bounds the minimum orthogonalization interval of a non-stationary wave superposition of mean excitation energy $E$ by $\tau_{\mathrm{ML}} = \pi\hbar/(2E)$. Evaluated at the rest-energy scale $E_0 = m_0 c_0^2$, this sets the characteristic Compton timescale $\tau_{\mathrm{ML},e} = \MfTauMLElec\,\mathrm{s}$ for an electron ($\omega_{C,e}/(2\pi) = \StOneElecComptonHz\,\mathrm{Hz}$) and $\tau_{\mathrm{ML},\mathrm{Cs}} = \StOneCsMLTick\,\mathrm{s}$ for a $^{133}\mathrm{Cs}$ atom ($\omega_{C,\mathrm{Cs}}/(2\pi) = \StOneCsComptonHz\,\mathrm{Hz}$, mass ratio $m_{\mathrm{Cs}}/m_e = \StOneCsElecRatio$). While an isolated stationary mass eigenstate accumulates only an unobservable global phase rather than ticking into orthogonal states, cold-atom interferometry~\cite{Lan2013} has directly locked an optical frequency comb to the $^{133}\mathrm{Cs}$ Compton frequency.
+
+Furthermore, Eq.~\eqref{ch01:eq_weak_clock_rate} passes every precision accelerator and orbital relativistic clock benchmark without adjustment (Table~\ref{ch01:tab_clock_benchmarks}):
+\begin{itemize}[leftmargin=1.6em,itemsep=3pt]
+  \item \textbf{CERN Muon Storage Ring ($\mu^+$ direct dilation test)~\cite{Bailey1977}:} Ultrarelativistic positive muons orbiting at Lorentz factor $\gamma = \StOneCernGamma$ under centripetal accelerations $\sim 10^{18}\,g$ exhibit an internal weak-decay clock dilated to $\tau_{\mu,\mathrm{pred}} = \gamma\tau_0 = \StOneCernMuPred\,\mu\mathrm{s}$ (independently verified as $\MfMuonPred\,\mu\mathrm{s}$), matching the direct $\mu^+$ measurement $\StOneCernMuPlusObs \pm \StOneCernMuPlusErr\,\mu\mathrm{s}$ at pull $\StOneCernMuPlusPull\sigma$.
+  \item \textbf{Global Positioning System (GPS) orbital clocks ($h = \StOneGpsAltKm\,\mathrm{km}$):} For a circular orbit of radius $r = R_E + h$ around Earth ($v^2 = G_{\mathrm{ind}} M_E / r$), the fractional clock shift relative to a stationary clock on the rotating Earth geoid is
+  \begin{equation}
+    \frac{\Delta\tau}{\tau} \;\simeq\; \frac{G_{\mathrm{ind}} M_E}{c_0^2}\left(\frac{1}{R_E} - \frac{3}{2r}\right) + \frac{v_{\mathrm{rot}}^2}{2 c_0^2},
+    \label{ch01:eq_orbit_clock}
+  \end{equation}
+  combining gravitational capacity blueshift ($+45.7\,\mu\mathrm{s/day}$) and kinematic standing-wave dilation ($-7.2\,\mu\mathrm{s/day}$). Both effects cancel identically at the universal crossover altitude $h_{\mathrm{eq}} = R_E/2 \approx 3{,}185\,\mathrm{km}$. At GPS altitude ($h > R_E/2$), Eq.~\eqref{ch01:eq_orbit_clock} yields a net advance of $\StOneGpsMean\,\mu\mathrm{s/day}$ (mean spherical $R_E$) and $\StOneGpsGeoid\,\mu\mathrm{s/day}$ (WGS-84 rotating geoid).
+  \item \textbf{International Space Station (ISS, $h = \StOneIssAltKm\,\mathrm{km}$):} Since $h \ll R_E/2$, kinematic dilation dominates over gravitational capacity blueshift, producing a net proper-time lag of $\StOneIssLagMsYr\,\mathrm{ms/yr}$ relative to Earth's surface geoid.
+\end{itemize}
+
+\begin{table}[!htbp]
+\centering
+\caption[Precision wave-clock metrology benchmarks (non-discriminating GR+SR consistency checks)]{Quantitative audit of the UWVD~v2.1 internal standing-wave clock rate $\dd\tau/\dd t = C(\mathbf{x})\sqrt{1 - v^2/(C^4 c_0^2)}$ across quantum, particle-accelerator, and orbital metrology. All entries constitute non-discriminating consistency checks confirming zero conflict with Special and General Relativity.}
+\label{ch01:tab_clock_benchmarks}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{4.3cm}p{5.2cm}@{}}
+\toprule
+Physical System / Clock Test & UWVD Computed Value & Empirical / Theoretical Reference & Assessment \\
+\midrule
+Page--Wootters ($\StOnePWClockDim \times \StOnePWSysDim$) & $\|\hat{H}_{\mathrm{tot}}|\Psi\rangle\rangle\| = \StOnePWRes$ & Unitary Schr\"odinger err.\ $\StOnePWSchrErr$ & Exact relational clock \\
+Species universality ($e^-, p, {}^{28}\mathrm{Si}, {}^{133}\mathrm{Cs}$) & Spread $\MfClockSpread$ ($\eta \equiv 0$) & MICROSCOPE $|\eta| \lesssim 10^{-15}$~\cite{Touboul2022} & Exact single-frame lock \\
+$^{133}\mathrm{Cs}$ Compton frequency & $\StOneCsComptonHz\,\mathrm{Hz}$ & Optical-comb matter-wave lock~\cite{Lan2013} & Interpretive Compton scale \\
+CERN $\mu^+$ ring ($\gamma = \StOneCernGamma$) & $\StOneCernMuPred\,\mu\mathrm{s}$ & Obs.\ $\StOneCernMuPlusObs \pm \StOneCernMuPlusErr\,\mu\mathrm{s}$ ($\StOneCernMuPlusPull\sigma$)~\cite{Bailey1977} & Non-discriminating check \\
+GPS satellites ($h = \StOneGpsAltKm\,\mathrm{km}$) & $\StOneGpsMean$ / $\StOneGpsGeoid\,\mu\mathrm{s/day}$ & Mean $R_E$ / WGS-84 geoid & Non-discriminating check \\
+ISS LEO ($h = \StOneIssAltKm\,\mathrm{km}$) & $\StOneIssLagMsYr\,\mathrm{ms/yr}$ & Kinematic lag $>$ blueshift ($h < R_E/2$) & Non-discriminating check \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Unified \texorpdfstring{$5\times 5$}{5 x 5} Cartan Coframe Connection, Weinberg--Witten Evasion, and Chiral CPT Bounds}
+\label{ch01:subsec_cartan_cpt}
+
+To promote the static optical metric~\eqref{ch01:eq_optical_metric} to arbitrary time-dependent, rotating, and strong-field curved backgrounds while keeping gravitation unified with internal gauge cochains ($U(1)_Y \times SU(2)_L \times SU(3)_c$), the infrared continuum limit of the Voronoi--Delaunay substrate is encoded by a dynamical $\mathrm{Spin}(3,1)$ coframe tetrad $e^a{}_\mu(x)$ ($g_{\mu\nu} = \eta_{ab} e^a{}_\mu e^b{}_\nu$, $e = \det(e^a{}_\mu) = \sqrt{-g}$) and spin connection $\omega^a{}_{b\mu}(x)$. As demonstrated by MacDowell and Mansouri~\cite{MacDowellMansouri1977}, Stelle and West~\cite{StelleWest1980}, and Wise~\cite{Wise2010}, both geometric 1-forms combine seamlessly into a single $5\times 5$ Cartan connection 1-form parameterized by the derived benchmark coherence-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$) and discrete branch switch $\sigma \in \{0, +1\}$:
+\begin{equation}
+  \mathbf{A}_\mu^{\mathrm{grav}}
+  \;=\; \begin{pmatrix}
+    \omega^a{}_{b\mu} & r_0^{-1} e^a{}_\mu \\
+    -\sigma\,r_0^{-1} e_{b\mu} & 0
+  \end{pmatrix},
+  \qquad
+  \mathbf{F}_{\mu\nu}^{\mathrm{grav}}
+  \;=\; \begin{pmatrix}
+    R^a{}_{b\mu\nu}(\omega) - \dfrac{\sigma}{r_0^2}\bigl(e^a{}_\mu e_{b\nu} - e^a{}_\nu e_{b\mu}\bigr) & r_0^{-1} T^a{}_{\mu\nu} \\[8pt]
+    -\sigma\,r_0^{-1} T_{b\mu\nu} & 0
+  \end{pmatrix},
+  \label{ch01:eq_cartan_5x5}
+\end{equation}
+where $R^a{}_{b\mu\nu}(\omega)$ is the Lorentz curvature 2-form and $T^a{}_{\mu\nu} \equiv \partial_\mu e^a{}_\nu - \partial_\nu e^a{}_\mu + \omega^a{}_{b\mu} e^b{}_\nu - \omega^a{}_{b\nu} e^b{}_\mu$ is the Cartan torsion 2-form. Setting $\sigma = 0$ selects the \textbf{canonical Poincar\'e branch} ($\mathfrak{iso}(3,1)$) adopted throughout UWVD~v2.1---preserving exact local $SO(3,1)$ invariance while inducing the Einstein--Hilbert action radiatively at one loop from standing-wave fluctuations at $G_{\mathrm{bare}}^{-1} \equiv 0$ (Chapter~\ref{ch02:covariant_4d_isotropy_gravity})---whereas $\sigma = +1$ yields the classical MacDowell--Mansouri de~Sitter contraction $\epsilon_{abcd}\epsilon^{\mu\nu\rho\sigma} F^{ab}{}_{\mu\nu} F^{cd}{}_{\rho\sigma} = \mathcal{G}_{\mathrm{GB}} - \frac{16}{r_0^2} e R(\omega) + \frac{96}{r_0^4} e$.
+
+Notice two decisive structural payoffs of this dynamical $\mathrm{Spin}(3,1)$ coframe architecture:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Evasion of the Weinberg--Witten theorem:} The Weinberg--Witten theorem~\cite{WeinbergWitten1980} forbids any Lorentz-covariant quantum field theory defined on a fixed flat Minkowski background with a Lorentz-covariant, gauge-invariant, conserved stress-energy tensor $T^{\mu\nu}$ from containing an interacting massless helicity-$|2|$ excitation (posing a sharp structural obstruction for flat-space compact $U(1)^4$ gauge-gravity proposals~\cite{PartanenTulkki2025}). In UWVD~v2.1, nonlinear unimodular diffeomorphism invariance $\mathrm{SDiff}(\mathcal{M})$ acting on the dynamical coframe $e^a{}_\mu$ forbids any locally gauge-invariant gravitational stress-energy tensor, evading the Weinberg--Witten no-go hypothesis completely.
+  \item \textbf{Exact compatibility of unidirectional relational phase progression with CPT and Lorentz invariance:} Because the emergent global phase clock $\Theta(x)$ advances monotonically along the future-directed foliation, its gradient defines a timelike 1-form $\partial_\mu\Theta$ and unit normal $u_\mu = \partial_\mu\Theta / \sqrt{-g^{\alpha\beta}\partial_\alpha\Theta\partial_\beta\Theta}$. Could coupling gauge or fermion chirality directly to $u_\mu$ generate Standard Model $V-A$ handedness? Exact covariant analysis yields a decisive negative answer summarized in Theorem~\ref{ch01:thm_cpt_bounds}.
+\end{enumerate}
+
+\begin{theorem}[Chiral Phase-Gradient Gauge Invariance and CPT/Lorentz Exclusion Bounds]
+\label{ch01:thm_cpt_bounds}
+Consider an Abelian 1-form gauge wave $A_\mu$ (massless $M = 0$, or Stueckelberg-massive $M > 0$) coupled to the emergent phase gradient $\partial_\mu\Theta$ via the Chern--Simons / Carroll--Field--Jackiw (CFJ) operator~\cite{CarrollFieldJackiw1990}:
+\begin{equation}
+  \mathcal{L}_{\Theta\text{-}\mathrm{CS}}
+  \;=\; \frac{\tilde{\kappa}}{2}\,\varepsilon^{\mu\nu\rho\sigma}(\partial_\mu\Theta)\,A_\nu\partial_\rho A_\sigma
+  \;=\; -\frac{\tilde{\kappa}}{8}\,\Theta\,\varepsilon^{\mu\nu\rho\sigma} F_{\mu\nu} F_{\rho\sigma}
+        + \partial_\mu\!\left(\frac{\tilde{\kappa}}{2}\,\Theta\,\varepsilon^{\mu\nu\rho\sigma} A_\nu\partial_\rho A_\sigma\right).
+  \label{ch01:eq_cfj_op}
+\end{equation}
+Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item Under $A_\nu \mapsto A_\nu + \partial_\nu\alpha$, the variation of~\eqref{ch01:eq_cfj_op} is an exact four-divergence in arbitrary curved spacetime because $\partial_{[\nu}\partial_{\mu]}\Theta \equiv 0$, whereas replacing $\partial_\mu\Theta$ by the normalized unit vector $u_\mu = \partial_\mu\Theta/N$ breaks $U(1)$ gauge invariance whenever the lapse $N$ varies ($\partial_{[\nu} u_{\mu]} \neq 0$).
+  \item In the homogeneous foliation rest frame ($\kappa \equiv \tilde{\kappa}\dot{\Theta}$), Eq.~\eqref{ch01:eq_cfj_op} generates isotropic birefringence $\omega_\pm^2(k) = k^2 + M^2 \mp \kappa k$ (with an infrared tachyonic band $0 < k < |\kappa|$ for $M = 0$). Among dimension-five temporal couplings, the real-vector operator $\varepsilon^{ijk}\dot{A}_i\partial_j A_k$ is an exact four-divergence with identically zero equations of motion, while the complex charged-boson operator $\ii\kappa_5[\dot{\mathbf{W}}^\dagger\cdot(\nabla\times\mathbf{W}) - \mathrm{h.c.}]$ breaks Lorentz invariance with superluminal ultraviolet group speed $v_g/c_0 = \kappa_5 + \sqrt{1+\kappa_5^2}$ ($\FtComplexWVg c_0$ at $\kappa_5 = 1$).
+  \item Any $u_\mu$-coupled chiral operator of electroweak strength ($\kappa \sim M_W = 80.37\,\mathrm{GeV}$) is empirically excluded by $4$ to $44$ orders of magnitude (Table~\ref{ch01:tab_cpt_bounds}). Consequently, Standard Model $V-A$ chirality in UWVD~v2.1 remains strictly Lorentz- and CPT-invariant, arising from the self-dual chiral decomposition $\mathrm{Spin}(3,1) \cong SL(2,\mathbb{C})_L \times SL(2,\mathbb{C})_R$---manifest classically in the Lorentz-invariant Riemann--Silberstein helical wave equations $\partial_t\mathbf{F}_\pm = \mp \ii c_0 \nabla\times\mathbf{F}_\pm$ ($\mathbf{F}_\pm = \mathbf{E} \pm \ii\mathbf{B}$), where left- and right-handed helical waves propagate at $c_0$ without breaking boost invariance.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[!htbp]
+\centering
+\caption[Experimental CPT and Lorentz-invariance bounds on foliation-coupled chiral operators]{Confrontation of $u_\mu$-coupled CPT- and Lorentz-violating chiral wave operators against cosmological, collider, and atomic-clock limits~\cite{CarrollFieldJackiw1990,KosteleckyRussell2011,Altschul2013,Noordmans2013} at electroweak strength ($\kappa \sim M_W = 80.37\,\mathrm{GeV}$).}
+\label{ch01:tab_cpt_bounds}
+\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{3.4cm}X@{}}
+\toprule
+Chiral Operator Channel & Empirical Probe & Hard Upper Bound & Exclusion at $\kappa \sim M_W$ \\
+\midrule
+EM CFJ $k_{AF}^0 u_\mu\varepsilon^{\mu\nu\rho\sigma}A_\nu\partial_\rho A_\sigma$ & CMB / radio birefringence & $|k_{AF}^0| \le 10^{-42}\,\mathrm{GeV}$ & $\FtExclEmCFJ\times$ \\
+Weak $W$ CFJ $k_{AF}^{(W)}u_\mu\varepsilon^{\mu\nu\rho\sigma}W_\nu^\dagger\partial_\rho W_\sigma$ & $W$ decays~\cite{Altschul2013} / $\beta$ decays~\cite{Noordmans2013} & $\le 10^{-2}\,\mathrm{GeV}$ ($\sim 10^{-6}$ ind.) & $\FtExclWCFJ\times$ ($\sim 10^8\times$) \\
+Electron axial $b_0^e u_\mu\bar{\psi}_e\gamma^\mu\gamma_5\psi_e$ & Torsion pendulum + CMB boost~\cite{KosteleckyRussell2011} & $|b_0^e| \le 8.1\times 10^{-29}\,\mathrm{GeV}$ & $\FtExclElecAxial\times$ \\
+Muon axial $b_0^\mu u_\mu\bar{\psi}_\mu\gamma^\mu\gamma_5\psi_\mu$ & Muonium / $g-2$ sidereal~\cite{KosteleckyRussell2011} & $|b_0^\mu| \le 8.1\times 10^{-21}\,\mathrm{GeV}$ & $\FtExclMuonAxial\times$ \\
+Neutron axial $b_0^n u_\mu\bar{\psi}_n\gamma^\mu\gamma_5\psi_n$ & $^3\mathrm{He}/^{129}\mathrm{Xe}$ comagnetometer~\cite{KosteleckyRussell2011} & $|b_0^n| \le 8.1\times 10^{-31}\,\mathrm{GeV}$ & $\FtExclNeutAxial\times$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Theorem~\ref{ch01:thm_cpt_bounds} illuminates how a unidirectional relational time arrow coexists cleanly with exact local Lorentz invariance: topologically, monotonic progression of $\Theta(x)$ selects the future light cone and fixes the sign of $\varepsilon_{\mu\nu\rho\sigma}$ (which is strictly $SO^+(3,1)$ invariant); dynamically, the cosmic phase clock ticks at $\hbar H_0 = \FtHbarHzero\,\mathrm{GeV}$, so an $\mathcal{O}(10^{-2})$ gauge-invariant coupling~\eqref{ch01:eq_cfj_op} leaves all terrestrial tests untouched by $> 40$ orders of magnitude while accumulating an isotropic cosmic microwave background polarization rotation $\beta_{\mathrm{CMB}} \simeq 0.34^\circ$ ($k_{AF}^0 = \FtCmbBirefKaf\,\mathrm{GeV} = \FtCmbBirefRatio\,\hbar H_0$), squarely inside current Planck/WMAP birefringence hints~\cite{MinamiKomatsu2020,EskiltKomatsu2022}.
+
+% ==============================================================================
+\section{Quantum Galileo Weak Equivalence Principle: WKB Refraction, Classical Soldering, and One-Loop Ward Cancellation}
+\label{ch01:sec_quantum_galileo_wep}
+
+In a pure wave--vortex ontology where massive particles are closed topological vortices vibrating inside a shared vacuum wave-capacity field $C(\mathbf{x})$, Galileo's universality of free fall---the Weak Equivalence Principle (WEP)---is no longer an empirical mystery added on top of Newtonian force laws. It becomes a deductive theorem of wave optics, coframe soldering, and quantum gauge covariance, testable across $59$ orders of magnitude from planetary laser ranging and drag-free orbital cylinders down to split clouds of ultracold rubidium atoms and Einstein--Cartan axial spin-torsion.
+
+\subsection{Universal Energy--Phase Coupling and WKB Wave-Packet Free Fall}
+\label{ch01:subsec_wkb_freefall}
+
+Because every localized form of energy in UWVD~v2.1---whether closed-vortex fermion rest mass, confined electromagnetic cavity radiation, thermal lattice phonons, or non-perturbative $SU(3)_c$ gluon binding energy---is carried by discrete $p$-form wave cochains soldered exclusively to the single optical/coframe geometry $e^a{}_\mu$ (Axiom~\ref{ch01:ax_clocks_qgem}), gravitation couples universally to the total internal phase oscillation frequency $\omega = E/\hbar$:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Confined electromagnetic standing waves:} A $1\,\mathrm{J}$ optical cavity generates an identical inertial and gravitational mass $M_{\mathrm{eff}} = E/c_0^2 = \EgPhotonMEff\,\mathrm{kg}$.
+  \item \textbf{Thermal lattice vibrations:} Heating $1\,\mathrm{kg}$ of crystalline $^{28}\mathrm{Si}$ by $\Delta T = 300\,\mathrm{K}$ increases both inertial and gravitational mass fractionally by $\Delta M/M = \EgSiThermalFrac$.
+  \item \textbf{Chromodynamic closed-vortex binding energy:} In $^4\mathrm{He}$, the strong nuclear binding mass defect $B = \EgHeBindingMeV\,\mathrm{MeV}$ ($\EgHeDefectPct\%$ of total nuclear mass) reduces inertial and gravitational weight in lockstep because color center-vortex fields solder exclusively to the same coframe $e^a{}_\mu$.
+\end{itemize}
+
+To derive classical free fall directly from quantum wave propagation in the optical capacity metric~\eqref{ch01:eq_optical_metric}, consider a localized massive wave packet $\psi(\mathbf{x}, t)$ of rest mass $m_0$ obeying the curved-space Klein--Gordon equation $(\Box_g - m_0^2 c_0^2 / \hbar^2)\psi = 0$ in the static weak-field metric $\dd s^2 = -C(\mathbf{x})^2 c_0^2 \dd t^2 + C(\mathbf{x})^{-2}\dd\mathbf{x}^2$ with $C(\mathbf{x})^2 = 1 + 2\Phi(\mathbf{x})/c_0^2$.
+
+\begin{workedderivation}{WKB Wave-Packet Refraction and Exact Mass/$\hbar$ Cancellation in Free Fall}
+Substitute the eikonal ansatz $\psi(\mathbf{x}, t) = \mathcal{A}(\mathbf{x}, t)\exp[\ii\Phi_{\mathrm{WKB}}(\mathbf{x}, t)/\hbar]$ into $(\Box_g - m_0^2 c_0^2 / \hbar^2)\psi = 0$. At leading short-wavelength order $\mathcal{O}(\hbar^{-2})$, the wave equation collapses to the relativistic optical Hamilton--Jacobi equation:
+\begin{equation}
+  -\frac{1}{C(\mathbf{x})^2 c_0^2}\left(\frac{\partial\Phi_{\mathrm{WKB}}}{\partial t}\right)^2
+  + C(\mathbf{x})^2\bigl(\nabla\Phi_{\mathrm{WKB}}\bigr)^2 + m_0^2 c_0^2 \;=\; 0.
+  \label{ch01:eq_wkb_hj_rel}
+\end{equation}
+Factoring out the fast internal Compton rest-frequency carrier via $\Phi_{\mathrm{WKB}}(\mathbf{x}, t) = -m_0 c_0^2 t + S_{\mathrm{NR}}(\mathbf{x}, t)$ and expanding $C^{-2} \simeq 1 - 2\Phi/c_0^2$ and $C^2 \simeq 1 + 2\Phi/c_0^2$ in the non-relativistic regime $|\partial_t S_{\mathrm{NR}}| \ll m_0 c_0^2$, $|\nabla S_{\mathrm{NR}}| \ll m_0 c_0$, $|\Phi|/c_0^2 \ll 1$ gives
+\begin{equation}
+  -\left(1 - \frac{2\Phi(\mathbf{x})}{c_0^2}\right)\!\left(-m_0 c_0 + \frac{\partial_t S_{\mathrm{NR}}}{c_0}\right)^2
+  + \bigl(\nabla S_{\mathrm{NR}}\bigr)^2 + m_0^2 c_0^2 \;=\; 0.
+\end{equation}
+The leading $\mp m_0^2 c_0^2$ terms cancel identically, leaving the exact non-relativistic Hamilton--Jacobi equation
+\begin{equation}
+  \frac{\partial S_{\mathrm{NR}}}{\partial t} + \frac{(\nabla S_{\mathrm{NR}})^2}{2 m_0} + m_0\Phi(\mathbf{x}) \;=\; 0,
+  \label{ch01:eq_wkb_hj_nr}
+\end{equation}
+whose local dispersion relation is $\omega(\mathbf{x}, \mathbf{k}) = \frac{m_0 c_0^2}{\hbar}(1 + \Phi(\mathbf{x})/c_0^2) + \frac{\hbar |\mathbf{k}|^2}{2 m_0}$. The group velocity of the wave packet is $\mathbf{v}_g = \nabla_{\mathbf{k}}\omega = \nabla S_{\mathrm{NR}} / m_0$. Taking the convective time derivative along the ray and applying the curl-free identity $(\mathbf{v}_g\cdot\nabla)\mathbf{v}_g = \nabla(\frac{1}{2}|\mathbf{v}_g|^2)$ gives
+\begin{equation}
+  \frac{\dd\mathbf{v}_g}{\dd t}
+  \;=\; \frac{\partial\mathbf{v}_g}{\partial t} + (\mathbf{v}_g\cdot\nabla)\mathbf{v}_g
+  \;=\; \frac{1}{m_0}\nabla\!\left(\frac{\partial S_{\mathrm{NR}}}{\partial t} + \frac{(\nabla S_{\mathrm{NR}})^2}{2 m_0}\right)
+  \;=\; \frac{1}{m_0}\nabla\bigl(-m_0\Phi(\mathbf{x})\bigr)
+  \;=\; -\nabla\Phi(\mathbf{x}).
+  \label{ch01:eq_wkb_galileo}
+\end{equation}
+Both the vortex rest mass $m_0$ and Planck's constant $\hbar$ cancel identically: a single neutron, a $^{87}\mathrm{Rb}$ atom, and a $1\,\mathrm{kg}$ macroscopic sphere follow the identical refractive trajectory. Direct numerical ray integration across the mass ratio $1\,\mathrm{kg}/m_n = \EgMassRatio$ ($\FlMassRatio$ decades) verifies identical free-fall trajectories to $\le \EgWkbFFErr\,\mathrm{m}$ and preserves Earth's Keplerian orbit to fractional accuracy $\EgKeplerRelErr$.
+\end{workedderivation}
+
+\subsection{Classical Single-Frame Monopole WEP and Damour--Donoghue Composition Audit}
+\label{ch01:subsec_classical_wep}
+
+Extending Eq.~\eqref{ch01:eq_wkb_galileo} to arbitrary relativistic, composite, strongly bound bodies requires proving that internal Coulomb, electroweak, and color binding energies do not spoil geodesic free fall. Because Axiom~\ref{ch01:ax_clocks_qgem} solders all Standard Model wave cochains to the \emph{single} coframe metric $g_{\mu\nu} = \eta_{ab} e^a{}_\mu e^b{}_\nu$ with identically zero non-universal dilaton couplings ($d_e \equiv d_g \equiv d_{\hat{m}} \equiv 0$), the classical monopole Weak Equivalence Principle holds as an exact theorem.
+
+\begin{theorem}[Classical Single-Frame Monopole Weak Equivalence Principle]
+\label{ch01:thm_classical_wep}
+Under Axiom~\ref{ch01:ax_clocks_qgem} ($d_e \equiv d_g \equiv d_{\hat{m}} \equiv 0$), the matter wave action $S_{\mathrm{matter}}[g, \Psi_m]$ is invariant under full spacetime diffeomorphisms $\mathrm{Diff}(\mathcal{M})$ (even though the gravitational measure obeys unimodular $\mathrm{SDiff}(\mathcal{M})$), enforcing exact covariant stress-energy conservation $\nabla_\mu T^{\mu\nu}_{\mathrm{matter}} = 0$ regardless of internal composition. Applying Dixon's covariant multipole skeletonization~\cite{Dixon1970} around the center-of-mass worldline $z^\mu(\tau)$ yields the Mathisson--Papapetrou--Dixon (MPD) equations
+\begin{equation}
+  \frac{D p^\mu}{\dd\tau} \;=\; -\frac{1}{2}\,R^\mu{}_{\nu\rho\sigma}\,u^\nu S^{\rho\sigma} + \mathcal{O}(\text{quadrupole}),
+  \qquad
+  \frac{D S^{\mu\nu}}{\dd\tau} \;=\; p^\mu u^\nu - p^\nu u^\mu + \mathcal{O}(\text{quadrupole}).
+  \label{ch01:eq_mpd_eom}
+\end{equation}
+At monopole order ($S^{\rho\sigma} = 0$, negligible tidal quadrupole), $p^\mu = m u^\mu$ implies $\dd m/\dd\tau = 0$ and universal geodesic motion $u^\nu\nabla_\nu u^\mu = 0$, enforcing an identically vanishing classical E\"otv\"os parameter for every pair of species $(A, B)$:
+\begin{equation}
+  \eta_{\mathrm{mono}}(A, B) \;\equiv\; 2\,\frac{|\mathbf{a}_A - \mathbf{a}_B|}{|\mathbf{a}_A + \mathbf{a}_B|} \;\equiv\; 0.
+  \label{ch01:eq_eta_mono}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For any compactly supported infinitesimal diffeomorphism $x^\mu \mapsto x^\mu + \xi^\mu(x)$, $\delta_\xi g_{\mu\nu} = \nabla_\mu\xi_\nu + \nabla_\nu\xi_\mu$. On-shell ($\delta S_{\mathrm{matter}}/\delta\Psi_m = 0$), diffeomorphism invariance gives $0 = \delta_\xi S_{\mathrm{matter}} = \frac{1}{2}\int \dd^4 x\sqrt{-g}\,T^{\mu\nu}_{\mathrm{matter}}(\nabla_\mu\xi_\nu + \nabla_\nu\xi_\mu) = -\int \dd^4 x\sqrt{-g}\,\xi_\nu\nabla_\mu T^{\mu\nu}_{\mathrm{matter}} \implies \nabla_\mu T^{\mu\nu}_{\mathrm{matter}} = 0$. Integrating this conservation law across a narrow worldtube enclosing $z^\mu(\tau)$ yields Eq.~\eqref{ch01:eq_mpd_eom}~\cite{Dixon1970}. Setting $S^{\rho\sigma} = 0$ and dropping finite-size tidal moments yields $D(m u^\mu)/\dd\tau = 0$; contracting with $u_\mu$ (using $u_\mu u^\mu = -c_0^2 \implies u_\mu D u^\mu/\dd\tau = 0$) gives $\dd m/\dd\tau = 0$ and hence $u^\nu\nabla_\nu u^\mu = 0$ independently of nuclear or atomic composition, establishing Eq.~\eqref{ch01:eq_eta_mono}.
+\end{proof}
+
+To quantify the composition leverage of precision free-fall experiments, Damour and Donoghue~\cite{Damour2010} decomposed each atom's rest mass into fractional electrostatic Coulomb energy $Q_e(Z, A) \equiv \partial\ln m_A / \partial\ln\alpha_{\mathrm{em}} \approx 7.7\times 10^{-4}\,Z(Z-1)/A^{4/3}$, light-quark mass fraction $Q_{\hat{m}}$, and non-perturbative QCD gluon binding fraction $Q_{\mathrm{QCD}} = 1 - Q_{\hat{m}} - Q_e$, expressing any hypothetical dilaton violation as $\eta(A, B) \simeq \sum_I D_I[Q_I(A) - Q_I(B)]$. Table~\ref{ch01:tab_dd_charges} audits these charges across all seven species entering our experimental benchmark suite. Despite a near-factor-of-two Coulomb contrast between $^{195}\mathrm{Pt}$ ($Q_e = \qgPtQe$) and $^{48}\mathrm{Ti}$ ($Q_e = \qgTiQe$), direct low-Earth-orbit MPD integration confirms $\qgDropDiff\,\mathrm{m}$ differential drop, while current null bounds restrict any hypothetical dilaton coupling at $2\sigma$ to $|d_e| < \qgDilatonBound$ (MICROSCOPE~\cite{Touboul2022}), $|d_e| < \qgDilatonLLR$ (LLR~\cite{LLR2018}), and $|d_e| < \qgDilatonStanford$ (Stanford fountain~\cite{Asenbaum2020})---fully consistent with UWVD's exact $d_e \equiv 0$.
+
+\begin{table}[!htbp]
+\centering
+\caption[Damour--Donoghue nuclear composition charges across seven audited species]{Damour--Donoghue~\cite{Damour2010} electrostatic ($Q_e$) and chromodynamic gluon-binding ($Q_{\mathrm{QCD}} = 1 - Q_{\hat{m}} - Q_e$) mass fractions across all seven laboratory, orbital, and planetary species audited in Section~\ref{ch01:sec_quantum_galileo_wep}.}
+\label{ch01:tab_dd_charges}
+\small
+\begin{tabularx}{\linewidth}{@{}lcccX@{}}
+\toprule
+Species & Atomic $(Z, A)$ & Electrostatic $Q_e$ & Gluon Binding $Q_{\mathrm{QCD}}$ & Experimental Role \\
+\midrule
+$^{9}\mathrm{Be}$ & $(4, 9)$ & $\qgBeQe$ & $\qgBeQQCD$ & E\"ot-Wash rotating torsion balance~\cite{Schlamminger2008} \\
+Moon (silicate mean) & $(12, 24)$ & $\qgMoonQe$ & $1 - Q_{\hat{m}} - Q_e$ & Lunar Laser Ranging SEP partner~\cite{LLR2018} \\
+Earth ($\mathrm{Si}$-mean) & $(14, 28)$ & $\qgEarthQe$ & $1 - Q_{\hat{m}} - Q_e$ & Central gravitational attractor \\
+$^{48}\mathrm{Ti}$ & $(22, 48)$ & $\qgTiQe$ & $\qgTiQQCD$ & MICROSCOPE~\cite{Touboul2022} \& E\"ot-Wash~\cite{Schlamminger2008} \\
+$^{87}\mathrm{Rb}$ & $(37, 87)$ & $\qgRbSevenQe$ & $1 - Q_{\hat{m}} - Q_e$ & Stanford fountain~\cite{Asenbaum2020} \& atom chip~\cite{Amit2019,Dobkowski2026} \\
+$^{85}\mathrm{Rb}$ & $(37, 85)$ & $\qgRbFiveQe$ & $1 - Q_{\hat{m}} - Q_e$ & Stanford dual-isotope partner~\cite{Asenbaum2020} \\
+$^{195}\mathrm{Pt}$ & $(78, 195)$ & $\qgPtQe$ & $\qgPtQQCD$ & MICROSCOPE heavy test mass~\cite{Touboul2022} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{UV-Finite One-Loop Quantum WEP Identity (\texorpdfstring{$m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}} \equiv 1$}{m\_g/m\_i = 1}) and Spin--Torsion Hierarchy}
+\label{ch01:subsec_oneloop_wep}
+
+Classical coframe soldering proves $\eta_{\mathrm{mono}} \equiv 0$ at tree level, yet quantum fluctuations pose a sharper challenge: virtual collective metric fluctuations $h_{\mu\nu}$ (governed below the physical floor by the double-quartic fakeon propagator $G_{\mathrm{LW}}^{(2)}(k) = [k^2(1 + s_{\min}^2 k^4)^2]^{-1}$ of Axiom~\ref{ch01:ax_covariant_uv}, developed in full in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}) dress every closed-vortex fermion, generating a finite, \emph{species-dependent} radiative mass shift $|\delta m_{\mathrm{rad}}^{(1\mathrm{L})}/m_A| \propto \kappa^2 m_A^2 \ln(M_{\mathrm{UV}}^2 / m_A^2)$ that is $16\times$ larger for $^{195}\mathrm{Pt}$ than for $^{48}\mathrm{Ti}$. Does one-loop radiative dressing renormalize inertial mass $m_i$ and gravitational mass $m_g$ differently? Building on Brout--Englert~\cite{BroutEnglert1966} and Donoghue--Holstein--Robinett~\cite{DonoghueHolsteinRobinett1984}, we prove that both shifts are UV-finite and cancel identically in their renormalized ratio.
+
+\begin{result}[UV-Finite One-Loop Quantum Weak Equivalence Principle under $\mathrm{SDiff}(\mathcal{M})$]
+\label{ch01:res_oneloop_wep}
+Consider a Dirac fermion of bare mass $m_A$ minimally coupled to the collective induced metric fluctuation $g_{\mu\nu} = \eta_{\mu\nu} + \kappa h_{\mu\nu}$ ($\kappa^2 = 32\pi G_{\mathrm{ind}}$) regulated by the double-quartic fakeon propagator $D_{\mu\nu,\rho\sigma}(k) = \ii\mathcal{P}_{\mu\nu,\rho\sigma}\,G_{\mathrm{LW}}^{(2)}(k)$ at scale $M_{\mathrm{UV}} = \qgMuvGeV\,\mathrm{GeV}$ under $\mathrm{SDiff}(\mathcal{M})$ covariance. Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item Both radial Euclidean loop moments converge without dimensional regularization ($1/\varepsilon$ counterterms vanish identically):
+  \begin{equation}
+    I_0 \;=\; \int_0^\infty \frac{x\,\dd x}{(1 + x^2)^2} \;=\; \frac{1}{2} \;=\; \qgIZeroLoop,
+    \qquad
+    I_1 \;=\; \int_0^\infty \frac{\dd x}{(1 + x^2)^2} \;=\; \frac{\pi}{4} \;=\; \qgIOneLoop.
+    \label{ch01:eq_wep_mellin}
+  \end{equation}
+  \item The one-loop rainbow plus seagull self-energy yields a strictly finite inertial mass shift splitting into a universal UV piece and a finite species-dependent logarithm:
+  \begin{equation}
+    \frac{\delta m_i^{(1\mathrm{L})}(m_A)}{m_A}
+    \;=\; \frac{\kappa^2 M_{\mathrm{UV}}^2}{32\pi^2}\,c_{\mathrm{univ}}
+          - \frac{\kappa^2 m_A^2}{64\pi^2}\,J_{\log}\!\left(\frac{m_A}{M_{\mathrm{UV}}}\right),
+    \qquad
+    c_{\mathrm{univ}} \;=\; 2 I_1\!\left(\frac{9}{32} - 1\right) \;=\; -\frac{23\pi}{64} \;=\; \qgCUnivLoop,
+    \label{ch01:eq_dm_1loop}
+  \end{equation}
+  where $J_{\log}(r) \equiv \int_0^\infty [(x + r^2)(1 + x^2)^2]^{-1}\dd x = \ln(1/r^2) - \frac{1}{2} + \mathcal{O}(r^2\ln r)$ ($r \equiv m_A/M_{\mathrm{UV}} \ll 1$).
+  \item The $\mathrm{SDiff}(\mathcal{M})$ gravitational Ward--Takahashi identity locks zero-momentum-transfer vertex renormalization identically to external wave-function renormalization ($\delta Z_2^{\mathrm{vtx}} \equiv \delta Z_2$), forcing exact cancellation of both universal and species-dependent radiative mass shifts:
+  \begin{equation}
+    \frac{m_g^{\mathrm{ren}}(A)}{m_i^{\mathrm{ren}}(A)}
+    \;=\; Z_2\bigl(1 - \delta Z_2^{\mathrm{vtx}}\bigr)
+    \;=\; \frac{1 - \delta Z_2^{\mathrm{vtx}}}{1 - \delta Z_2} \;\equiv\; 1,
+    \qquad
+    \delta\eta_{\mathrm{WEP}}^{(1\mathrm{L})}(A) \;\equiv\; 0,
+    \label{ch01:eq_wep_ward_cancel}
+  \end{equation}
+  while the $\mathcal{O}(q^1)$ Ward expansion forces the anomalous gravitomagnetic form factor to vanish identically ($F_1(0) \equiv 1$, $F_2(0) \equiv 0$, protecting universal gyroscope precession in Table~\ref{ch01:tab_ppn_audit}).
+\end{enumerate}
+\end{result}
+
+\begin{proof}[Derivation]
+Expanding the curved-space Dirac Lagrangian $\mathcal{L}_D = e\,\bar{\psi}(\frac{\ii}{2}e_a{}^\mu\gamma^a\overleftrightarrow{D}_\mu - m_A)\psi$ in $e^a{}_\mu = \delta^a_\mu + \frac{\kappa}{2}h^a{}_\mu - \frac{\kappa^2}{8}h^a{}_\rho h^\rho{}_\mu + \dots$ produces the three-point vertex $V_{\mu\nu}(p',p) = -\frac{\ii\kappa}{8}[\gamma_\mu(p'+p)_\nu + \gamma_\nu(p'+p)_\mu - 2\eta_{\mu\nu}(\not{\!p}' + \not{\!p} - 2 m_A)]$ and the four-point contact seagull vertex $V_{\mu\nu,\rho\sigma}(p)$. Wick-rotating loop momentum $k \to k_E$ and substituting $x = s_{\min} k_E^2 = k_E^2/M_{\mathrm{UV}}^2$ yields Eq.~\eqref{ch01:eq_wep_mellin} directly ($I_1 = \int_0^{\pi/2}\cos^2\phi\,\dd\phi = \pi/4$, $I_0 = \frac{1}{2}\int_1^\infty u^{-2}\dd u = 1/2$). Evaluating on-shell Dirac contractions ($\not{\!p} = m_A$) combines the rainbow coefficient $+\frac{9}{32}$ and seagull tadpole coefficient $-1$ into Eq.~\eqref{ch01:eq_dm_1loop}, while integrating $J_{\log}(r)$ by parts with $\frac{1}{x+r^2} = \frac{\dd}{\dd x}\ln(x+r^2)$ and setting $u = x^2$ gives
+\begin{equation}
+\resizebox{0.93\linewidth}{!}{$\displaystyle J_{\log}(r) \;=\; \ln\!\left(\frac{1}{r^2}\right) + \int_0^\infty \frac{\ln u\,\dd u}{(1+u)^3} + \mathcal{O}(r^2\ln r)
+  \;=\; \ln\!\left(\frac{1}{r^2}\right) + \frac{1}{2}\bigl(\psi(1) - \psi(2)\bigr) + \mathcal{O}(r^2\ln r)
+  \;=\; \ln\!\left(\frac{1}{r^2}\right) - \frac{1}{2} + \mathcal{O}(r^2\ln r).$}
+\end{equation}
+Finally, invariance of the 1PI effective action $\Gamma[e,\psi,\bar{\psi}]$ under volume-preserving diffeomorphisms $\mathrm{SDiff}(\mathcal{M})$ yields the gravitational Ward--Takahashi identity~\cite{BroutEnglert1966,DonoghueHolsteinRobinett1984}
+\begin{equation}
+  q^\mu \Gamma_{\mu\nu}^{(1\mathrm{L})}(p + q, p)
+  \;=\; \frac{1}{2}\Bigl[(p + q)_\nu\Sigma_g^{(1\mathrm{L})}(p) - p_\nu\Sigma_g^{(1\mathrm{L})}(p + q)\Bigr] + \text{spin terms},
+  \label{ch01:eq_ward_id}
+\end{equation}
+where unimodularity removes only a pure-trace contact piece $\propto q_\nu$ that vanishes on the static Newtonian $(\mu,\nu) = (0,0)$ coupling at $q^0 = 0, \mathbf{q}\to\mathbf{0}$. Differentiating Eq.~\eqref{ch01:eq_ward_id} with respect to $q^\mu$, sandwiching between on-shell Dirac spinors $\bar{u}(p)\cdots u(p)$ in the rest frame $p^\mu = (m_A, \mathbf{0})$, and sending $q \to 0$ gives $\Gamma_{00}^{(1\mathrm{L})}(p, p)|_{\mathrm{os}} = -m_A\,\delta Z_2^{\mathrm{vtx}}\,\gamma_0$ with $\delta Z_2^{\mathrm{vtx}} \equiv \delta Z_2$. Multiplying by external leg renormalization $Z_2 = (1 - \delta Z_2)^{-1}$ yields Eq.~\eqref{ch01:eq_wep_ward_cancel} identically; expanding Eq.~\eqref{ch01:eq_ward_id} to $\mathcal{O}(q^1)$ paired with angular-momentum conservation simultaneously fixes $F_2(0) \equiv 0$.
+\end{proof}
+
+Independent numerical cross-verification comparing direct 4D Feynman-vertex assembly ($\delta Z_2^{\mathrm{vtx}}$) against automatic dual-number differentiation of the self-energy ($\delta Z_2$) confirms Eq.~\eqref{ch01:eq_wep_ward_cancel} across all six species to machine epsilon $|\delta\eta_{\mathrm{WEP}}^{(1\mathrm{L})}| < \qgWardMaxErr$ (Table~\ref{ch01:tab_oneloop_wep}).
+
+\begin{table}[!htbp]
+\centering
+\caption[UV-finite one-loop radiative mass shifts and $\mathrm{SDiff}(\mathcal{M})$ Ward cancellation]{One-loop UV-finite gravitational radiative mass shifts under $G_{\mathrm{LW}}^{(2)}(k)$ ($I_0 = \qgIZeroLoop$, $I_1 = \qgIOneLoop$, $c_{\mathrm{univ}} = \qgCUnivLoop$, $M_{\mathrm{UV}} = \qgMuvGeV\,\mathrm{GeV}$) and exact $\mathrm{SDiff}(\mathcal{M})$ Ward--Takahashi cancellation across six species.}
+\label{ch01:tab_oneloop_wep}
+\small
+\begin{tabularx}{\linewidth}{@{}lcccX@{}}
+\toprule
+Species $A$ & Mass Number $A$ & Finite Shift $|\delta m_{\mathrm{rad}}^{(1\mathrm{L})}/m_A|$ & Renormalized $m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}}$ & Ward Residual $|\delta\eta_{\mathrm{WEP}}^{(1\mathrm{L})}|$ \\
+\midrule
+Moon ($^{24}\mathrm{Mg}$-silicate) & $24$ & $\qgRadMoon$ & $1$ (exact) & $< \qgWardMaxErr$ \\
+Earth ($^{28}\mathrm{Si}$-mean) & $28$ & $\qgRadEarth$ & $1$ (exact) & $< \qgWardMaxErr$ \\
+$^{48}\mathrm{Ti}$ & $48$ & $\qgRadTi$ & $1$ (exact) & $< \qgWardMaxErr$ \\
+$^{85}\mathrm{Rb}$ & $85$ & $\qgRadRbFive$ & $1$ (exact) & $< \qgWardMaxErr$ \\
+$^{87}\mathrm{Rb}$ & $87$ & $\qgRadRbSeven$ & $1$ (exact) & $< \qgWardMaxErr$ \\
+$^{195}\mathrm{Pt}$ & $195$ & $\qgRadPt$ & $1$ (exact) & $< \qgWardMaxErr$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Beyond monopole free fall, the $\mathrm{Spin}(3,1)$ coframe structure predicts two ultra-faint spin-dependent departures for a hypothetical $100\%$ spin-polarized $^{48}\mathrm{Ti}$ cylinder in low Earth orbit ($r \approx R_\oplus + 710\,\mathrm{km}$):
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{MPD spin--curvature dipole:} From Eq.~\eqref{ch01:eq_mpd_eom}, Earth's tidal curvature couples to net spin $S^{\rho\sigma}$ at fractional level $\eta_{\mathrm{spin}} \sim \frac{\hbar}{m_{\mathrm{Ti}} c_0 r}(v_{\mathrm{orb}}/c_0) = \qgEtaSpin$ (vanishing identically for unpolarized MICROSCOPE cylinders).
+  \item \textbf{Einstein--Cartan axial spin--torsion:} Allowing algebraic Cartan axial torsion $A_d \equiv \frac{1}{6}\epsilon_{dabc} T^{abc}$ in $\mathcal{L}_{\mathrm{EC}} = \frac{c_0^4}{16\pi G_{\mathrm{ind}}} e[R(\mathring{\omega}) + \frac{3}{2}A_d A^d] - \frac{3\hbar c_0}{8} e A_d J_5^d$ fixes $A^d = \frac{2\pi G_{\mathrm{ind}}\hbar}{c_0^3} J_5^d$ algebraically (non-propagating), inducing the Hehl--Datta four-fermion contact energy density $u_{\mathrm{EC}} = \frac{3\pi G_{\mathrm{ind}}}{2c_0^2}(\frac{\hbar}{2} n_{\mathrm{spin}})^2$~\cite{Hehl1976}. For $100\%$ polarized solid $^{48}\mathrm{Ti}$, this gives $\eta_{\mathrm{torsion}} = u_{\mathrm{EC}}/(\rho_{\mathrm{Ti}} c_0^2) = \qgEtaTorsion$---$\qgTorsionOrders$ orders of magnitude below MICROSCOPE sensitivity!
+\end{enumerate}
+
+\subsection{Quantum Galileo Cold-Atom Interferometry and Five-Experiment WEP/SEP Confrontation}
+\label{ch01:subsec_quantum_galileo_audit}
+
+In the uniform laboratory gravitational field $g = \qgGLab\,\mathrm{m\,s}^{-2}$, non-relativistic matter-wave amplitudes derived in Section~\ref{ch01:sec_synthesis} directly govern two landmark quantum free-fall experiments:
+\begin{itemize}[leftmargin=1.6em,itemsep=3pt]
+  \item \textbf{Stanford $^{85}\mathrm{Rb}$--$^{87}\mathrm{Rb}$ dual-isotope Mach--Zehnder atom fountain~\cite{Asenbaum2020}:} Three Raman laser pulses separated by interrogation time $T = 0.955\,\mathrm{s}$ transfer wavevector $k_{\mathrm{eff}}$ to split and recombine falling rubidium wave packets. Because $m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}} \equiv 1$ (Result~\ref{ch01:res_oneloop_wep}), atomic mass cancels identically from the recoil-times-potential phase,
+  \begin{equation}
+    \Delta\phi_{\mathrm{MZ}} \;=\; \frac{m_g^{\mathrm{ren}}}{m_i^{\mathrm{ren}}}\,k_{\mathrm{eff}}\,g\,T^2 \;=\; \qgAtomDPhi\,\mathrm{rad},
+    \qquad
+    \Delta\phi_{87} - \Delta\phi_{85} \;\equiv\; 0,
+    \label{ch01:eq_mz_phase}
+  \end{equation}
+  matching the Stanford null measurement $\eta(^{85}\mathrm{Rb}, {}^{87}\mathrm{Rb}) = (+1.6 \pm 5.2)\times 10^{-12}$ (linearly added systematic+statistical budget, pull $\qgStanfordPull\sigma$, or $\pm 3.85\times 10^{-12}$ in quadrature, pull $-0.42\sigma$).
+  \item \textbf{Ben-Gurion Stern--Gerlach atom-chip $T^3$ cubic free-fall phase~\cite{Amit2019,Dobkowski2026}:} Holding a split $^{87}\mathrm{Rb}$ wave packet at vertical separation $\Delta z = \qgChipDzUm\,\mu\mathrm{m}$ over $T_{\mathrm{chip}} = 1.22\,\mathrm{ms}$ accumulates the exact cubic Lagrangian phase difference
+  \begin{equation}
+    \Delta\Phi_{\mathrm{cubic}} \;=\; \frac{1}{\hbar}\int_0^{T_{\mathrm{chip}}} \Delta L(t)\,\dd t \;=\; \frac{m g^2 T_{\mathrm{chip}}^3}{3\hbar} \;=\; \qgChipDPhi\,\mathrm{rad},
+    \label{ch01:eq_cubic_phase}
+  \end{equation}
+  directly observed in agreement with Quantum Galileo universality~\cite{Dobkowski2026}. Simultaneously, single-atom gravitational decoherence (Chapter~11) leaves atomic interference completely intact: $\tau(^{87}\mathrm{Rb}) \ge \qgRbTauYr\,\mathrm{yr}$ with per-shot collapse probability $P_{\mathrm{col}} \le \qgRbPCol$.
+\end{itemize}
+
+Finally, connecting Part~I to the horizon standing-wave galactic dynamics developed in Part~III (Chapters~6--8), two built-in screening mechanisms guarantee that infrared horizon modes never perturb laboratory, orbital, or pulsar Equivalence Principle bounds: (i)~in low Earth orbit ($g_{\mathrm{LEO}} \approx 8\,\mathrm{m\,s}^{-2} \gg a_0 \approx 1.05\times 10^{-10}\,\mathrm{m\,s}^{-2}$), galactic wave-response enhancement is exponentially quenched to $\tilde{\nu}_{\mathrm{LEO}} \simeq 10^{\qgLEOLogNu}$~\cite{Hees2014}; and (ii)~along the covariant infrared stability curve ($c_1 + c_3 = 0 \implies c_T \equiv c_0$, $\alpha_2 = 0$, $c_{14} = 10^{-7}$~\cite{FosterJacobson2006,Jacobson2008,Oost2018,Yagi2014,Gupta2021}), the residual Nordtvedt Strong Equivalence Principle (SEP) parameter $\eta_N = -\alpha_1 = 4 c_{14} = \qgLLRPred$ (producing a sub-micrometer Earth--Moon polarization $|\delta r_{\mathrm{Nord}}| \approx 5\,\mu\mathrm{m}$) and the strong-field neutron-star sensitivity shift $|\Delta_{\mathrm{SEP}}| \sim \mathcal{O}(0.3)\,c_{14} = \qgPulsarPred$ clear both Lunar Laser Ranging~\cite{LLR2018} ($\qgLLRPull\sigma$) and the triple pulsar PSR~J0337+1715~\cite{Voisin2020} ($\qgPulsarPull\sigma$) cleanly. Table~\ref{ch01:tab_five_wep} and Figure~\ref{ch01:fig_quantum_galileo_wep} synthesize all five landmark WEP and SEP audits, every one passing observation within $\pm\EgMaxPullSigma\sigma$.
+
+\begin{table}[!htbp]
+\centering
+\caption[Five-experiment WEP and SEP precision synthesis for UWVD v2.1]{Five-experiment precision audit of the Weak and Strong Equivalence Principles for UWVD~v2.1 coupled to the covariant infrared $\mathcal{Q}_D$ horizon wave sector ($c_{14} = 10^{-7}$). Every benchmark agrees with observation within $\pm \EgMaxPullSigma\sigma$.}
+\label{ch01:tab_five_wep}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{2.5cm}cccp{5.0cm}@{}}
+\toprule
+Experiment & Observable & Measured Value & UWVD Pred. & Pull & Status \\
+\midrule
+MICROSCOPE (Ti--Pt, 2022)~\cite{Touboul2022} & WEP $\eta$ & $(-1.5 \pm 2.7)\times 10^{-15}$ & $0$ (1-loop Ward) & $\qgMicroPull\sigma$ & PASS \\
+E\"ot-Wash (Be--Ti, 2008)~\cite{Schlamminger2008} & WEP $\eta$ & $(+3.0 \pm 18.0)\times 10^{-14}$ & $0$ (1-loop Ward) & $\qgEotWashPull\sigma$ & PASS \\
+Stanford Fountain ($^{85/87}\mathrm{Rb}$)~\cite{Asenbaum2020} & Quantum WEP $\eta$ & $(+1.6 \pm 5.2)\times 10^{-12}$ & $0$ (1-loop Ward) & $\qgStanfordPull\sigma$ & PASS \\
+Lunar Laser Ranging (2018)~\cite{LLR2018} & SEP $\eta_N$ & $(-2.0 \pm 11.0)\times 10^{-5}$ & $\qgLLRPred$ & $\qgLLRPull\sigma$ & PASS \\
+PSR~J0337+1715 (2020)~\cite{Voisin2020} & Strong $|\Delta_{\mathrm{SEP}}|$ & $(+5.0 \pm 18.0)\times 10^{-7}$ & $\qgPulsarPred$ & $\qgPulsarPull\sigma$ & PASS \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_p07_quantum_galileo_wep.png}
+  \caption[Quantum Galileo WEP, one-loop Ward cancellation, torsion hierarchy, and 5-experiment audit]{Quantitative synthesis of single-frame wave-clock and Equivalence Principle universality: (a)~five-experiment WEP and SEP pull distribution across MICROSCOPE ($\qgMicroPull\sigma$), E\"ot-Wash ($\qgEotWashPull\sigma$), Stanford dual-isotope fountain ($\qgStanfordPull\sigma$), Lunar Laser Ranging ($\qgLLRPull\sigma$), and PSR~J0337+1715 ($\qgPulsarPull\sigma$), all clearing observation within $\pm \EgMaxPullSigma\sigma$; (b)~dimensionless WEP/SEP amplitude hierarchy spanning $59$ decades from LLR ($1.10\times 10^{-4}$) down to one-loop Ward cancellation ($< \qgWardMaxErr$), MPD spin--curvature dipole ($\qgEtaSpin$), and Einstein--Cartan axial torsion ($\qgEtaTorsion$, $\qgTorsionOrders$ orders below MICROSCOPE); (c)~UV-finite one-loop radiative mass shifts ($I_0 = \qgIZeroLoop$, $c_{\mathrm{univ}} = \qgCUnivLoop$) and exact $\mathrm{SDiff}(\mathcal{M})$ Ward cancellation across Moon, Earth, $^{48}\mathrm{Ti}$, $^{85}\mathrm{Rb}$, $^{87}\mathrm{Rb}$, and $^{195}\mathrm{Pt}$; (d)~Quantum Galileo Stern--Gerlach cubic free-fall phase ($\Delta\Phi = \qgChipDPhi\,\mathrm{rad}$ at $T = 1.22\,\mathrm{ms}$, $\Delta z = \qgChipDzUm\,\mu\mathrm{m}$) and unitary coherence survival ($\tau(^{87}\mathrm{Rb}) \ge \qgRbTauYr\,\mathrm{yr}$).}
+  \label{ch01:fig_quantum_galileo_wep}
+\end{figure}
+
+\FloatBarrier
+
+% ==============================================================================
+\section{Fundamental Limiting Contractions, Lean 4.36.0 Algebraic Identities, and Bridge to Chapter 2}
+\label{ch01:sec_synthesis}
+
+Before moving to the full four-dimensional covariant dynamics of Chapter~\ref{ch02:covariant_4d_isotropy_gravity}, we verify explicitly that the wave--vortex DEC substrate of Axioms~\ref{ch01:ax_substrate}--\ref{ch01:ax_clocks_qgem} recovers all three classical and quantum pillars of twentieth-century physics smoothly in their respective limiting regimes, with zero discontinuous jumps or residual lattice artifacts:
+
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Continuum classical-gravity limit ($s_{\min} \to 0$, hence derived benchmark ansatz $r_0 = 2\sqrt{N_G s_{\min}} \to 0$ at fixed $G_{\mathrm{ind}}, c_0$):} Taking the sole fundamental Voronoi cell area scale $s_{\min} = \ell_P^2/N_G \to 0$ (and hence the derived benchmark core ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}} \to 0$, i.e., $\hbar \to 0$ at fixed $G_{\mathrm{ind}}, c_0$) sends the ultraviolet cutoff scales $\mu_{\mathrm{floor}}, M_{\mathrm{UV}} \to \infty$ and the canonical fakeon form factor $F_{\mathrm{LW}}^{(2)}(k) = (1 + s_{\min}^2 k^4)^{-2} \to 1$ pointwise for every fixed four-momentum $k$. The micro-acausal precursor timescale $\tau_{\mathrm{acausal}} = \MfTauAcausalTp\,t_P \to 0$ vanishes identically, discrete DEC Laplacians $\Delta_p$ converge at $\mathcal{O}(a^2)$ on 3D BCC (and with exact zero $\mathcal{O}(k^4)$ Euclidean $SO(4)$ rotational defect on 4D $D_4$) to smooth continuum Laplace--de~Rham operators, and the stationary-phase saddle of the timeless BSW action recovers classical unimodular General Relativity.
+  \item \textbf{Decoupled flat-space QFT and pure $SU(3)_c$ gauge limit ($G_{\mathrm{ind}} \to 0$ at fixed $\hbar, c_0, \Lambda_{\mathrm{QCD}}$):} Sending $G_{\mathrm{ind}} \to 0$ drives $\ell_P = \sqrt{\hbar G_{\mathrm{ind}}/c_0^3} \to 0$, $\varepsilon_0 = \frac{3c_0^7}{32\pi\hbar G_{\mathrm{ind}}^2} \to \infty$, and $C(\mathbf{x}) \equiv 1$ everywhere, freezing the $\mathrm{Spin}(3,1)$ coframe onto rigid flat Minkowski space $\mathbb{R}^{1,3}$ while leaving the internal $U(1)_Y \times SU(2)_L \times SU(3)_c$ wave-cochain and closed-vortex sectors completely intact. Consequently, the 4D $SU(3)_c$ gauge sector, $\mathbb{Z}_3$ center-vortex condensation, and the scalar glueball mass-gap scale $\Delta \approx 1.5\text{--}1.7\,\mathrm{GeV} > 0$ (Part~II, Chapters~3--5~\cite{PavliukYMLoop,PavliukYMFoliated,PavliukYM4D}) are completely decoupled from gravity ($G_{\mathrm{ind}} \to 0$). Matching Chapter~4 strictly, the strong-coupling Dual-IV spectral mass gap ($\beta \le 0.5868$) and the finite-cutoff constructive ladder are proved rigorously, whereas the uniform $a \to 0$ continuum crossover lemma $\mathcal{L}_{\mathrm{cross}}$ bridging strong coupling to the asymptotic-freedom scaling window remains explicitly open.
+  \item \textbf{Non-relativistic weak-field quantum-mechanical limit ($c_0 \to \infty$, $|\Phi|/c_0^2 \ll 1$, $v^2/c_0^2 \ll 1$):} Expanding the closed-vortex proper-time phase action $S_{\mathrm{wl}}/\hbar = -(m_0 c_0^2/\hbar)\int C(\mathbf{x})\sqrt{1 - v^2/(C^4 c_0^2)}\,\dd t$ yields
+  \begin{equation}
+    \frac{S_{\mathrm{wl}}}{\hbar} \;=\; -\omega_C(t_2 - t_1) + \frac{1}{\hbar}\int_{t_1}^{t_2} \left[\frac{1}{2}m_0\dot{\mathbf{x}}^2 - m_0\Phi(\mathbf{x})\right]\dd t + \mathcal{O}\!\left(\frac{v^4}{c_0^2}, \frac{\Phi v^2}{c_0^2}\right).
+    \label{ch01:eq_nr_schrodinger_limit}
+  \end{equation}
+  Factoring out the uniform Compton carrier $e^{-\ii\omega_C t}$ recovers Feynman's non-relativistic path integral and the standard Schr\"odinger equation $\ii\hbar\,\partial_t\psi_{\mathrm{NR}} = [-\frac{\hbar^2}{2m_0}\nabla^2 + m_0\Phi(\mathbf{x})]\psi_{\mathrm{NR}}$, directly powering the Quantum Galileo cold-atom interferometers of Section~\ref{ch01:subsec_quantum_galileo_audit}.
+\end{enumerate}
+
+Across the full treatise, formal machine-checked verification in pure Lean~4.36.0 (\texttt{import Std} only, zero \texttt{sorry}, zero custom axioms) obeys a transparent three-part breakdown: \textbf{18 universal ordered-field algebraic identities} in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean}, plus \textbf{4 zero-axiom arithmetic ledger checks} in \codeid{UWVD_Ledger_Checks.lean} (explicitly separated from universal identities), alongside \textbf{112 inherited companion UPD theorems} whose independent audit remains explicitly open. These algebraic identities verify exact algebraic consequences of stated formulas and postulates and do not substitute for continuum PDE/QFT existence proofs. Table~\ref{ch01:tab_lean_ch01} lists Identities~1--4 corresponding to Chapter~1.
+
+\begin{table}[!htbp]
+\centering
+\caption[Chapter 1 Lean 4.36.0 ordered-field algebraic identities]{Chapter~1 universal algebraic identities (Identities~1--4 of 18) machine-checked over arbitrary ordered commutative fields $F$ in pure Lean~4.36.0 (\codeid{UWVD_Wave_Vortex_Formal_Proofs.lean}; zero \texttt{sorry}, zero custom axioms).}
+\label{ch01:tab_lean_ch01}
+\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{6.2cm}cX@{}}
+\toprule
+Id & Lean~4.36.0 Identifier & Ch.~1 Ref. & Verified Ordered-Field Algebraic Identity \\
+\midrule
+1 & \codeid{uwvd_optical_metric_ppn_gamma_unity} & Thm~\ref{ch01:thm_ppn_gamma} & $C^{-2}(1 + 2\Phi/c_0^2) = 1 \implies \gamma_{\mathrm{PPN}} \equiv 1$ \\
+2 & \codeid{uwvd_optical_speed_index_and_shapiro_slowdown} & Thm~\ref{ch01:thm_shapiro_slowdown} & $n \cdot c_{\mathrm{loc}} = c_0$ and $C^2 c_0 < c_0$ for $0 < C < 1$ \\
+3 & \codeid{uwvd_optical_metric_1pn_beta_2pn_temporal} & Thm~\ref{ch01:thm_2pn_beta} & $(1-u/2)^2 - (1-2u+2u^2)(1+u/2)^2 = -\frac{1}{2}u^3(3+u)$ (1PN $\beta=1$, 2PN temporal) \\
+4 & \codeid{uwvd_bsw_relational_lapse_global_min} & Thm~\ref{ch01:thm_bsw_global_min} & $(T/N + NV) - 2N_*V = V(N-N_*)^2/N \ge 0$ globally $\forall N > 0$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{keyresult}{Chapter 1 Core Takeaways and Bridge to Chapter 2}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Pure wave--vortex ontology:} All physics in UWVD~v2.1 rests on Axioms~\ref{ch01:ax_substrate}--\ref{ch01:ax_clocks_qgem}---propagating $p$-form wave cochains and closed dual vortices ($d_2 n \equiv 0$, stabilized by gauge-invariant Faddeev--Niemi $E_{\mathrm{FN}}[\mathbf{n}] = E_2 + E_4$) on circumcentric Voronoi--Delaunay complexes governed by the sole fundamental scale $s_{\min} = \ell_P^2 / N_G$ (with $r_0 = 2\ell_P$ a derived benchmark ansatz), standing in exact discrete Poincar\'e--Hodge duality with UPD (\href{https://doi.org/10.5281/zenodo.24747001}{\texttt{10.5281/zenodo.24747001}}~\cite{PavliukMonograph}).
+  \item \textbf{Verified 3D BCC DEC algebra (Experiment~1):} The periodic $L = 4$ BCC complex ($\uwvdBccV$ vertices, $\uwvdBccE$ edges, $\uwvdBccF$ faces, $\uwvdBccT$ tetrahedra) obeys exact nilpotency ($d_1 d_0 = d_2 d_1 = 0$), strict circumcentric positivity ($\star_0 = 0.5, \star_1 \ge 0.125, \star_2 = 1.0$), exact $T^3$ Betti numbers ($b_0 = 1, b_1 = 3$), and curl--grad Hodge orthogonality to $\uwvdHodgeOrtho$.
+  \item \textbf{1PN-exact / 2PN-temporal optical metric, timeless BSW lapse, and Quantum Galileo WEP:} Lean~4.36.0 Identities~1--4 verify $\gamma_{\mathrm{PPN}} = 1$, strict Shapiro slowdown, 1PN $\beta_{\mathrm{PPN}} = 1$ / 2PN temporal matching, and global BSW lapse minimization; Cartan--Maxwell--Minkowski wave-clock universality and the UV-finite one-loop $\mathrm{SDiff}(\mathcal{M})$ Ward identity ($m_g^{\mathrm{ren}}/m_i^{\mathrm{ren}} \equiv 1$, $|\delta\eta_{\mathrm{WEP}}^{(1\mathrm{L})}| < \qgWardMaxErr$) clear all Solar System PPN, relativistic clock, and five-experiment WEP/SEP tests within $\pm\EgMaxPullSigma\sigma$.
+  \item \textbf{Four dynamical questions answered in Chapter~\ref{ch02:covariant_4d_isotropy_gravity}:} Chapter~1 established the \emph{kinematics} of wave capacity $C(x)$ and BSW relational time. Four decisive \emph{dynamical} analyses remain: (i)~how the sole canonical 4D covariant double-quartic rational fakeon completion $G_{\mathrm{LW}}^{(2)}(k)$ eliminates the 3D BPS superluminal scalar and guarantees all-loop finiteness (retiring the exponential filter); (ii)~how 3D BCC ($4.88\times$) and 4D $D_4$ (exact zero $\mathcal{O}(k^4)$ Euclidean $SO(4)$ defect, $\uwvdFourDFactor\times$ to $\uwvdFourDFactorLowK\times$) suppress discrete lattice anisotropy; (iii)~how symplectic wave-packet refraction (Exp~4) and $1/r^2$ Green's-function consistency on $221{,}184$ BCC vertices (Exp~7) operate alongside finite Casimir UV saturation under $F_{\mathrm{LW}}^{(2)}(k^2)$ (Exp~10); and (iv)~how the full nonlinear Einstein field equations and covariant Raychaudhuri focusing crystallize from standing-wave spectrum variation of $\mathrm{SM} + 3\nu_R$ at $G_{\mathrm{bare}}^{-1} \equiv 0$.
+\end{itemize}
+\end{keyresult}

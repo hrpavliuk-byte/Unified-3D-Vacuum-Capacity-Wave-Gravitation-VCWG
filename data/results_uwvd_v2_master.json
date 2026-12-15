@@ -1,0 +1,580 @@
+{
+  "framework": "UWVD v2.1 \u2014 Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (Standalone Edition)",
+  "standalone_zero_external_paths": true,
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "timestamp_utc": "2026-12-15T03:37:00+00:00",
+  "runtime_s": 31.43,
+  "exp1_dec_hodge": {
+    "nV": 128,
+    "nE": 896,
+    "nF": 1536,
+    "nT": 768,
+    "euler_char": 0,
+    "min_star0": 0.5,
+    "min_star1": 0.125,
+    "min_star2": 1.0,
+    "max_abs_d1_d0": 0.0,
+    "max_abs_d2_d1": 0.0,
+    "hodge_transverse_longitudinal_orthogonality_err": 3.552713678800501e-15,
+    "Betti_0_exact_1": 1,
+    "Betti_1_exact_3": 3,
+    "longitudinal_1form_modes": 127,
+    "transverse_1form_modes": 766,
+    "hodge_sum_equals_nE": true,
+    "PASS": true
+  },
+  "exp2_wave_isotropy": {
+    "k_benchmark": 1.4999999999999998,
+    "BCC_Voronoi_anisotropy_at_k1p5_pct": 0.8172,
+    "Cubic_lattice_anisotropy_at_k1p5_pct": 3.9871,
+    "anisotropy_suppression_factor_BCC_vs_Cubic": 4.88,
+    "continuum_limit_c_at_k0p01": 0.99999818,
+    "PASS": true
+  },
+  "exp3_closed_vortices_and_beltrami": {
+    "vortex_ring_dual_edges": 12,
+    "exact_topological_closure_d2_n": 0.0,
+    "coulomb_gauge_err": 9.679756995950584e-15,
+    "ampere_curl_residual": 1.0505485370515544e-14,
+    "circulation_linked_loop_over_2pi_raw_T3": 0.953125,
+    "circulation_unlinked_loop_over_2pi_raw_T3": -0.046875,
+    "exact_topological_linking_number_Lk": 1.0,
+    "Z3_center_vortex_linking_phase_deg": 120.0,
+    "lowest_transverse_shell_k2_exact": 2.4674,
+    "lowest_transverse_shell_k2_DEC_mean": 2.38948,
+    "Beltrami_Hopfion_chiral_eigenvalues": [
+      -1.5276,
+      -1.5276,
+      -1.5276,
+      -1.5276,
+      -1.5276,
+      -1.5276,
+      1.5276,
+      1.5276,
+      1.5276,
+      1.5276,
+      1.5276,
+      1.5276
+    ],
+    "Beltrami_exact_k": 1.5708,
+    "chiral_pairs_count": 6,
+    "PASS": true
+  },
+  "exp4_vortex_wave_refraction": {
+    "L_mesh": 6,
+    "nV": 432,
+    "nE": 3024,
+    "nT": 2592,
+    "min_capacity_C_at_vortex_core": 0.7708,
+    "max_refractive_index_n_at_core": 1.683,
+    "symplectic_energy_drift_free": 3.705e-05,
+    "symplectic_energy_drift_vortex": 1.806e-05,
+    "gravitational_deflection_dy_toward_core": -0.0455,
+    "shapiro_delay_dx_lag": -0.2631,
+    "deflects_toward_vortex_attractive": true,
+    "PASS": true
+  },
+  "exp5_curved_600cell_spectral_gravity": {
+    "600cell_S3": {
+      "V": 120,
+      "E": 720,
+      "F": 1200,
+      "T": 600,
+      "euler": 0
+    },
+    "lowest_0form_eigenvalue_DEC": 3.0,
+    "lowest_0form_exact_S3": 3.0,
+    "lowest_0form_multiplicity_exact_4": 4,
+    "lowest_transverse_1form_eigenvalue_DEC": 4.4223,
+    "lowest_transverse_1form_exact_S3": 4.0,
+    "lowest_transverse_1form_multiplicity_exact_6": 6,
+    "bochner_gap_1form_minus_0form": 1.4223,
+    "heat_trace_k0_at_t0p15": 15.5461,
+    "heat_trace_k1_per_pol_at_t0p15": 6.0091,
+    "gluon_1form_screening_shift_pct": -61.35,
+    "PASS": true
+  },
+  "exp5_600cell_full_shells": {
+    "shells_0form": [
+      [
+        3.0,
+        4
+      ],
+      [
+        7.2361,
+        9
+      ],
+      [
+        11.7812,
+        16
+      ],
+      [
+        15.7082,
+        25
+      ],
+      [
+        18.3262,
+        36
+      ],
+      [
+        18.9443,
+        9
+      ],
+      [
+        19.6353,
+        16
+      ],
+      [
+        20.5623,
+        4
+      ]
+    ],
+    "shells_1form_first12": [
+      [
+        4.4223,
+        6
+      ],
+      [
+        9.6,
+        16
+      ],
+      [
+        16.1957,
+        30
+      ],
+      [
+        23.5197,
+        48
+      ],
+      [
+        29.7939,
+        30
+      ],
+      [
+        30.9743,
+        40
+      ],
+      [
+        33.5108,
+        36
+      ],
+      [
+        39.9108,
+        24
+      ],
+      [
+        41.8885,
+        16
+      ],
+      [
+        53.4663,
+        24
+      ],
+      [
+        58.644,
+        72
+      ],
+      [
+        61.1805,
+        40
+      ]
+    ]
+  },
+  "exp6_hopf_link_and_derrick": {
+    "model": "Gauge-invariant Faddeev-Niemi E_FN(R) = alpha*R + beta_4*|Q_H|^(3/2)/R",
+    "gauss_linking_Hopf_pos": 1.0,
+    "gauss_linking_Hopf_neg": -1.0,
+    "gauss_linking_double": 2.0,
+    "gauss_linking_unlinked": 0.0,
+    "derrick_bypass_solitons": {
+      "Q=1": {
+        "R_star": 1.000001,
+        "E_star_rest_mass": 2.0,
+        "d2E_dR2_stability": 1.999994,
+        "virial_ratio_E2_over_E4": 1.000002
+      },
+      "Q=2": {
+        "R_star": 1.681793,
+        "E_star_rest_mass": 3.363586,
+        "d2E_dR2_stability": 1.189206,
+        "virial_ratio_E2_over_E4": 1.0
+      },
+      "Q=3": {
+        "R_star": 2.279505,
+        "E_star_rest_mass": 4.559014,
+        "d2E_dR2_stability": 0.877384,
+        "virial_ratio_E2_over_E4": 0.999999
+      }
+    },
+    "measured_vk_scaling_exponent_exact_0p75": 0.75,
+    "PASS": true
+  },
+  "exp7_newton_L48": {
+    "L_mesh": 48,
+    "nV": 221184,
+    "nE_exact": 1548288,
+    "nT_exact": 1327104,
+    "dec_poisson_pde_residual": 8.881784197001252e-16,
+    "fitted_Newton_prefactor_A_exact_1": 1.00273,
+    "power_law_exponent_E_int_exact_minus1": -0.99899,
+    "implied_force_exponent_exact_minus2": -1.99899,
+    "max_rel_dev_from_1_over_r_pct": 0.692,
+    "directional_rE_products": {
+      "[100]": 1.00134,
+      "[110]": 1.00287,
+      "[111]": 1.00409
+    },
+    "directional_Newton_anisotropy_pct": 0.274,
+    "PASS": true
+  },
+  "exp8_hopfion_breathing_shock": {
+    "model": "Gauge-invariant Faddeev-Niemi radial oscillator E_FN(R) = R + |Q_H|^(3/2)/R",
+    "omega_exact_Q1": 1.414214,
+    "omega_small_amp_measured": 1.4141,
+    "omega_small_amp_err_pct": 0.0083,
+    "shock_init_R0": 0.65,
+    "shock_R_min_no_collapse": 0.65,
+    "shock_R_max_rebound": 1.53846,
+    "shock_nonlinear_omega": 1.36665,
+    "symplectic_energy_drift_small": 3.871714293349528e-10,
+    "symplectic_energy_drift_shock": 2.917593121833776e-07,
+    "PASS": true
+  },
+  "exp9_4d_d4_voronoi_isotropy": {
+    "symmetry_note": "Euclidean SO(4) quartic isotropy (5-design of D_4 root system); Lorentzian isotropy requires Wick rotation",
+    "matched_density_a_D4": 0.840896,
+    "k_ref": 1.5,
+    "HC_4D_anisotropy_at_k1p5_pct": 7.129,
+    "D4_24cell_anisotropy_at_k1p5_pct": 0.1816,
+    "anisotropy_suppression_4D_D4_vs_HC": 39.25,
+    "HC_4D_anisotropy_at_k0p4_pct": 0.500487,
+    "D4_24cell_anisotropy_at_k0p4_pct": 0.000891,
+    "anisotropy_suppression_at_k0p4": 561.7,
+    "PASS": true
+  },
+  "exp10_casimir_uv_saturation": {
+    "regulator": "Canonical 4D double-quartic rational fakeon filter F_LW^(2)(k^2) = (1 + s_min^2 k^4)^(-2)",
+    "g0_exact_pi_sqrt2_over_8": 0.55536037,
+    "exact_bulk_integral_I_bulk": 0.5,
+    "quad_vs_betainc_err": 2.7755575615628914e-17,
+    "IR_test_d_over_sqrt_smin": 20.0,
+    "IR_energy_ratio_to_exact_Casimir": 0.999811,
+    "IR_force_ratio_to_exact_Casimir": 0.999392,
+    "UV_peak_attraction_d_over_sqrt_smin": 3.476,
+    "UV_peak_attraction_F_finite": -0.001898,
+    "UV_limit_F_as_d_to_0": 0.012665,
+    "PASS": true
+  },
+  "astrophysics_milky_way_eilers2019": {
+    "response_law_used": "nu_D(y) = 1 / (1 - exp(-sqrt(y))) (exponential UV tail; distinct from sqrt(Z^2+Z) asymptotic envelope)",
+    "Eilers_2019_Table1_N_bins": 38,
+    "Eilers_2019_observed_slope_km_s_kpc": -1.7,
+    "Eilers_2019_stat_err_km_s_kpc": 0.1,
+    "Eilers_2019_sys_err_km_s_kpc": 0.46,
+    "nominal_baryons_scale_1p00": {
+      "DM_fitted_params": 0,
+      "baryon_fitted_params": 0,
+      "baryon_scale_factor": 1.0,
+      "baryon_mass_1e10_Msun": 5.4,
+      "slope_5_25_km_s_kpc": -1.104,
+      "max_dev_8_25_vs_linear_pct": 11.09,
+      "dev_at_5kpc_vs_linear_pct": -14.73,
+      "chi2_38bins_stat_plus_3pct_sys": 391.93,
+      "v_grid_km_s": [
+        199.8,
+        204.1,
+        201.8,
+        197.5,
+        193.2,
+        189.7,
+        186.8,
+        184.6,
+        182.8
+      ]
+    },
+    "fitted_baryon_norm_1param": {
+      "DM_fitted_params": 0,
+      "baryon_fitted_params": 1,
+      "baryon_scale_factor": 1.4083,
+      "baryon_mass_1e10_Msun": 7.605,
+      "pull_vs_McMillan2017_6p43_sigma": 1.87,
+      "slope_5_25_km_s_kpc": -1.579,
+      "slope_8_25_km_s_kpc": -1.761,
+      "pull_5_25_sys_only_sigma": 0.264,
+      "pull_5_25_stat_plus_sys_sigma": 0.258,
+      "max_two_sided_dev_8_25_pct": 0.93,
+      "dev_at_5kpc_vs_linear_pct": -2.52,
+      "chi2_38bins_stat_plus_3pct_sys": 11.71,
+      "dof_38bins": 37,
+      "rms_38bins_km_s": 7.42,
+      "v_grid_km_s": [
+        228.4,
+        231.0,
+        227.4,
+        221.3,
+        215.7,
+        211.1,
+        207.4,
+        204.5,
+        202.2
+      ],
+      "v_eilers_linear_km_s": [
+        234.3,
+        229.0,
+        225.8,
+        221.6,
+        217.3,
+        213.1,
+        208.8,
+        204.6,
+        200.3
+      ]
+    },
+    "solar_system_envelope_vs_nuD_audit": {
+      "Earth": {
+        "y": 56933573.3,
+        "envelope_delta_g_m_s2": 5.207896794871462e-11,
+        "envelope_delta_g_over_g": 8.782164329090847e-09,
+        "nuD_log10_excess": -3276.9
+      },
+      "Saturn": {
+        "y": 620014.3,
+        "envelope_delta_g_m_s2": 5.207894729679195e-11,
+        "envelope_delta_g_over_g": 8.064326582069015e-07,
+        "nuD_log10_excess": -342.0
+      },
+      "Neptune": {
+        "y": 62965.3,
+        "envelope_delta_g_m_s2": 5.207876152607713e-11,
+        "envelope_delta_g_over_g": 7.940844544140901e-06,
+        "nuD_log10_excess": -109.0
+      }
+    },
+    "PASS": true
+  },
+  "cosmology_sn_desi_planck": {
+    "source": "Calibrator-free Pantheon+ (N=1580, z>0.01) + DES-SN5YR Dovekie (N=1820) + DESI DR2 (13x13 BAO) + Planck 2018 CHW + SDSS DR16 f*sigma8 + ACT DR6/PR4 CMB lensing",
+    "bundled_DESI_DR2_bins": 13,
+    "live_NEC_ODE_verification": {
+      "PantheonPlus_bestfit": {
+        "w0_live": -0.9391,
+        "w_min_live": -1.0,
+        "NEC_verified": true
+      },
+      "DES_Dovekie_bestfit": {
+        "w0_live": -0.9323,
+        "w_min_live": -1.0,
+        "NEC_verified": true
+      }
+    },
+    "datasets": {
+      "PantheonPlus1580_nocal_DESI_Planck": {
+        "Unimodular_dS_Lock_k0": {
+          "H0": 68.348,
+          "Om_m0": 0.3018,
+          "w0": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1389.36,
+          "chi2_DESI": 12.245,
+          "chi2_Planck": 3.19,
+          "chi2_tot": 1404.796,
+          "dchi2_vs_LCDM": 0.0,
+          "dAIC_vs_LCDM": 0.0,
+          "perturbations": {
+            "sigma8": 0.8111,
+            "S8": 0.8135,
+            "sig8_Om025": 0.6012,
+            "pull_ACT_PR4_sigma": -0.04,
+            "SDSS_fs8_chi2": 4.369,
+            "A_ISW_vs_LCDM": 1.0
+          }
+        },
+        "NEC_Phase_Thawing_free_lam_k1": {
+          "H0": 67.48,
+          "Om_m0": 0.3084,
+          "lambda": 0.6344,
+          "w0": -0.9391,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 1,
+          "chi2_SN": 1386.15,
+          "chi2_DESI": 10.95,
+          "chi2_Planck": 4.903,
+          "chi2_tot": 1402.003,
+          "dchi2_vs_LCDM": -2.793,
+          "dAIC_vs_LCDM": -0.793,
+          "perturbations": {
+            "sigma8": 0.799,
+            "S8": 0.8101,
+            "sig8_Om025": 0.5954,
+            "pull_ACT_PR4_sigma": -0.47,
+            "SDSS_fs8_chi2": 5.148,
+            "A_ISW_vs_LCDM": 1.0084
+          }
+        },
+        "NEC_Phase_Thawing_lam090_fixed_k0": {
+          "H0": 66.574,
+          "Om_m0": 0.3157,
+          "lambda": 0.9,
+          "w0": -0.8783,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1387.239,
+          "chi2_DESI": 10.782,
+          "chi2_Planck": 6.907,
+          "chi2_tot": 1404.928,
+          "dchi2_vs_LCDM": 0.133,
+          "dAIC_vs_LCDM": 0.133,
+          "perturbations": {
+            "sigma8": 0.7867,
+            "S8": 0.807,
+            "sig8_Om025": 0.5897,
+            "pull_ACT_PR4_sigma": -0.9,
+            "SDSS_fs8_chi2": 6.214,
+            "A_ISW_vs_LCDM": 1.0158
+          }
+        },
+        "Phenom_VoidWall_Relaxation_Ext_k1": {
+          "H0": 67.506,
+          "Om_m0": 0.313,
+          "fv0": 0.7719,
+          "w0": -0.8422,
+          "NEC_obeyed": false,
+          "note": "Phenomenological phantom crossing w=-1 at z~0.42 (not derived from local NEC action)",
+          "k_DE": 1,
+          "chi2_SN": 1386.98,
+          "chi2_DESI": 9.372,
+          "chi2_Planck": 0.197,
+          "chi2_tot": 1396.549,
+          "dchi2_vs_LCDM": -8.247,
+          "dAIC_vs_LCDM": -6.247,
+          "perturbations": {
+            "sigma8": 0.8221,
+            "S8": 0.8398,
+            "sig8_Om025": 0.6149,
+            "pull_ACT_PR4_sigma": 0.99,
+            "SDSS_fs8_chi2": 3.569,
+            "A_ISW_vs_LCDM": 1.049
+          }
+        },
+        "CPL_w0waCDM_ref_k2": {
+          "H0": 67.556,
+          "w0": -0.85,
+          "wa": -0.531,
+          "chi2_tot": 1396.973,
+          "dchi2_vs_LCDM": -7.822,
+          "dAIC_vs_LCDM": -3.822
+        }
+      },
+      "DES_Dovekie1820_DESI_Planck": {
+        "Unimodular_dS_Lock_k0": {
+          "H0": 68.314,
+          "Om_m0": 0.3022,
+          "w0": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1634.924,
+          "chi2_DESI": 12.533,
+          "chi2_Planck": 3.002,
+          "chi2_tot": 1650.459,
+          "dchi2_vs_LCDM": 0.0,
+          "dAIC_vs_LCDM": 0.0,
+          "perturbations": {
+            "sigma8": 0.8114,
+            "S8": 0.8144,
+            "sig8_Om025": 0.6016,
+            "pull_ACT_PR4_sigma": -0.01,
+            "SDSS_fs8_chi2": 4.356,
+            "A_ISW_vs_LCDM": 1.0
+          }
+        },
+        "NEC_Phase_Thawing_free_lam_k1": {
+          "H0": 67.379,
+          "Om_m0": 0.3092,
+          "lambda": 0.6693,
+          "w0": -0.9323,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 1,
+          "chi2_SN": 1630.456,
+          "chi2_DESI": 10.88,
+          "chi2_Planck": 5.106,
+          "chi2_tot": 1646.442,
+          "dchi2_vs_LCDM": -4.017,
+          "dAIC_vs_LCDM": -2.017,
+          "perturbations": {
+            "sigma8": 0.7976,
+            "S8": 0.8098,
+            "sig8_Om025": 0.5948,
+            "pull_ACT_PR4_sigma": -0.52,
+            "SDSS_fs8_chi2": 5.252,
+            "A_ISW_vs_LCDM": 1.0103
+          }
+        },
+        "NEC_Phase_Thawing_lam090_fixed_k0": {
+          "H0": 66.59,
+          "Om_m0": 0.3155,
+          "lambda": 0.9,
+          "w0": -0.8782,
+          "w_min": -1.0,
+          "NEC_obeyed": true,
+          "k_DE": 0,
+          "chi2_SN": 1631.412,
+          "chi2_DESI": 10.644,
+          "chi2_Planck": 7.071,
+          "chi2_tot": 1649.128,
+          "dchi2_vs_LCDM": -1.331,
+          "dAIC_vs_LCDM": -1.331,
+          "perturbations": {
+            "sigma8": 0.7865,
+            "S8": 0.8066,
+            "sig8_Om025": 0.5895,
+            "pull_ACT_PR4_sigma": -0.92,
+            "SDSS_fs8_chi2": 6.232,
+            "A_ISW_vs_LCDM": 1.0174
+          }
+        },
+        "Phenom_VoidWall_Relaxation_Ext_k1": {
+          "H0": 67.473,
+          "Om_m0": 0.3133,
+          "fv0": 0.7729,
+          "w0": -0.8407,
+          "NEC_obeyed": false,
+          "note": "Phenomenological phantom crossing w=-1 at z~0.42 (not derived from local NEC action)",
+          "k_DE": 1,
+          "chi2_SN": 1629.945,
+          "chi2_DESI": 9.28,
+          "chi2_Planck": 0.217,
+          "chi2_tot": 1639.442,
+          "dchi2_vs_LCDM": -11.017,
+          "dAIC_vs_LCDM": -9.017,
+          "perturbations": {
+            "sigma8": 0.8216,
+            "S8": 0.8395,
+            "sig8_Om025": 0.6146,
+            "pull_ACT_PR4_sigma": 0.97,
+            "SDSS_fs8_chi2": 3.592,
+            "A_ISW_vs_LCDM": 1.0503
+          }
+        },
+        "CPL_w0waCDM_ref_k2": {
+          "H0": 67.417,
+          "w0": -0.82,
+          "wa": -0.645,
+          "chi2_tot": 1639.647,
+          "dchi2_vs_LCDM": -10.812,
+          "dAIC_vs_LCDM": -6.812
+        }
+      }
+    },
+    "AIC_transparency_note": "Free-lambda NEC thawing (k_DE=1) gives Delta AIC = -0.79 (Pantheon+) and -2.02 (DES-Dovekie), representing weak/marginal preference (|Delta AIC| <= 2), while fixed lambda=0.90 gives +0.13 (worse than LCDM on Pantheon+) and -1.33 (DES). Non-NEC phenomenological CPL and void-wall extensions reach lower chi^2 because they allow phantom crossing w < -1.",
+    "PASS": true
+  },
+  "ALL_PASSED": true
+}

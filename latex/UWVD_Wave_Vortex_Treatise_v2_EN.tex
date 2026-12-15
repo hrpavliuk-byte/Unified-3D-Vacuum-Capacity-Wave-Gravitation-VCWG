@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper,oneside]{book}
+\input{uwvd_preamble_en}
+
+% Synchronized Programmatic Numerical Macro Ledgers (Zero Hardcoded Drift)
+\input{macros/numbers_book_master}
+\input{macros/numbers_stage1_ext}
+\input{macros/numbers_stage2_ext}
+\input{macros/numbers_stage3_ext}
+\input{macros/numbers_v2_2}
+\input{macros/numbers_v2_3}
+\input{macros/numbers_p31_meissner_qgem}
+\input{macros/numbers_gaia_dr4}
+\input{macros/numbers_p30_tidal_dr4}
+\input{macros/numbers_ad063_override}
+\input{macros/numbers_d320_gaia_override}
+\input{macros/numbers_foundational_theorems}
+\input{macros/numbers_v25_closures}
+\input{macros/numbers_v26}
+\input{macros/numbers_v27}
+\input{macros/numbers_ym_loop_r0}
+\input{macros/numbers_uwvd_v2}
+
+\begin{document}
+\pagenumbering{alph}
+\input{frontmatter_en}
+
+\mainmatter
+\part{Wave--Vortex Ontology, Discrete Exterior Calculus, and Emergent Gravitation}
+\input{chapters_en/ch01_ontology_dec_bsw_en}
+\input{chapters_en/ch02_covariant_4d_isotropy_gravity_en}
+
+\part{Closed Topological Vortices, Color Confinement, and Hadronic Structure}
+\input{chapters_en/ch03_closed_vortices_hopfions_derrick_en}
+\input{chapters_en/ch04_su3_center_vortices_600cell_en}
+\input{chapters_en/ch05_hadrons_yjunction_neutron_stars_en}
+
+\part{Horizon Standing Waves, Relativistic Lensing, and Precision Cosmology}
+\input{chapters_en/ch06_horizon_standing_waves_galaxies_en}
+\input{chapters_en/ch07_clusters_lensing_cmb_neutrinos_en}
+\input{chapters_en/ch08_unimodular_nec_cosmology_inflation_en}
+
+\part{Strong-Field Wave Saturation, Regular Black Holes, and Modular Flavor}
+\input{chapters_en/ch09_regular_black_holes_s4_echoes_en}
+\input{chapters_en/ch10_modular_a4_flavor_higgs_strongcp_en}
+
+\part{Quantum Standing-Wave Correlations, Laboratory Tests, and Formal Certification}
+\input{chapters_en/ch11_standing_wave_entanglement_ec1_en}
+\input{chapters_en/ch12_master_synthesis_objections_lean4_en}
+
+\appendix
+\titleformat{\chapter}[display]
+  {\raggedright\normalfont\bfseries\color{updNavy}}
+  {\filleft\Large\scshape\color{updGold} Appendix~\thechapter}
+  {0.6ex}
+  {\Huge\filright}
+  [\vspace{0.6ex}{\color{updGold}\titlerule[1.2pt]}]
+\input{chapters_en/appendices_uwvd_en}
+
+\backmatter
+\addcontentsline{toc}{chapter}{Bibliography}
+\input{master_bib_en}
+\end{document}

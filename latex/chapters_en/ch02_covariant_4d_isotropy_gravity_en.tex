@@ -1,0 +1,1075 @@
+% ==============================================================================
+% CHAPTER 2 --- UNIFIED WAVE-VORTEX DYNAMICS ON VORONOI-DELAUNAY COMPLEXES (UWVD v2.1)
+% 4D Covariant Rational Fakeon G_LW^(2) (BPS Elimination), Exact 3D BCC (4.88x)
+% & 4D D4 (24-Cell) Zero-O(k^4) Euclidean SO(4) Isotropy, BSW Refraction &
+% L=48 BCC Green's Function Benchmarks, Casimir UV Saturation via F_LW^(2),
+% Emergent Einstein Field Equations (SM + 3 nu_R), Gauge-Dominated UV Corridor,
+% and Raychaudhuri Focusing.
+% ==============================================================================
+\chapter[Covariant 4D Wave--Vortex Gravity, \texorpdfstring{$D_4$}{D\_4} Isotropy, and Emergent Einstein Dynamics]{Covariant Four-Dimensional Fakeon Completion, Exact \texorpdfstring{$D_4$}{D\_4} Voronoi--Delaunay Isotropy, Emergent Newtonian Attraction, Casimir Saturation, and Einstein Field Equations}
+\label{ch02:covariant_4d_isotropy_gravity}
+
+% ==============================================================================
+\section{Overcoming the Four Obstructions of Wave-Theoretic Gravity}
+\label{ch02:sec_opening}
+
+Chapter~\ref{ch01:ontology_dec_bsw} established the pure wave--vortex kinematics of \emph{Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes} (UWVD~v2.1): propagating discrete $p$-form wave cochains on circumcentric simplicial complexes, closed topological dual vortices ($d_2 n \equiv 0$), the conformal optical metric $n(x) = C(x)^{-2}$ ($\gamma_{\mathrm{PPN}} = \beta_{\mathrm{PPN}} = 1$), timeless Baierlein--Sharp--Wheeler (BSW) relational lapse minimization, and single-frame wave-clock / Quantum Galileo Equivalence Principle universality. Yet kinematics alone cannot constitute a complete theory of gravitation. Historically, every prior attempt to build gravity from a microscopic optical medium or a discrete space(time) lattice collapsed under four severe dynamical obstructions:
+
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{The 3D BPS superluminal scalar pathology:} Whenever an ultraviolet wave cutoff or vacuum-capacity gradient is formulated solely on three-dimensional spatial slices---breaking four-dimensional spacetime covariance as in non-projectable Ho\v{r}ava--Lifshitz or heuristic 3D refractive-ether sketches---the foliation kinetic deformation $\lambda \neq 1$ and acceleration coupling $\alpha \neq 0$ excite an extra propagating scalar mode (the Blas--Pujol\`as--Sibiryakov, or BPS, mode) that either propagates superluminally, becomes strongly coupled in the infrared, or detunes tensor gravitational-wave speed away from $c_0$, violating the GW170817/GRB~170817A bound $|c_T/c_0 - 1| \lesssim 10^{-15}$~\cite{Abbott2017,Boran2018}.
+  \item \textbf{Quartic $\mathcal{O}(k^4)$ discrete Lorentz violation:} On standard three-dimensional simple cubic ($\mathbb{Z}^3$) and four-dimensional hypercubic ($\mathbb{Z}^4$) lattices, discrete wave dispersion $\omega^2(\mathbf{k}) = 2\sum_i (1 - \cos k_i) = |\mathbf{k}|^2 - \frac{1}{12}\sum_i k_i^4 + \mathcal{O}(k^6)$ breaks rotational and Lorentz invariance immediately at $\mathcal{O}(k^4)$, imprinting macroscopic directional light-speed splittings $\Delta c/c_0 \propto |\mathbf{k}|^2$ excluded by precision astrometry and gamma-ray timing~\cite{KosteleckyRussell2011}.
+  \item \textbf{Missing dynamical derivation of optical refraction and the $1/r^2$ Newton law:} Postulating an inverse-square Newtonian potential $\Phi = -G M / r$ by hand begs the central question of wave-theoretic gravity: does the discrete circumcentric Hodge--de~Rham Laplacian of a Voronoi--Delaunay complex \emph{dynamically} generate an isotropic $1/r$ vortex--vortex interaction energy ($1/r^2$ attractive force) and bend propagating wave packets toward localized capacity wells under exact symplectic evolution?
+  \item \textbf{Ultraviolet divergences and nonlinear Einstein completion at $G_{\mathrm{bare}}^{-1} \equiv 0$:} Even if an effective $1/r$ weak-field attraction emerges, any fundamental wave theory must tame both parallel-plate Casimir vacuum divergences as $d \to 0$ and multi-loop gravitational divergences (including the two-loop Goroff--Sagnotti counterterm~\cite{Goroff1986}) without Ostrogradsky ghosts, while inducing an \emph{attractive} Newton constant $G_{\mathrm{ind}} > 0$ from standing-wave vacuum fluctuations, locking nonlinear self-interactions uniquely to Einstein's field equations, and maintaining ghost-free stability across strong-field black-hole cores and expanding cosmological flows.
+\end{enumerate}
+
+This chapter resolves all four obstructions deductively, pairing closed analytical theorems (machine-checked in Lean~4.36.0 Identities~5--8 and~15, alongside arithmetic Ledger Checks~1--3) with five zero-mock numerical benchmarks (Experiments~2, 4, 7, 9, and~10 of \codeid{verify_uwvd_v2_10exp_master.py}). Section~\ref{ch02:sec_covariant_bps_fakeon} formulates the sole canonical covariant four-dimensional ultraviolet regulator---the double-quartic rational fakeon propagator $G_{\mathrm{LW}}^{(2)}(k)$ (auditing the retired entire exponential filter $\mathcal{E}(\Box)$ strictly as a historical counterexample)---proving algebraic elimination of the 3D BPS superluminal scalar ($\lambda \equiv 1, \alpha \equiv 0, c_T \equiv c_0$), the Lehmann--OS2 Hankel audit, the exact regular Newtonian core potential $V_{\mathrm{LW}}^{(2)}(r)$, all-loop $L \ge 2$ super-renormalizability, radiative pole-splitting stability, and optical-theorem unitarity. Section~\ref{ch02:sec_isotropy_bcc_d4} proves exact 3D BCC continuum dispersion stiffness and $4.88\times$ anisotropy suppression (Experiment~2, Lean Identity~5), followed by the centerpiece \textbf{exact zero-$\mathcal{O}(k^4)$ Euclidean $SO(4)$ isotropy theorem on the 4D $D_4$ (24-cell) Voronoi--Delaunay complex} (Experiment~9, Lean Identities~6--7: $\uwvdFourDFactor\times$ suppression at $|\mathbf{k}| = 1.5$ and $\uwvdFourDFactorLowK\times$ at $|\mathbf{k}| = 0.4$; passage to Lorentzian isotropy requires Wick rotation). Section~\ref{ch02:sec_refraction_newton} presents two numerical consistency benchmarks under explicit postulates: Live Experiment~4 (symplectic BSW wave-packet refraction and Shapiro lag around a prescribed capacity well $C_v$) and Live Experiment~7 (exact Bloch--Fourier inversion of the circumcentric BCC Poisson Green's function on $\uwvdNewtNv$ vertices, confirming $1/r$ consistency to slope $\uwvdNewtSlope$ and $\uwvdNewtAnisoPct\%$ isotropy; Ledger Check~3). Section~\ref{ch02:sec_casimir_uv} proves exact Euler--Maclaurin infrared Casimir recovery ($-1/720, -1/240$; Lean Identity~8) and finite ultraviolet saturation via the canonical rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2)$ (Experiment~10), classifying sub-floor proper-time schemes across the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$). Section~\ref{ch02:sec_emergent_einstein} derives the induced Einstein field equations at $G_{\mathrm{bare}}^{-1} \equiv 0$ via Schwinger--Seeley--DeWitt standing-wave variation for the official $\mathrm{SM} + 3\nu_R$ field content and its UV-matched $A_1^{\mathrm{tot}} = +1$ ($N_G = 48$) vs.\ uncompensated $\xi_H = 0$ ($A_1 = +4, N_G = 12$) branches (Lean Identity~15), Feynman--Deser spin-2 uniqueness, TEGR contortion equivalence, and the ghost-free gauge-dominated ultraviolet de~Sitter core and pre-inflationary $SO(10) \to \mathrm{SM}$ corridor. Finally, Section~\ref{ch02:sec_raychaudhuri_focusing} derives covariant Raychaudhuri wave focusing and Screening Law~I ($\mathcal{I}_{\mathrm{cov}}$), before Section~\ref{ch02:sec_synthesis} synthesizes Part~I and transitions to closed topological vortices in Part~II.
+
+% ==============================================================================
+\section{Covariant 4D Double-Quartic Rational Fakeon Completion \texorpdfstring{$G_{\mathrm{LW}}^{(2)}(k)$}{G\_LW\textasciicircum(2)(k)} and Elimination of the 3D BPS Scalar}
+\label{ch02:sec_covariant_bps_fakeon}
+
+\subsection{Why 3D Spatial Cutoffs Generate a Superluminal BPS Scalar---and How 4D Covariance Eliminates It}
+\label{ch02:subsec_bps_elimination}
+
+In early heuristic wave-capacity gravity sketches (such as non-covariant 3D spatial-grid models) and foliation-breaking gravity theories, the kinetic energy of the spatial three-metric $\gamma_{ij}$ and spatial lapse gradients $a_i \equiv \partial_i \ln N$ enter the low-energy quadratic effective action with deformed coefficients $\lambda$ and $\alpha$:
+\begin{equation}
+  \mathcal{L}_{\mathrm{3D\text{-}fol}}
+  \;=\; \frac{c_0^4}{16\pi G_{\mathrm{ind}}}\sqrt{\gamma}\,N\Bigl[K_{ij} K^{ij} - \lambda K^2 + {}^{(3)}R + \alpha\,a_i a^i + \dots\Bigr],
+  \label{ch02:eq_3d_fol_action}
+\end{equation}
+where $K_{ij} = \frac{1}{2N}(\partial_t \gamma_{ij} - D_i N_j - D_j N_i)$ is the extrinsic curvature of spatial slices $\Sigma_t$ and $K \equiv \gamma^{ij} K_{ij}$. In General Relativity, four-dimensional diffeomorphism invariance locks $\lambda \equiv 1$ and $\alpha \equiv 0$ identically, leaving only two propagating transverse-traceless tensor polarizations ($h_+, h_\times$) traveling at $c_T \equiv c_0$. Whenever a purely three-dimensional spatial UV cutoff or preferred-slicing modification detunes $\lambda \neq 1$ or $\alpha \neq 0$, the Hamiltonian constraint loses its exact cancellation against the lapse variation, releasing an extra scalar degree of freedom---the \textbf{BPS khronon scalar}---whose infrared squared sound speed scales as
+\begin{equation}
+  c_{\mathrm{BPS}}^2 \;=\; \frac{\lambda - 1}{\alpha}\left(\frac{2 - \alpha}{3\lambda - 1}\right) c_0^2,
+  \qquad
+  c_T^2 \;=\; \bigl(1 + \alpha_T\bigr) c_0^2.
+  \label{ch02:eq_bps_speed}
+\end{equation}
+Equation~\eqref{ch02:eq_bps_speed} exposes an unavoidable trap for any 3D non-covariant wave model: if $\lambda \neq 1$ while $\alpha \to 0$ to satisfy Solar System bounds, $c_{\mathrm{BPS}}^2 \to \infty$ blows up superluminally and drives strong-coupling breakdown; conversely, keeping $\alpha$ large enough to hold $c_{\mathrm{BPS}} \sim c_0$ violates post-Newtonian preferred-frame bounds ($|\alpha_1|, |\alpha_2|$) and binary-pulsar radiation limits~\cite{FosterJacobson2006,Yagi2014,Gupta2021}.
+
+UWVD~v2.1 eliminates this pathology at its root (Axiom~\ref{ch01:ax_covariant_uv}): the \textbf{sole canonical ultraviolet wave regulator} is formulated strictly covariantly in four dimensions via the four-dimensional d'Alembertian $\Box \equiv g^{\mu\nu}\nabla_\mu\nabla_\nu$ (with dimensionless $s_{\min}^2 \Box^2$ and $s_{\min}^2 k^4$ in natural units $\hbar = c_0 = 1$, where $[s_{\min}] = L^2$) as the rational Pad\'e $[2/4]$ double-quartic fakeon propagator $G_{\mathrm{LW}}^{(2)}(k) = k^{-2}(1 + s_{\min}^2 k^4)^{-2}$~\cite{AnselmiPiva2018,Anselmi2026}, entering the local ten-derivative covariant curvature action (whereas the earlier entire exponential filter $\mathcal{E}(\Box) = \exp(-s_{\min}^2 \Box^2)$ was retired due to Euclidean OS2 violation and complex-$k_0$ Wick-rotation blow-up and is audited in Section~\ref{ch02:subsec_os2_regular_potential} solely as a historical counterexample):
+\begin{equation}
+  S_{\mathrm{UV}}[g] \;=\; \frac{c_0^3}{16\pi G_{\mathrm{ind}}}\int \dd^4 x\,\sqrt{-g}\,\Bigl[
+    R
+    + C_{\mu\nu\rho\sigma}\,\mathcal{F}_{\mathrm{UV}}(\Box)\,C^{\mu\nu\rho\sigma}
+    - \frac{1}{3}\,R\,\mathcal{F}_{\mathrm{UV}}(\Box)\,R
+  \Bigr],
+  \qquad
+  \mathcal{F}_{\mathrm{UV}}(\Box) \;=\; s_{\min}^2\Box + \frac{1}{2} s_{\min}^4 \Box^3.
+  \label{ch02:eq_covariant_uv_action}
+\end{equation}
+Because Eq.~\eqref{ch02:eq_covariant_uv_action} contains \emph{no} preferred spatial foliation vector and is strictly invariant under four-dimensional volume-preserving diffeomorphisms $\mathrm{SDiff}(\mathcal{M})$, its ADM decomposition obeys $\lambda \equiv 1$ and $\alpha \equiv 0$ identically at every scale. Moreover, the unique relative factor $-\frac{1}{3}$ pairing the Weyl-squared and Ricci-squared polynomials locks the spin-2 and static spin-0 form factors together identically.
+
+\begin{theorem}[Covariant 4D BPS Elimination, Tensor-Speed Lock, and Static Spin-0 Identity]
+\label{ch02:thm_covariant_bps}
+Expand the covariant ultraviolet action~\eqref{ch02:eq_covariant_uv_action} to quadratic order around flat Minkowski spacetime $g_{\mu\nu} = \eta_{\mu\nu} + \varepsilon h_{\mu\nu}$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Exact elimination of the 3D BPS scalar and tensor speed lock:} In the covariant ADM projection of~\eqref{ch02:eq_covariant_uv_action}, absence of any preferred spatial slicing locks the foliation parameters identically to $\alpha \equiv 0$ and $\lambda \equiv 1$:
+  \begin{equation}
+    1 + \alpha \;=\; 1 \;\Longrightarrow\; c_T^2 \;\equiv\; c_0^2,
+    \qquad
+    1 - \lambda \;=\; 0 \;\Longrightarrow\; c_{\mathrm{BPS}} \;\equiv\; 0\;\text{(absent)}.
+    \label{ch02:eq_lean_thm5}
+  \end{equation}
+  \item \textbf{Transverse-traceless tensor propagator:} For gravitational-wave polarizations $h_{11} = -h_{22} = h_+$, $h_{12} = h_\times$ with four-momentum $k^2 = -\omega^2/c_0^2 + \mathbf{k}^2$, the quadratic Lagrangian factors uniformly as
+  \begin{equation}
+    \mathcal{L}_{\mathrm{TT}}^{(2)} \;=\; \mathcal{L}_{\mathrm{EH,TT}}^{(2)}\bigl(1 + s_{\min}^2 k^4\bigr)^2,
+    \qquad
+    G_{\mathrm{LW}}^{(2)}(k) \;=\; \frac{1}{k^2\bigl(1 + s_{\min}^2 k^4\bigr)^2},
+    \label{ch02:eq_tt_prop_ch2}
+  \end{equation}
+  so on the physical null cone $k^2 = 0$, the higher-derivative factor equals $(1 + 0)^2 \equiv 1$ identically, locking gravitational waves to $c_T \equiv c_0$ across all astrophysical frequencies (clearing GW170817/GRB~170817A~\cite{Abbott2017} with zero arrival delay, vs.\ $\EgDisformalDays\,\mathrm{days}$ for disformal emulators~\cite{Boran2018}).
+  \item \textbf{Static scalar metric lock ($\Psi \equiv \Phi$, zero scalar ghost):} For static Newtonian-gauge potentials $h_{00} = -2\Phi/c_0^2$, $h_{ij} = -2(\Psi/c_0^2)\delta_{ij}$ ($\omega = 0$), the quadratic Lagrangian factors identically as
+  \begin{equation}
+    \mathcal{L}_{\mathrm{stat}}^{(2)}[\Phi, \Psi] \;=\; -\Psi\,k^2\bigl(2\Phi - \Psi\bigr)\bigl(1 + s_{\min}^2 k^4\bigr)^2.
+    \label{ch02:eq_stat_pot_ch2}
+  \end{equation}
+  Varying with respect to $\Psi$ imposes $-2 k^2(\Phi - \Psi)(1 + s_{\min}^2 k^4)^2 = 0 \implies \Psi(\mathbf{k}) \equiv \Phi(\mathbf{k})$ at \emph{every} wavenumber $k$ (locking $\gamma_{\mathrm{PPN}} \equiv 1$ identically from infrared to ultraviolet without releasing any propagating spin-0 ghost).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+In momentum space on Minkowski background, the linearized Weyl-squared and Ricci-squared densities project orthogonally onto the Barnes--Rivers spin-2 projector $P^{(2)}_{\mu\nu\rho\sigma}$ and scalar projector $P^{(0\text{-}s)}_{\mu\nu\rho\sigma}$:
+\begin{align}
+  \int \dd^4 x\,\frac{1}{2}C_{\mu\nu\rho\sigma}\mathcal{F}_{\mathrm{UV}}(\Box)C^{\mu\nu\rho\sigma}
+  &\;=\; \int \frac{\dd^4 k}{(2\pi)^4}\,h^{\mu\nu}\left[\frac{1}{2} k^4 \mathcal{F}_{\mathrm{UV}}(-k^2)\,P^{(2)}_{\mu\nu\rho\sigma}\right] h^{\rho\sigma}, \nonumber\\
+  -\frac{1}{3}\int \dd^4 x\,R\,\mathcal{F}_{\mathrm{UV}}(\Box)R
+  &\;=\; \int \frac{\dd^4 k}{(2\pi)^4}\,h^{\mu\nu}\left[-k^4 \mathcal{F}_{\mathrm{UV}}(-k^2)\,P^{(0\text{-}s)}_{\mu\nu\rho\sigma}\right] h^{\rho\sigma}.
+\end{align}
+Comparing against the Einstein--Hilbert quadratic operator $\frac{1}{4}k^2(P^{(2)} - 2 P^{(0\text{-}s)})$, the unique coefficient $-\frac{1}{3}$ multiplies \emph{both} orthogonal projectors by the identical quartic-squared polynomial $1 + 2 k^2 \mathcal{F}_{\mathrm{UV}}(-k^2) = 1 + 2 s_{\min}^2 k^4 + s_{\min}^4 k^8 = (1 + s_{\min}^2 k^4)^2$. Because $P^{(0\text{-}s)}$ acquires no independent real pole relative to $P^{(2)}$, no extra propagating scalar enters the physical spectrum ($\alpha \equiv 0$, $\lambda \equiv 1$), and inserting the static Newtonian potentials immediately gives Eq.~\eqref{ch02:eq_stat_pot_ch2}, forcing $\Psi \equiv \Phi$ identically.
+\end{proof}
+
+\subsection{Lehmann--OS2 Obstruction, Two-Level UV Hierarchy, and Closed-Form Regular Core Potential}
+\label{ch02:subsec_os2_regular_potential}
+
+A deep theorem of constructive Euclidean quantum field theory---Osterwalder--Schrader reflection positivity (OS2)~\cite{OsterwalderSchrader1973,OsterwalderSeiler1978,Glimm1987}---explains both why the earlier entire exponential Schwinger filter $\mathcal{E}(\Box) = \exp(-s_{\min}^2 \Box^2)$ was retired (retained here strictly as a historical counterexample) and how the canonical rational double-quartic fakeon propagator $G_{\mathrm{LW}}^{(2)}(k)$ fits onto the microscopic Voronoi--Delaunay complex. For any Euclidean two-point Schwinger function $G_E(p^2)$ admitting a reflection-positive K\"all\'en--Lehmann representation $G_E(p^2) = \int_0^\infty \frac{\rho(\mu^2)\,\dd\mu^2}{p^2 + \mu^2}$ with non-negative spectral measure $\rho(\mu^2) \ge 0$, monotone convergence proves the \textbf{Lehmann--OS2 Asymptotic Obstruction}:
+\begin{equation}
+  \liminf_{p^2 \to \infty}\; p^2\,G_E(p^2) \;=\; \int_0^\infty \rho(\mu^2)\,\dd\mu^2 \;>\; 0.
+  \label{ch02:eq_os2_obstruction}
+\end{equation}
+Consequently, \emph{no} analytic continuum propagator falling off strictly faster than $1/p^2$---whether Gaussian $e^{-p^2/\Lambda^2}/p^2$, quartic exponential $e^{-p^4/\Lambda^4}/p^2$, or unprojected higher-derivative rational $p^{-10}$---can satisfy OS2 reflection positivity. Moreover, entire exponential form factors suffer catastrophic Wick-rotation blow-up along complex energy rays $k_0 = R e^{\ii\theta}$ ($\theta \in [0, \pi/2]$): $|\mathcal{E}_1(3\ii)| = e^{+9} = \MfEOneMaxF$, while $|\mathcal{E}_2(3 e^{\ii\pi/4})| = e^{+81} = \MfETwoMaxF$ along the $45^\circ$ Stokes bisector, and the Euclidean Schwinger function $S_{\mathcal{E}_2}(\tau; 1)$ plunges negative ($\min S_{\mathcal{E}_2} = \MfETwoMinS$ at $\tau = \MfETwoTauMin$).
+
+Evaluating the $24\times 24$ Euclidean Hankel positivity matrix $H_{ij} = K(\tau_i + \tau_j; \mathbf{p})$ ($\tau_k = 0.125 k$) quantifies this obstruction cleanly: standard two-derivative Klein--Gordon ($\lambda_{\min}/\lambda_{\max} = \MfOSTwoStd$) and a discrete two-derivative transfer matrix $T = e^{-r_0 H}$ on the benchmark Voronoi coherence-floor ansatz $a_{\min} = r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$; $\lambda_{\min}/\lambda_{\max} = \MfOSTwoLat$) both satisfy OS2 to floating-point roundoff, whereas continuum Gaussian ($\MfOSTwoGauss$), quartic exponential ($\MfOSTwoQuart$), and unprojected Euclidean $G_{\mathrm{LW}}^{(2)}$ ($-6.43\times 10^{-2}$) exhibit explicit negative-norm eigenvectors.
+
+UWVD~v2.1 resolves this tension cleanly through the \textbf{Two-Level Unified UV-Regulator Hierarchy}, governed by the \textbf{sole fundamental dimensional scale} $s_{\min} = \ell_P^2 / N_G$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+  \item \textbf{Primary non-perturbative regulator ($E \ge \mu_{\mathrm{floor}}$):} The physical Voronoi--Delaunay vacuum-depletion floor $\varepsilon_{\mathrm{vac}} = \varepsilon_0 - \rho_{\mathrm{eff}} \ge 0$, parametrized phenomenologically by the derived benchmark core-radius ansatz $r_0 = \kappa_0\ell_P = 2\sqrt{N_G s_{\min}} = \MfRZeroVal\,\mathrm{m}$ ($\kappa_0 = 2$; not a second independent fundamental scale), fixes the benchmark saturation energy density $\varepsilon_0 = \frac{3 c_0^4}{8\pi G_{\mathrm{ind}} r_0^2} = \MfEpsZeroVal\,\mathrm{J\,m}^{-3}$ ($\varepsilon_0/\varepsilon_P = \MfEpsZeroRatio$) and floor momentum scale $\mu_{\mathrm{floor}} = \hbar c_0 / r_0 = M_{\mathrm{Pl}}/2 = \EgMuFloorGeV\,\mathrm{GeV}$, preserving exact OS2 reflection positivity on foliated Voronoi--Delaunay transfer matrices without ghosts.
+  \item \textbf{Sole canonical sub-floor continuum completion ($E < \mu_{\mathrm{floor}}$):} Below the physical floor, multi-loop continuum perturbation theory employs the Pad\'e $[2/4]$ double-quartic rational fakeon propagator $G_{\mathrm{LW}}^{(2)}(k) = [k^2(1 + s_{\min}^2 k^4)^2]^{-1}$~\cite{LeeWick1969,AnselmiPiva2018,Anselmi2026}, which stays bounded everywhere in $\mathbb{C} \setminus \{\pm\ii M_{\mathrm{UV}}^2\}$ ($\max_{\theta\in[0,\pi/2]} |F_{\mathrm{LW}}^{(2)}(3 e^{\ii\theta})| = \MfLWMaxF$, $>39$ orders smaller than the retired counterexample $\mathcal{E}_2$), keeps the Euclidean Schwinger function strictly positive across $\tau \in [0.05, 16]\sqrt{s_{\min}}$ ($\min S_{\mathrm{LW}}^{(2)} = \MfLWMinS > 0$), yields finite induced-gravity and vacuum Mellin moments ($I_1 = \pi/4 = \EgIOneExact$, $I_0 = 1/2 = \EgIZeroExact$), and fixes $N_G = 12\pi/(A_1 I_1) = 48/A_1$. Under the UV-matched canonical branch $A_1^{\mathrm{tot}} = +1$ (Section~\ref{ch02:subsec_induced_einstein_sdw}), this yields $N_G = \EgNGExact$, $s_{\min} = \ell_P^2/48 = \EgSminVal\,\mathrm{m}^2$, and $M_{\mathrm{UV}} = \sqrt{48}\,M_{\mathrm{Pl}} = \EgMuvGeV\,\mathrm{GeV}$ (versus $A_1 = +4$, $N_G = 12$, $M_{\mathrm{UV}} = 2\sqrt{3}\,M_{\mathrm{Pl}}$ for uncompensated $\mathrm{SM}+3\nu_R$ at $\xi_H = 0$), sitting above the benchmark $\kappa_0 = 2$ saturation floor by the wide dimensionless \textbf{shielding margin}
+  \begin{equation}
+    \frac{M_{\mathrm{UV}}}{\mu_{\mathrm{floor}}}
+    \;=\; \frac{r_0}{\sqrt{s_{\min}}}
+    \;=\; \kappa_0\sqrt{N_G}
+    \;=\; 8\sqrt{3}
+    \;=\; \EgShieldMargin,
+    \qquad
+    \tau_{\mathrm{acausal}} \;=\; \frac{\sqrt{2}\,\hbar}{M_{\mathrm{UV}} c_0^2} \;=\; \EgTauAcausalTp\,t_P \;=\; \MfTauAcausalSec\,\mathrm{s}.
+    \label{ch02:eq_shield_margin}
+  \end{equation}
+\end{enumerate}
+
+Microscopically, the canonical filter $F_{\mathrm{LW}}^{(2)}(k_E^2) = (1 + s_{\min}^2 k_E^4)^{-2}$ (producing canonical $N_G = 48$ at $A_1^{\mathrm{tot}} = +1$) is obtained directly from four-dimensional Voronoi cell averaging and Symanzik improvement, whereas the numerical channel count $N_G^{\mathrm{entire}} = 24\sqrt{2\pi} = \VTwoFiveNgEntire$ belongs strictly to the \textbf{retired exponential counterexample} $G_{\mathrm{entire}}(k_E^2) = e^{-2 s_{\min}^2 k_E^4}/k_E^2$ and is never used in canonical predictions. Specifically, averaging a plane wave over an isotropic 4D Euclidean Voronoi ball $B_4(R)$ produces the exact Bessel form factor
+\begin{equation}
+  W_{B_4}(kR) \;=\; \frac{8\,J_2(kR)}{(kR)^2} \;=\; 1 - \frac{(kR)^2}{12} + \frac{(kR)^4}{384} - \mathcal{O}\!\bigl((kR)^6\bigr),
+  \label{ch02:eq_ball_b4}
+\end{equation}
+matching the Gaussian cell kernel $e^{-(kR)^2/12}$ to $\mathrm{RMS} = \VTwoFiveRmsBallFour$ across $kR \in [0, 2]$, while squaring a Symanzik-improved multi-hop Voronoi vertex filter recovers $(1 + s_{\min}^2 k_E^4)^{-2}$ through $\mathcal{O}(k^4)$ (Section~\ref{ch02:subsec_d4_isotropy}). In Schwinger proper time $\tau \equiv T M_{\mathrm{UV}}^2$, the inverse Laplace transform of $G_{\mathrm{LW}}^{(2)}$ is the closed-form worldline measure
+\begin{equation}
+  \rho_{\mathrm{LW2}}(\tau) \;=\; 1 - \cos\tau - \frac{1}{2}\tau\sin\tau \;=\; \frac{\tau^4}{24} - \frac{\tau^6}{360} + \mathcal{O}(\tau^8),
+  \qquad
+  \int_0^\infty e^{-s\tau}\rho_{\mathrm{LW2}}(\tau)\,\dd\tau \;\equiv\; \frac{1}{s(1+s^2)^2},
+  \label{ch02:eq_rho_lw2}
+\end{equation}
+whose $\tau^4$ short-time suppression renders both $a_0$ and $a_1$ heat-kernel integrals UV-finite without dimensional regularization.
+
+In real three-dimensional space, replacing the bare $1/q^2$ Newtonian propagator by $G_{\mathrm{LW}}^{(2)}(q)$ removes the classical $1/r$ point singularity completely and produces a smooth harmonic core potential.
+
+\begin{workedderivation}{Double-Pole Contour Integration of the Regular Core Potential $V_{\mathrm{LW}}^{(2)}(r)$}
+Transforming $\widetilde{V}_{\mathrm{LW}}^{(2)}(\mathbf{q}) = -4\pi G_{\mathrm{ind}} m_1 m_2 / [\mathbf{q}^2(1 + \mathbf{q}^4/M_{\mathrm{UV}}^4)^2]$ back to position space gives the principal-value integral
+\begin{equation}
+  V_{\mathrm{LW}}^{(2)}(r) \;=\; -\frac{G_{\mathrm{ind}} m_1 m_2}{\pi\ii\,r}\,\mathrm{P.V.}\int_{-\infty}^{+\infty} \frac{e^{\ii\tilde{q}\rho}\,\dd\tilde{q}}{\tilde{q}(1 + \tilde{q}^4)^2},
+  \qquad
+  \tilde{q} \equiv \frac{q}{M_{\mathrm{UV}}},
+  \quad
+  \rho \equiv M_{\mathrm{UV}} r.
+  \label{ch02:eq_v_fourier}
+\end{equation}
+Closing the contour in the upper half-plane encloses the simple pole at $\tilde{q} = 0$ (contributing half-residue $+\ii\pi$) and two complex-conjugate \textbf{double poles} at $\tilde{q}_+ = e^{\ii\pi/4} = (1+\ii)/\sqrt{2}$ and $\tilde{q}_- = e^{3\ii\pi/4} = (-1+\ii)/\sqrt{2}$ ($\tilde{q}_\pm^4 = -1$). Expanding around any root $q_0 \in \{\tilde{q}_+, \tilde{q}_-\}$ in $\delta = \tilde{q} - q_0$:
+\begin{align}
+  \frac{1}{(1+\tilde{q}^4)^2} &= \frac{1}{16 q_0^6\,\delta^2}\!\left(1 - \frac{3}{q_0}\delta + \mathcal{O}(\delta^2)\right),
+  \qquad
+  \frac{e^{\ii\tilde{q}\rho}}{\tilde{q}} = \frac{e^{\ii q_0\rho}}{q_0}\!\left(1 + \left(\ii\rho - \frac{1}{q_0}\right)\delta + \mathcal{O}(\delta^2)\right), \nonumber\\
+  \operatorname{Res}_{\tilde{q} = q_0} f(\tilde{q}) &= \frac{e^{\ii q_0\rho}}{16 q_0^7}\!\left(\ii\rho - \frac{4}{q_0}\right) = \frac{e^{\ii q_0\rho}}{16}\bigl(\ii\rho\,q_0 - 4\bigr),
+\end{align}
+using $q_0^8 = +1 \implies q_0^{-7} = q_0$. Setting $x \equiv \rho/\sqrt{2} = M_{\mathrm{UV}} r / \sqrt{2}$ gives $\operatorname{Res}_{\tilde{q}_+} f + \operatorname{Res}_{\tilde{q}_-} f = 2\operatorname{Re}[\frac{e^{-x}(\cos x + \ii\sin x)}{16}(-(4+x) + \ii x)] = -\frac{e^{-x}}{2}[\cos x + \frac{x}{4}(\cos x + \sin x)]$, yielding the exact closed-form regular potential (verified against direct quadrature to $\EgPotQuadErr$):
+\begin{equation}
+  V_{\mathrm{LW}}^{(2)}(r) \;=\; -\frac{G_{\mathrm{ind}} m_1 m_2}{r}\left[1 - e^{-x}\!\left(\cos x + \frac{x}{4}(\cos x + \sin x)\right)\right],
+  \qquad
+  x \;\equiv\; \frac{M_{\mathrm{UV}} r}{\sqrt{2}}.
+  \label{ch02:eq_v_regular_closed}
+\end{equation}
+Expanding Eq.~\eqref{ch02:eq_v_regular_closed} as $x \to 0$ cancels both unity and $\mathcal{O}(x^2)$ identically ($e^{-x}[\cos x + \frac{x}{4}(\cos x + \sin x)] = 1 - \frac{3}{4}x + 0\cdot x^2 + \frac{1}{12}x^3 + \dots$), yielding a finite harmonic core with identically vanishing force at the origin:
+\begin{equation}
+  V_{\mathrm{LW}}^{(2)}(r) \;=\; -\frac{3}{4\sqrt{2}}\,G_{\mathrm{ind}} m_1 m_2 M_{\mathrm{UV}} + \frac{1}{24\sqrt{2}}\,G_{\mathrm{ind}} m_1 m_2 M_{\mathrm{UV}}^3\,r^2 + \mathcal{O}(r^3),
+  \qquad
+  \frac{3}{4\sqrt{2}} \;=\; \EgPotZeroCoeff.
+  \label{ch02:eq_v_core_limit}
+\end{equation}
+Meanwhile, in tree-level $2\to 2$ M\o ller scattering, $|\Delta\mathcal{M}/\mathcal{M}_{\mathrm{GR}}| = 2(q/M_{\mathrm{UV}})^4$ is suppressed to $\EgMollerLHCDev$ at LHC ($14\,\mathrm{TeV}$) and $\EgMollerSolDev$ at the solar limb, while trans-Planckian $\gamma\gamma \to \gamma\gamma$ scattering peaks smoothly at $\sqrt{s}/M_{\mathrm{UV}} = \EgGamGamPeakS$ before falling as $s^{-7}$ (ratio $\EgGamGamRatioTwo$ at $s = 2 M_{\mathrm{UV}}^2$).
+\end{workedderivation}
+
+\begin{workedderivation}{Partial Fractions, Closed-Form Euclidean Schwinger Propagator, and Dyson Graviton Bound}
+Setting $s_{\min} = 1$ and $z \equiv k_4^2 + \omega^2$, factoring $(1 + z^2)^2 = (z - \ii)^2(z + \ii)^2$, and matching local Laurent expansions at $z = 0$ and $z = \pm\ii$ yields the exact partial-fraction identity (verified numerically to $\MfPFErr$):
+\begin{equation}
+  \frac{1}{z(1 + z^2)^2}
+  \;=\; \frac{1}{z} - \frac{1}{2(z - \ii)} - \frac{1}{2(z + \ii)} + \frac{\ii}{4(z - \ii)^2} - \frac{\ii}{4(z + \ii)^2}.
+  \label{ch02:eq_pf_lw2}
+\end{equation}
+Closing the Euclidean Fourier contour $\frac{1}{2\pi}\int_{-\infty}^{+\infty}\dd k_4\,e^{\ii k_4\tau} G_{\mathrm{LW}}^{(2)}(k_4^2 + \omega^2)$ in the upper half-plane encloses the physical simple pole at $k_4 = \ii\omega$ and the complex-conjugate double poles at $k_4 = \ii p_\pm$ ($p_- \equiv \sqrt{\omega^2 - \ii}$, $p_+ = p_-^*$, $\operatorname{Re} p_\pm > 0$), giving the closed-form time-slice Schwinger function
+\begin{equation}
+  S_{\mathrm{LW}}^{(2)}(\tau; \omega) \;=\; \frac{e^{-\omega\tau}}{2\omega}
+    - \operatorname{Re}\!\left[\frac{e^{-p_-\tau}}{2 p_-} - \frac{\ii(1 + p_-\tau)}{8 p_-^3}\,e^{-p_-\tau}\right].
+  \label{ch02:eq_schwinger_closed}
+\end{equation}
+Because $\operatorname{Re} p_- > \omega$, the complex-pole subtraction decays strictly faster than the physical massless/light tail $e^{-\omega\tau}/(2\omega)$: on infrared time slices $\tau \in [14, 17]\sqrt{s_{\min}}$ ($\omega = 0.2$), the Euclidean Hankel floor shrinks to $\MfLWHankelIR$, confirming exponential infrared restoration of reflection positivity. Simultaneously, inverting the Laplace transform of Eq.~\eqref{ch02:eq_pf_lw2} term-by-term reproduces Eq.~\eqref{ch02:eq_rho_lw2}, $\rho_{\mathrm{LW2}}(\tau) = 2\sin\frac{\tau}{2}(\sin\frac{\tau}{2} - \frac{\tau}{2}\cos\frac{\tau}{2})$, which stays positive on $(0, 2\pi)$ and reverses sign at $\tau_* = 2\pi$ ($\rho'_{\mathrm{LW2}}(2\pi) = -\pi < 0$)---directly exposing the Lehmann--OS2 obstruction in worldline space and explaining why the non-perturbative ontology above $\mu_{\mathrm{floor}}$ relies on the OS2-positive discrete Voronoi floor (parametrized by the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, $\kappa_0 = 2$).
+
+Finally, in agreement with UWVD's absence of fundamental spin-2 gravitons ($N_{\mathrm{grav}} \equiv 0$, where $G_{\mathrm{LW}}^{(2)}$ describes exclusively the effective collective metric response below $M_{\mathrm{UV}}$), Dyson's single-graviton bound~\cite{Dyson2013} bounds the absorption probability of a single $1\,\mathrm{Hz}$ gravitational quantum across an entire Earth-mass ideal detector ($r_{s,\oplus} \approx 8.87\,\mathrm{mm}$, $\lambda_{1\,\mathrm{Hz}} \approx 3\times 10^8\,\mathrm{m}$) by
+\begin{equation}
+  P_{\mathrm{abs}} \;\lesssim\; \frac{r_{s,\oplus}}{\lambda_{1\,\mathrm{Hz}}} \;=\; \EgDysonPBound.
+  \label{ch02:eq_dyson_bound}
+\end{equation}
+Single-graviton spectroscopy is therefore physically inaccessible even at planetary scale, placing experimental discrimination squarely on macroscopic geometry (Part~I and Part~III) and mesoscopic standing-wave QGEM entanglement generated by the branch-dependent constrained Newtonian potential without radiative spin-2 gravitons (Chapter~11).
+\end{workedderivation}
+
+\subsection{All-Loop (\texorpdfstring{$L \ge 2$}{L >= 2}) Super-Renormalizability, Radiative Pole Stability, and Fakeon Optical Unitarity}
+\label{ch02:subsec_all_loop_unitarity}
+
+The ten-derivative covariant action~\eqref{ch02:eq_covariant_uv_action} renders gravity super-renormalizable to all perturbative loop orders, while projecting the complex-conjugate Lee--Wick poles via the non-analytic average-continuation (fakeon) contour prescription~\cite{Cutkosky1969,AnselmiPiva2018,Anselmi2026} enforces exact optical-theorem unitarity without negative-norm ghosts:
+
+\begin{theorem}[All-Loop Finiteness, Algebraic Ghost-Free Discriminant Ceiling, and Fakeon Unitarity]
+\label{ch02:thm_all_loop_fakeon}
+For the local covariant action~\eqref{ch02:eq_covariant_uv_action} with propagator $G_{\mathrm{LW}}^{(2)}(k) \sim k^{-10}$ and pure-gravity vertices scaling at most as $k^{10}$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{All-loop power counting:} By Euler's topological graph identity $V - I = 1 - L$, the superficial degree of UV divergence of any $L$-loop 1PI pure-gravity diagram is strictly independent of both vertex count $V$ and external leg count:
+  \begin{equation}
+    \omega(G) \;=\; 4 L - 10 I + 10 V \;=\; 10 - 6 L.
+    \label{ch02:eq_all_loop_power}
+  \end{equation}
+  Hence \emph{only} one-loop graphs diverge ($\omega = +4$, renormalizing only $\Lambda, R, C^2, R^2$); \emph{every} higher loop order $L \ge 2$ is UV-finite ($\omega = -2$ at $L = 2$, $\omega = -8$ at $L = 3$, $\omega = -14$ at $L = 4$). In particular, the two-loop Goroff--Sagnotti cubic-Weyl master integral~\cite{Goroff1986} has zero $1/\varepsilon$ pole and evaluates to $I_{\mathrm{GS}}^{(2)}[G_{\mathrm{LW}}^{(2)}] = \EgIGSLW$---$\EgIGSTighterPct\%$ tighter than under the retired quartic exponential counterexample $\mathcal{E}_2$ ($\EgIGSETwo$).
+  \item \textbf{Radiative pole splitting and exact ghost-free ceiling:} Including one-loop $C^2/R^2$ counterterms shifts the dimensionless inverse propagator ($u \equiv s_{\min} k^2$) to $P(u) = u[(1 + u^2)^2 + \epsilon_4 u]$. Any $|\epsilon_4| > 0$ splits the complex-conjugate double poles at $u = \pm\ii$ into four \emph{simple} complex-conjugate Lee--Wick / fakeon poles, remaining completely free of real Euclidean Stelle ghosts up to the exact algebraic discriminant ceiling:
+  \begin{equation}
+    |\epsilon_4| \;<\; \epsilon_{4,\mathrm{crit}} \;=\; \frac{16\sqrt{3}}{9} \;=\; \VTwoTwoEpsFourCrit.
+    \label{ch02:eq_eps4_crit_ch2}
+  \end{equation}
+  Even at the Planckian curvature of a regular black-hole de~Sitter core ($R_{\mathrm{core}}/M_{\mathrm{UV}}^2 = 1/16 = 0.0625$, Chapter~9), the curved-background shift sits $\VTwoTwoCoreMarginR\times$ ($\VTwoTwoCoreMarginLich\times$ for the Lichnerowicz tensor operator) below $\epsilon_{4,\mathrm{crit}}$.
+  \item \textbf{Fakeon optical-theorem unitarity across $s_{\mathrm{th}} = 2 M_{\mathrm{UV}}^2$:} Although the conjugate poles $(m_+^2, m_-^2) = (+\ii M_{\mathrm{UV}}^2, -\ii M_{\mathrm{UV}}^2)$ produce a real Landau pinch threshold at $s_{\mathrm{th}} = (m_+ + m_-)^2 = 2 M_{\mathrm{UV}}^2$ ($\lambda(s, m_+^2, m_-^2) = s^2 - 4 M_{\mathrm{UV}}^4$), replacing naive Feynman $+i\epsilon$ continuation (which generates an unphysical discontinuity $\EgOptNaiveLWIm$, or negative-norm ghost cut $\EgOptGhostIm$ for Pauli--Villars) by the non-analytic average-continuation (Anselmi--Piva fakeon) prescription $\mathcal{M}_{\mathrm{fakeon}}(s) = \frac{1}{2}[\mathcal{M}(s+\ii\epsilon) + \mathcal{M}(s-\ii\epsilon)]_{\text{heavy cuts}}$~\cite{Cutkosky1969,AnselmiPiva2018,Anselmi2026} annihilates every heavy-cut imaginary part to machine epsilon ($\le \EgOptFakeonRes$ at one loop, $\le \MfLoopTwoHeavyIm$ at two loops) while preserving $100\%$ of the physical massless Cutkosky cuts ($1/(16\pi)$ at one loop to error $\MfLoopOneErr$; $s/(512\pi^3)$ at two loops to relative error $\MfLoopTwoRelErr$), verifying $S^\dagger S = \mathbf{1}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Equation~\eqref{ch02:eq_all_loop_power} follows directly by substituting $V - I = 1 - L$ into $4L - 10I + 10V$. For Eq.~\eqref{ch02:eq_eps4_crit_ch2}, a real ghost root appears first when $f(u) \equiv (1+u^2)^2 + \epsilon_4 u$ develops a real double root $u_* \in \mathbb{R}$ obeying $f(u_*) = f'(u_*) = 0$. Solving $f'(u_*) = 4 u_*(1+u_*^2) + \epsilon_4 = 0 \implies \epsilon_4 = -4 u_*(1+u_*^2)$ and substituting into $f(u_*) = (1+u_*^2)(1 - 3 u_*^2) = 0$ yields $u_* = \pm 1/\sqrt{3}$ and $|\epsilon_4| = 4(1/\sqrt{3})(4/3) = 16\sqrt{3}/9 = \VTwoTwoEpsFourCrit$. For every $|\epsilon_4| < \epsilon_{4,\mathrm{crit}}$, $f(u) > 0$ across all $u \in \mathbb{R}$, keeping all four non-zero roots strictly complex-conjugate. Finally, Schwarz reflection $\mathcal{M}(s - \ii\epsilon) = [\mathcal{M}(s + \ii\epsilon)]^*$ above every heavy branch cut guarantees $\operatorname{Im}\frac{1}{2}[\mathcal{M}(s+\ii\epsilon) + \mathcal{M}(s-\ii\epsilon)] \equiv 0$, projecting heavy fakeon poles identically out of the asymptotic Fock space $\mathcal{H}_{\mathrm{phys}}$.
+\end{proof}
+
+\noindent\textit{Provenance and physical meaning---the fakeon as the local sum of all virtual waves at a point:} Only the mathematical average-continuation contour rule~\cite{Cutkosky1969,AnselmiPiva2018,Anselmi2026} for projecting heavy poles out of the asymptotic Hilbert space $\mathcal{H}_{\mathrm{phys}}$ borrows the fakeon prescription. The ten-derivative double-quartic wave filter $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + s_{\min}^2 k^4)^{-2}$ itself (structurally distinct from four-derivative real-pole Stelle--Anselmi gravity) and its physical ontology are native to UPD/UWVD. Subtracting the single propagating massless wave $1/k^2$ from $G_{\mathrm{LW}}^{(2)}(k)$ isolates the short-distance collective response:
+\begin{equation}
+  \Delta G_{\mathrm{fakeon}}(x - y) \;=\; \int \frac{\dd^4 k}{(2\pi)^4}\,\ee^{\ii k\cdot(x - y)}\,\frac{F_{\mathrm{LW}}^{(2)}(k^2) - 1}{k^2}.
+  \label{ch02:eq_fakeon_wave_sum}
+\end{equation}
+Equation~\eqref{ch02:eq_fakeon_wave_sum} expresses the fakeon physically as the \textbf{local superposition (sum) of all short-distance virtual vacuum waves meeting symmetrically at a given point $x$} inside an elementary 4D Voronoi four-volume of spatial extent $\sqrt{s_{\min}}$ and temporal width $\tau_{\mathrm{acausal}} = t_P/(2\sqrt{6})$. Because incoming (retarded) and outgoing (advanced) virtual modes superpose symmetrically at $x$, their average enters with $\operatorname{Im}\mathcal{M}_{\mathrm{fakeon}}^{\mathrm{heavy}} \equiv 0$: the sum forms no independent asymptotic particle and radiates zero net energy to infinity, acting strictly as a local dispersive vacuum response that saturates ultraviolet singularities.
+
+Table~\ref{ch02:tab_regulators_covariant} contrasts non-covariant 3D spatial-cutoff models, entire exponential cutoffs, lower-order rational Lee--Wick propagators, and the UWVD~v2.1 covariant double-quartic rational fakeon completion across all eight theoretical and empirical criteria.
+
+\begin{table}[!htbp]
+\centering
+\caption[Comparison of 3D non-covariant models and 4D covariant UV wave regulators]{Head-to-head structural audit contrasting non-covariant 3D spatial-cutoff models against four 4D covariant ultraviolet wave completions across BPS scalar elimination, tensor speed $c_T$, complex-$k_0$ boundedness at $R = 3$, Euclidean Schwinger positivity on {$[0.05, 16]$}, vacuum moment $I_0$, two-loop Goroff--Sagnotti convergence $I_{\mathrm{GS}}^{(2)}$, and induced-gravity channel count $N_G$.}
+\label{ch02:tab_regulators_covariant}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lccccccp{5.0cm}@{}}
+\toprule
+UV Model / Regulator & BPS Mode & $c_T = c_0$? & $\max|F(3e^{\ii\theta})|$ & $S(\tau;1)>0$ & $I_0$ fin. & $I_{\mathrm{GS}}^{(2)}$ & $N_G$ / Status \\
+\midrule
+3D spatial cutoff ($\lambda\neq 1$) & Superluminal & No & N/A & N/A & N/A & Div. & Excluded (GW170817 / BPS) \\
+$\mathcal{E}_2 = e^{-s_{\min}^2 k^4}$ & None & Yes & $\MfETwoMaxF$ & No ($\MfETwoMinS$) & Yes & $\MfETwoIGS$ & $42.54$ (retired; Wick blow-up) \\
+$\mathcal{E}_1 = e^{-s_{\min} k^2}$ & None & Yes & $\MfEOneMaxF$ & Yes & Yes & $4.456\times 10^{-6}$ & $37.70$ (retired; $90^\circ$ blow-up) \\
+$G_{\mathrm{LW}} = [k^2(1+s_{\min}^2 k^4)]^{-1}$ & None & Yes & $1.25\times 10^{-2}$ & Yes & No (log) & $1.958\times 10^{-5}$ & $24.00$ ($I_0$ diverges) \\
+\textbf{UWVD $G_{\mathrm{LW}}^{(2)}$ + Fakeon} & \textbf{None ($\lambda=1$)} & \textbf{Exact} & $\mathbf{\MfLWMaxF}$ & \textbf{Yes ($\MfLWMinS$)} & \textbf{Yes ($\MfIZeroExact$)} & $\mathbf{\EgIGSLW}$ & \textbf{$\EgNGExact$ (PASS ALL)} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ==============================================================================
+\section{Exact 3D BCC Wave Isotropy (\texorpdfstring{$4.88\times$}{4.88x}) and the 4D \texorpdfstring{$D_4$}{D\_4} Zero-\texorpdfstring{$\mathcal{O}(k^4)$}{O(k\textasciicircum 4)} Isotropy Theorem}
+\label{ch02:sec_isotropy_bcc_d4}
+
+With four-dimensional continuum covariance secured against the 3D BPS scalar, we now confront the second historic obstruction of discrete wave theories: \emph{rotational and Lorentz-symmetry breaking on a microscopic lattice.} Standard lattice gauge theory and discrete wave-capacity sketches default to simple cubic ($\mathbb{Z}^3$) or four-dimensional simple hypercubic ($\mathbb{Z}^4$) meshes, where coordinate axes become permanent privileged directions for wave propagation already at leading lattice-artifact order $\mathcal{O}(k^4)$. In this section, we prove mathematically and verify deterministically (Live DEC Experiments~2 and~9; Lean~4.36.0 Identities~5--7 and Ledger Check~1) that replacing Cartesian grids with circumcentric \textbf{3D BCC} and \textbf{4D $D_4$ (24-cell) Voronoi--Delaunay complexes} suppresses anisotropy in three dimensions by $4.88\times$ and \textbf{annihilates $\mathcal{O}(k^4)$ Euclidean $SO(4)$ directional anisotropy identically in four dimensions} (with passage to physical Lorentzian isotropy requiring Wick rotation of the 4D Euclidean complex).
+
+\subsection{3D BCC Voronoi--Delaunay vs.\ Simple Cubic Wave Isotropy (Experiment 2, Lean Identity 5)}
+\label{ch02:subsec_bcc_isotropy}
+
+On the periodic 3D BCC Voronoi--Delaunay complex constructed in Section~\ref{ch01:sec_dec_bcc} (unit-cell volume $1$, vertex density $n_V = 2$, circumcentric Hodge stars $\star_0 = \frac{1}{2}$, $\star_{1,\mathrm{ax}} = \frac{1}{8}$ on the $6$ axial links $\mathcal{A} = \{\pm\hat{\mathbf{e}}_1, \pm\hat{\mathbf{e}}_2, \pm\hat{\mathbf{e}}_3\}$, and $\star_{1,\mathrm{dg}} = \frac{3}{8}$ on the $8$ body-diagonal links $\mathcal{D} = \{(\pm\tfrac{1}{2}, \pm\tfrac{1}{2}, \pm\tfrac{1}{2})\}$), substituting a plane-wave 0-form Bloch eigenmode $\psi_v = e^{\ii\mathbf{k}\cdot\mathbf{x}_v}$ into the discrete wave operator $\Delta_0^{\mathrm{DEC}}\psi = \star_0^{-1} d_0^\top \star_1 d_0 \psi = \omega^2(\mathbf{k})\psi$ yields the exact closed-form BCC dispersion relation:
+\begin{equation}
+  \omega_{\mathrm{BCC}}^2(\mathbf{k})
+  \;=\; \frac{2}{\star_0}\left[
+    \star_{1,\mathrm{ax}}\sum_{j=1}^3 \bigl(1 - \cos k_j\bigr)
+    + \star_{1,\mathrm{dg}}\sum_{\sigma_2,\sigma_3 \in \{\pm 1\}} \!\left(1 - \cos\frac{k_1 + \sigma_2 k_2 + \sigma_3 k_3}{2}\right)
+  \right].
+  \label{ch02:eq_bcc_dispersion}
+\end{equation}
+For an apples-to-apples comparison at \textbf{identical vertex density} $n_V = 2$ per unit volume, a 3D simple cubic lattice requires spacing $a_{\mathrm{cub}} = 2^{-1/3} \approx 0.793701$, giving the exact cubic dispersion
+\begin{equation}
+  \omega_{\mathrm{cub}}^2(\mathbf{k}) \;=\; \frac{2}{a_{\mathrm{cub}}^2}\sum_{j=1}^3 \Bigl(1 - \cos\bigl(k_j a_{\mathrm{cub}}\bigr)\Bigr).
+  \label{ch02:eq_cubic_dispersion}
+\end{equation}
+
+\begin{theorem}[Exact 3D BCC Circumcentric Continuum Stiffness $c_0 \equiv 1$ (Lean~4.36.0 Identity~5)]
+\label{ch02:thm_bcc_stiffness}
+With the exact circumcentric truncated-octahedron Hodge stars $\star_0 = \frac{1}{2}$, $\star_{1,\mathrm{ax}} = \frac{1}{8}$, and $\star_{1,\mathrm{dg}} = \frac{3}{8}$ of Section~\ref{ch01:sec_dec_bcc}, the total vertex coordination stiffness and quadratic continuum dispersion coefficient satisfy identically over any ordered field $F$:
+\begin{equation}
+  6\star_{1,\mathrm{ax}} + 8\star_{1,\mathrm{dg}} \;=\; \frac{15}{4},
+  \qquad
+  2\star_{1,\mathrm{ax}}\!\left(\frac{1}{2}\right) + 8\star_{1,\mathrm{dg}}\!\left(\frac{1}{2}\right)\!\left(\frac{1}{4}\right) \;=\; \star_0 \;=\; \frac{1}{2}.
+  \label{ch02:eq_lean_thm6}
+\end{equation}
+Consequently, $\omega_{\mathrm{BCC}}^2(\mathbf{k}) = |\mathbf{k}|^2 + \mathcal{O}(k^4)$ reproduces the exact isotropic continuum wave speed $c_0 \equiv 1$ with zero tunable normalization factor. (Machine-checked in Lean~4.36.0 as \codeid{uwvd_bcc_voronoi_hodge_continuum_dispersion}.)
+\end{theorem}
+
+\begin{proof}
+Direct arithmetic evaluation gives $6(\frac{1}{8}) + 8(\frac{3}{8}) = \frac{6+24}{8} = \frac{30}{8} = \frac{15}{4}$ and $2(\frac{1}{8})(\frac{1}{2}) + 8(\frac{3}{8})(\frac{1}{8}) = \frac{1}{8} + \frac{3}{8} = \frac{1}{2} = \star_0$. Expanding $1 - \cos(\mathbf{k}\cdot\mathbf{d}) = \frac{1}{2}(\mathbf{k}\cdot\mathbf{d})^2 - \frac{1}{24}(\mathbf{k}\cdot\mathbf{d})^4 + \mathcal{O}(k^6)$ in Eq.~\eqref{ch02:eq_bcc_dispersion} uses $\sum_{j=1}^3 k_j^2 = |\mathbf{k}|^2$ (for the $3$ undirected axial pairs) and $\sum_{\sigma_2,\sigma_3=\pm 1}(\frac{k_1 + \sigma_2 k_2 + \sigma_3 k_3}{2})^2 = 4\cdot\frac{1}{4}(k_1^2 + k_2^2 + k_3^2) = |\mathbf{k}|^2$ (for the $4$ undirected diagonal pairs), yielding
+\begin{equation}
+  \omega_{\mathrm{BCC}}^2(\mathbf{k})
+  \;=\; \frac{2}{\star_0}\left[\star_{1,\mathrm{ax}}\frac{|\mathbf{k}|^2}{2} + \star_{1,\mathrm{dg}}\frac{|\mathbf{k}|^2}{2}\right] + \mathcal{O}(k^4)
+  \;=\; 4\left(\frac{1}{8} + \frac{3}{8}\right)\frac{|\mathbf{k}|^2}{2} + \mathcal{O}(k^4)
+  \;=\; |\mathbf{k}|^2 + \mathcal{O}(k^4).
+\end{equation}
+\end{proof}
+
+Why does the 3D BCC complex suppress directional wave-speed anisotropy by nearly a factor of five compared to the simple cubic lattice? Expanding Eq.~\eqref{ch02:eq_bcc_dispersion} explicitly to quartic order $\mathcal{O}(k^4)$ reveals a remarkable destructive interference between the axial and body-diagonal Voronoi shells! Using the exact algebraic identity
+\begin{equation}
+  \sum_{\sigma_2,\sigma_3 \in \{\pm 1\}} \bigl(k_1 + \sigma_2 k_2 + \sigma_3 k_3\bigr)^4
+  \;=\; 4\bigl(k_1^4 + k_2^4 + k_3^4\bigr) + 24\bigl(k_1^2 k_2^2 + k_1^2 k_3^2 + k_2^2 k_3^2\bigr)
+  \;=\; 12|\mathbf{k}|^4 - 8\sum_{j=1}^3 k_j^4,
+  \label{ch02:eq_bcc_quartic_id}
+\end{equation}
+we substitute $\star_0 = \frac{1}{2}$, $\star_{1,\mathrm{ax}} = \frac{1}{8}$, and $\star_{1,\mathrm{dg}} = \frac{3}{8}$ into the $-\frac{1}{24}(\mathbf{k}\cdot\mathbf{d})^4$ term of Eq.~\eqref{ch02:eq_bcc_dispersion}:
+\begin{align}
+  \delta\omega_{\mathrm{BCC}}^{(4)}(\mathbf{k})
+  &\;=\; -\frac{2}{24\star_0}\left[\frac{1}{8}\sum_{j=1}^3 k_j^4 + \frac{3}{8}\cdot\frac{1}{16}\left(12|\mathbf{k}|^4 - 8\sum_{j=1}^3 k_j^4\right)\right] \nonumber\\
+  &\;=\; -\frac{1}{6}\left[\frac{9}{32}\,|\mathbf{k}|^4 - \frac{1}{16}\sum_{j=1}^3 k_j^4\right]
+  \;=\; -\frac{3}{64}\,|\mathbf{k}|^4 + \frac{1}{96}\sum_{j=1}^3 k_j^4.
+  \label{ch02:eq_bcc_o4_explicit}
+\end{align}
+Compare the anisotropic cubic-harmonic coefficient $+\frac{1}{96}\sum_j k_j^4$ in Eq.~\eqref{ch02:eq_bcc_o4_explicit} against the density-matched simple cubic quartic term $-\frac{a_{\mathrm{cub}}^2}{12}\sum_j k_j^4 = -\frac{2^{-2/3}}{12}\sum_j k_j^4 \approx -\frac{1}{19.049}\sum_j k_j^4$: the ratio of anisotropic quartic amplitudes is $\frac{96}{19.049} = 5.04\times$! In \textbf{Live DEC Experiment~2} (\codeid{voronoi_dec_engine.py}), evaluating the exact phase speed $c_{\mathrm{eff}}(\mathbf{k}) = \omega(\mathbf{k})/|\mathbf{k}|$ along $[100]$, $[110]$, and $[111]$ confirms $c_{\mathrm{eff}}(0.01\hat{\mathbf{e}}_1) = 0.99999818$ in the continuum limit, and at the finite benchmark wavenumber $|\mathbf{k}| = 1.5\,\text{rad/unit}$ cuts directional anisotropy from $\uwvdIsoCubPct\%$ (Simple Cubic) down to $\uwvdIsoBccPct\%$ (3D BCC Voronoi--Delaunay)---an exact \textbf{$\uwvdIsoFactor\times$ anisotropy suppression} (Figure~\ref{ch01:fig_voronoi_wave_vortex}(a); cross-checked in Lean~4.36.0 Ledger Check~1, \codeid{ledger_exp2_exp3_thresholds}).
+
+\subsection{Exact 4D \texorpdfstring{$D_4$}{D\_4} (24-Cell) Euclidean \texorpdfstring{$SO(4)$}{SO(4)} Zero-\texorpdfstring{$\mathcal{O}(k^4)$}{O(k\textasciicircum 4)} Isotropy (Experiment 9, Lean Identities 6--7)}
+\label{ch02:subsec_d4_isotropy}
+
+While 3D BCC suppresses cubic anisotropy by $4.88\times$, an even sharper geometric cancellation occurs when we ascend to the four-dimensional Euclideanized Voronoi--Delaunay complex of Axiom~\ref{ch01:ax_substrate}: the \textbf{4D $D_4$ checkerboard root lattice}~\cite{ConwaySloane1999},
+\begin{equation}
+  D_4(a_{D_4}) \;\equiv\; \left\{a_{D_4}(n_1, n_2, n_3, n_4) \in a_{D_4}\mathbb{Z}^4 \;:\; n_1 + n_2 + n_3 + n_4 \equiv 0 \pmod{2}\right\}.
+  \label{ch02:eq_d4_lattice}
+\end{equation}
+The $D_4$ lattice is the unique densest lattice sphere packing in four Euclidean dimensions. Every vertex possesses $z = 24$ equidistant nearest neighbors at length $\sqrt{2}\,a_{D_4}$, namely all $24$ root vectors $\mathbf{e}_{ij}^{\sigma_1\sigma_2} = a_{D_4}(\sigma_1\hat{\mathbf{e}}_i + \sigma_2\hat{\mathbf{e}}_j)$ ($1 \le i < j \le 4$, $\sigma_1, \sigma_2 \in \{\pm 1\}$). Its circumcentric Voronoi cell is the \textbf{regular 24-cell}---a unique self-dual regular 4-polytope (having no analogue in any dimension $D \neq 4$!) bounded by $24$ congruent regular octahedra and possessing the Weyl symmetry group $W(F_4)$ of order $1{,}152$ (three times larger than the hypercubic symmetry group $B_4$ of order $384$). Because the index of $D_4$ inside $\mathbb{Z}^4$ is $2$, the fundamental Voronoi 4-volume is $V_4(D_4) = 2 a_{D_4}^4$. Matching unit 4D vertex density ($V_4 = 1$) against the 4D simple hypercubic lattice $\mathbb{Z}^4$ ($z = 8$, $a_{\mathrm{HC}} = 1$) fixes the exact density-matched spacing
+\begin{equation}
+  2\,a_{D_4}^4 \;=\; 1 \quad\Longrightarrow\quad a_{D_4} \;=\; 2^{-1/4} \;\approx\; 0.840896.
+  \label{ch02:eq_a_d4_matched}
+\end{equation}
+
+Summing the circumcentric Voronoi weights over all $12$ undirected nearest-neighbor pairs $\mathbf{e}_{ij}^{\pm} = a_{D_4}(\hat{\mathbf{e}}_i \pm \hat{\mathbf{e}}_j)$ ($1 \le i < j \le 4$) using the trigonometric identity $[1 - \cos(a+b)] + [1 - \cos(a-b)] = 2(1 - \cos a\cos b)$ yields the exact 4D $D_4$ Bloch--Floquet dispersion relation (normalized to continuum speed $c_0 \equiv 1$):
+\begin{equation}
+  \omega_{D_4}^2(\mathbf{k})
+  \;=\; \frac{2}{3\,a_{D_4}^2}\sum_{1 \le i < j \le 4}\Bigl(1 - \cos(k_i a_{D_4})\,\cos(k_j a_{D_4})\Bigr),
+  \label{ch02:eq_d4_dispersion}
+\end{equation}
+to be contrasted against the density-matched 4D Simple Hypercubic dispersion
+\begin{equation}
+  \omega_{\mathrm{HC}}^2(\mathbf{k}) \;=\; 2\sum_{i=1}^4 \bigl(1 - \cos k_i\bigr).
+  \label{ch02:eq_hc_dispersion}
+\end{equation}
+
+We now prove the centerpiece Euclidean isotropy theorems of UWVD~v2.1, both formally verified over arbitrary ordered commutative fields $F$ in Lean~4.36.0 (Identities~6 and~7).
+
+\begin{theorem}[Exact Zero-$\mathcal{O}(k^4)$ Euclidean $SO(4)$ Isotropy of 4D $D_4$ (24-Cell) Waves (Lean~4.36.0 Identity~6)]
+\label{ch02:thm_d4_exact_o4}
+For \emph{any} four-dimensional Euclidean wavevector $\mathbf{k} = (k_1, k_2, k_3, k_4) \in F^4$ over any commutative field $F$, the quartic Taylor coefficient of the 4D $D_4$ Voronoi--Delaunay dispersion~\eqref{ch02:eq_d4_dispersion} collapses identically into a purely \textbf{Euclidean $SO(4)$}-invariant function of $|\mathbf{k}|^2 = k_1^2 + k_2^2 + k_3^2 + k_4^2$:
+\begin{equation}
+  \frac{2}{3}\sum_{1 \le i < j \le 4}\!\left(-\frac{k_i^4 + 6 k_i^2 k_j^2 + k_j^4}{24}\right)
+  \;=\; -\frac{1}{12}\bigl(k_1^2 + k_2^2 + k_3^2 + k_4^2\bigr)^2
+  \;=\; -\frac{1}{12}\,|\mathbf{k}|^4.
+  \label{ch02:eq_lean_thm7}
+\end{equation}
+Consequently, the 4D $D_4$ dispersion obeys
+\begin{equation}
+  \omega_{D_4}^2(\mathbf{k}) \;=\; |\mathbf{k}|^2 \;-\; \frac{a_{D_4}^2}{12}\,|\mathbf{k}|^4 \;+\; \mathcal{O}\!\bigl(a_{D_4}^4 k^6\bigr),
+  \label{ch02:eq_d4_taylor}
+\end{equation}
+exhibiting \textbf{identically zero $\mathcal{O}(k^4)$ Euclidean $SO(4)$ rotational anisotropy}: directional phase-speed splitting enters only at sextic dispersion order ($\Delta c_{\mathrm{eff}}/c_0 \propto a_{D_4}^4 |\mathbf{k}|^4$). Passage from this Euclidean $SO(4)$ root-system 5-design isotropy to physical Lorentzian $SO^+(1,3)$ isotropy requires Wick rotation of the 4D Euclidean lattice. (Machine-checked in Lean~4.36.0 as \codeid{uwvd_4d_d4_voronoi_exact_o4_isotropy}.)
+\end{theorem}
+
+\begin{proof}
+Expanding $1 - \cos a\cos b$ to fourth order in $(a, b)$ gives
+\begin{align}
+  1 - \cos a\cos b
+  &\;=\; 1 - \left(1 - \frac{a^2}{2} + \frac{a^4}{24} - \dots\right)\!\left(1 - \frac{b^2}{2} + \frac{b^4}{24} - \dots\right) \nonumber\\
+  &\;=\; \frac{a^2 + b^2}{2} - \frac{a^4 + 6 a^2 b^2 + b^4}{24} + \mathcal{O}(6).
+  \label{ch02:eq_cos_cos_expand}
+\end{align}
+Summing the quadratic term over all $\binom{4}{2} = 6$ index pairs $1 \le i < j \le 4$ counts each $k_i^2$ exactly $3$ times, giving $\frac{2}{3}\cdot\frac{3}{2}\sum_{i=1}^4 k_i^2 = |\mathbf{k}|^2$ (exact $c_0 \equiv 1$). Summing the quartic term over all $6$ pairs similarly counts each $k_i^4$ exactly $3$ times and each cross-term $6 k_i^2 k_j^2$ once:
+\begin{align}
+  \frac{2}{3}\sum_{1 \le i < j \le 4}\!\left(-\frac{k_i^4 + 6 k_i^2 k_j^2 + k_j^4}{24}\right)
+  &\;=\; -\frac{1}{36}\left(3\sum_{i=1}^4 k_i^4 + 6\sum_{1 \le i < j \le 4} k_i^2 k_j^2\right) \nonumber\\
+  &\;=\; -\frac{1}{12}\left(\sum_{i=1}^4 k_i^4 + 2\sum_{1 \le i < j \le 4} k_i^2 k_j^2\right)
+  \;=\; -\frac{1}{12}\left(\sum_{i=1}^4 k_i^2\right)^2.
+\end{align}
+Reinstating $a_{D_4}$ via $k_i \to k_i a_{D_4}$ and dividing by $a_{D_4}^2$ yields Eq.~\eqref{ch02:eq_d4_taylor} identically!
+\end{proof}
+
+\begin{theorem}[Strict $\mathcal{O}(k^4)$ Euclidean $SO(4)$ Breaking of the 4D Simple Hypercubic Lattice (Lean~4.36.0 Identity~7)]
+\label{ch02:thm_hc_breaks_o4}
+In sharp contrast to Theorem~\ref{ch02:thm_d4_exact_o4}, the quartic Taylor term $-\frac{1}{12}\sum_{i=1}^4 k_i^4$ of the 4D Simple Hypercubic dispersion~\eqref{ch02:eq_hc_dispersion} differs from the $SO(4)$-invariant quartic term $-\frac{1}{12}|\mathbf{k}|^4$ by the exact algebraic anisotropy defect
+\begin{equation}
+  \left(-\frac{1}{12}\sum_{i=1}^4 k_i^4\right) - \left(-\frac{1}{12}\Bigl(\sum_{i=1}^4 k_i^2\Bigr)^2\right)
+  \;=\; +\frac{1}{6}\sum_{1 \le i < j \le 4} k_i^2 k_j^2,
+  \label{ch02:eq_lean_thm8}
+\end{equation}
+which vanishes along coordinate axes $[1000]$ and attains its strictly positive maximum $+\frac{1}{16}|\mathbf{k}|^4$ along the body diagonal $[1111]$, generating permanent $\mathcal{O}(k^2)$ directional wave-speed splitting $\Delta c_{\mathrm{eff}}/c_0 \simeq \frac{1}{32}|\mathbf{k}|^2$ across $[1000]$ vs.\ $[1111]$. (Machine-checked in Lean~4.36.0 as \codeid{uwvd_4d_hypercubic_breaks_o4_isotropy}.)
+\end{theorem}
+
+\begin{proof}
+Expanding $|\mathbf{k}|^4 = \sum_{i=1}^4 k_i^4 + 2\sum_{i<j} k_i^2 k_j^2$ gives $\frac{1}{12}(|\mathbf{k}|^4 - \sum_i k_i^4) = \frac{1}{6}\sum_{i<j} k_i^2 k_j^2$, establishing Eq.~\eqref{ch02:eq_lean_thm8} identically over any commutative field $F$. Along $[1111]$ ($k_i = |\mathbf{k}|/2$), $\frac{1}{6}\cdot 6\cdot(|\mathbf{k}|^4/16) = \frac{1}{16}|\mathbf{k}|^4$, yielding $c_{\mathrm{eff}}([1111]) - c_{\mathrm{eff}}([1000]) \simeq \frac{1}{2}\cdot\frac{1}{16}|\mathbf{k}|^2 = \frac{1}{32}|\mathbf{k}|^2 > 0$.
+\end{proof}
+
+Notice why Theorem~\ref{ch02:thm_d4_exact_o4} reflects a distinctive group-theoretic property of four-dimensional Euclidean geometry: in $D = 3$, the unique degree-4 $O_h$-invariant tensor still leaves one independent cubic harmonic $\sum_i k_i^4$ (which BCC suppresses by $4.88\times$ via axial/diagonal cancellation, without vanishing completely); in $D = 4$, the 24 root vectors of $D_4$ form a spherical 5-design whose Weyl symmetry group $W(F_4)$ admits \textbf{no independent degree-4 harmonic invariant} other than $|\mathbf{k}|^4$ itself. Thus, $D = 4$ is the unique dimension below $D = 8$ ($E_8$) in which a regular Voronoi--Delaunay lattice eliminates $\mathcal{O}(k^4)$ Euclidean $SO(4)$ anisotropy \emph{identically} (with passage to physical Lorentzian isotropy requiring Wick rotation of the 4D Euclidean complex).
+
+\textbf{Live DEC Experiment~9} (\codeid{verify_uwvd_v2_10exp_master.py}) evaluates Eqs.~\eqref{ch02:eq_d4_dispersion} and~\eqref{ch02:eq_hc_dispersion} numerically across all four inequivalent 4D Euclidean crystallographic directions $[1000]$, $[1100]$, $[1110]$, and $[1111]$ at matched 4D vertex density ($a_{D_4} = 0.840896$):
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item At high wavenumber $|\mathbf{k}| = 1.5$, 4D Simple Hypercubic wave-speed anisotropy reaches $\uwvdFourDHcPct\%$, whereas 4D $D_4$ (24-cell) anisotropy drops to just $\uwvdFourDDfourPct\%$---a \textbf{$39.25\times$} ($\uwvdFourDFactor\times$) suppression!
+  \item At lower wavenumber $|\mathbf{k}| = 0.4$, Hypercubic anisotropy scales slowly as $k^2$ ($0.500487\%$), whereas 4D $D_4$ anisotropy drops as $k^4$ down to $0.000891\%$---a substantial \textbf{$561.7\times$} ($\uwvdFourDFactorLowK\times$) suppression. The scaling ratio $561.7 / 39.25 = 14.31$ tracks the exact theoretical $(1.5/0.4)^2 = 14.06$ $k^4$-vs-$k^2$ law cleanly.
+\end{itemize}
+Furthermore, when translational lattice order is randomized into a four-dimensional Poisson--Delaunay ensemble ($\langle z_4 \rangle = \FlVorZFour \pm 6.39$, matching Meijering's exact 4D theorem $340/9 = \FlVorZExact$~\cite{Meijering1953}), statistical $SO(4)$ isotropy holds to $\FlVorAnisoHalf\%$ at $k\ell_{\mathrm{rms}} = 0.5$ ($\FlVorAnisoTwo\%$ vs.\ hypercubic $\FlCubAnisoTwo\%$ at $k\ell_{\mathrm{rms}} = 2.0$), while the unique local two-plus-three-step Symanzik holonomy improvement eliminates both $\mathcal{O}(k^4)$ and $\mathcal{O}(k^6)$ isotropic dispersion errors, reducing RMS propagator error against $G_{\mathrm{LW}}^{(2)}(k)$ to $\VTwoPropRmsOne\%$ across $k\ell_{\mathrm{rms}} \le 1$.
+
+\begin{workedderivation}{Sextic $\mathcal{O}(k^6)$ $D_4$ Anisotropy Law and 4D Poisson--Delaunay Symanzik $[2/4]$ Closure}
+\textbf{Part 1 --- Exact $\mathcal{O}(k^6)$ Scaling of 4D $D_4$ Wave-Speed Anisotropy.} Extending Eq.~\eqref{ch02:eq_cos_cos_expand} to sixth order in $(a, b)$ yields the sextic term $+\frac{1}{720}(a^6 + 15 a^4 b^2 + 15 a^2 b^4 + b^6)$. Summing over all $6$ index pairs $1 \le i < j \le 4$ with prefactor $\frac{2}{3} a_{D_4}^4$ across all four inequivalent crystallographic rays $[1000]$, $[1111]$, $[1110]$, and $[1100]$ produces exact rational coefficients:
+\begin{align}
+  \delta\omega_{D_4}^{(6)}\bigl([1000]\bigr) &\;=\; \frac{2}{3}\cdot\frac{3}{720}\,a_{D_4}^4 k^6 \;=\; \frac{1}{360}\,a_{D_4}^4 k^6, \nonumber\\
+  \delta\omega_{D_4}^{(6)}\bigl([1111]\bigr) &\;=\; \frac{2}{3}\cdot 6\cdot\frac{32}{64\cdot 720}\,a_{D_4}^4 k^6 \;=\; \frac{1}{360}\,a_{D_4}^4 k^6, \nonumber\\
+  \delta\omega_{D_4}^{(6)}\bigl([1110]\bigr) &\;=\; \frac{2}{3}\cdot\frac{11/3}{720}\,a_{D_4}^4 k^6 \;=\; \frac{11}{3240}\,a_{D_4}^4 k^6, \nonumber\\
+  \delta\omega_{D_4}^{(6)}\bigl([1100]\bigr) &\;=\; \frac{2}{3}\cdot\frac{9/2}{720}\,a_{D_4}^4 k^6 \;=\; \frac{1}{240}\,a_{D_4}^4 k^6.
+  \label{ch02:eq_d4_o6_rays}
+\end{align}
+Remarkably, along $[1000]$ and $[1111]$ even the $\mathcal{O}(k^6)$ dispersion coefficients coincide identically (splitting only at $\mathcal{O}(k^8)$, explaining why the blue solid and green dashed curves in Figure~\ref{ch02:fig_4d_casimir_panel}(b) remain visually superposed all the way to $|\mathbf{k}| = 2.2$). Across the full $4\mathrm{D}$ directional sphere, the extremal sextic splitting occurs between $[1100]$ and $[1000]/[1111]$ with exact closed-form phase-speed amplitude (recalling $a_{D_4}^4 = \frac{1}{2}$ at unit 4D vertex density):
+\begin{equation}
+  \frac{\delta c_{\mathrm{eff}}^{D_4}}{c_0}\Big|_{[1100]-[1000]}
+  \;\simeq\; \frac{1}{2}\left(\frac{1}{240} - \frac{1}{360}\right) a_{D_4}^4 k^4
+  \;=\; \frac{a_{D_4}^4}{1440}\,k^4
+  \;=\; \frac{k^4}{2880}.
+  \label{ch02:eq_d4_o6_aniso}
+\end{equation}
+Evaluating Eq.~\eqref{ch02:eq_d4_o6_aniso} at $|\mathbf{k}| = 0.4$ predicts $(0.4)^4 / 2880 = 8.889\times 10^{-6} = 0.000889\%$, matching Live Experiment~9's exact numerical result $0.000891\%$ to three significant figures!
+
+\textbf{Part 2 --- Exact 4D Poisson--Delaunay Symanzik $[2/4]$ Cell Closure.} On an isotropic four-dimensional random Poisson--Delaunay complex averaged over the unit three-sphere $S^3 \subset \mathbb{R}^4$ with Haar measure $\dd\mu_{S^3}(\theta) = \frac{2}{\pi}\sin^2\theta\,\dd\theta$, the exact even angular moments are $(n_1, n_2, n_3) = (\frac{1}{4}, \frac{1}{8}, \frac{5}{64})$, giving the sphere-averaged phase factor $\langle e^{\ii\mathbf{k}\cdot\boldsymbol{\ell}}\rangle_{S^3} = 2 J_1(k\ell)/(k\ell)$ and bare nearest-neighbor Laplacian symbol
+\begin{equation}
+  \lambda_1(k^2) \;=\; c_0 k^2\left(1 - \frac{\mu_4}{24} k^2 + \frac{\mu_6}{1152} k^4 + \mathcal{O}(k^6)\right),
+  \qquad
+  \mu_{2m} \;\equiv\; \frac{\langle \ell^{2m} \rangle}{\langle \ell^2 \rangle}.
+  \label{ch02:eq_bare_L1_s3}
+\end{equation}
+Forming the local two-plus-three-step Symanzik operator $\widehat{L}_{\mathrm{imp}} = \widehat{L}_1 + \alpha_2\widehat{L}_1^2 + \alpha_3\widehat{L}_1^3$ expands as
+\begin{equation}
+  \frac{\lambda_{\mathrm{imp}}(k^2)}{c_0 k^2}
+  \;=\; 1 + \left(\alpha_2 c_0 - \frac{\mu_4}{24}\right) k^2
+        + \left(\frac{\mu_6}{1152} - \frac{\alpha_2 c_0 \mu_4}{12} + \alpha_3 c_0^2\right) k^4 + \mathcal{O}(k^6).
+\end{equation}
+Annihilating both $\mathcal{O}(k^2)$ and $\mathcal{O}(k^4)$ brackets uniquely fixes $\alpha_2^* = \mu_4/(24 c_0) = \VTwoSymAlphaTwo$ and $\alpha_{3,\mathrm{crit}} = (4\mu_4^2 - \mu_6)/(1152 c_0^2) = \VTwoSymAlphaThree$ (across five real $\mathbb{R}^4$ ensembles with $\langle z_4\rangle = \VTwoSymZFour$, $\tilde{\mu}_4 = \VTwoSymMuFour$, $\tilde{\mu}_6 = \VTwoSymMuSix$), cutting maximum dispersion error across $k\ell_{\mathrm{rms}} \le 1$ from $\VTwoBareDispErr\%$ down to $\VTwoSymDispErr\%$. Dressing emitter and absorber vertices with the local fourth-order cell Helmholtz filter $[1 + s_{\min}^2(\widehat{L}_{\mathrm{imp}}/c_0)^2]\phi_{\mathrm{cell}} = \phi_{\mathrm{bare}}$ then produces
+\begin{equation}
+  G_{4\mathrm{D}}^{\mathrm{imp}}(k) \;=\; \frac{\bigl|F_{\mathrm{cell}}^{\mathrm{imp}}(k)\bigr|^2}{\lambda_{\mathrm{imp}}(k^2)}
+  \;=\; \frac{1}{c_0 k^2\bigl(1 + s_{\min}^2 k^4\bigr)^2}\bigl[1 + \mathcal{O}(k^6)\bigr],
+  \label{ch02:eq_symanzik_prop}
+\end{equation}
+deriving the continuum double-quartic fakeon propagator $G_{\mathrm{LW}}^{(2)}(k)$ directly from four-dimensional Voronoi--Delaunay cell kinematics!
+\end{workedderivation}
+
+Table~\ref{ch02:tab_isotropy_exp2_exp9} summarizes Experiments~2 and~9 side by side, and Figure~\ref{ch02:fig_4d_casimir_panel}(b) visually demonstrates the near-total overlap of the 4D $D_4$ $[1000]$ and $[1111]$ phase-speed curves against the wide split of the 4D hypercubic lattice.
+
+\begin{table}[!htbp]
+\centering
+\caption[3D BCC (Exp 2) and 4D $D_4$ (Exp 9) wave-speed isotropy benchmark against cubic lattices]{Live deterministic wave-speed isotropy audit comparing circumcentric Voronoi--Delaunay complexes (3D BCC, Exp~2; 4D $D_4$ 24-cell Euclidean $SO(4)$, Exp~9) against density-matched Cartesian lattices ($\mathbb{Z}^3, \mathbb{Z}^4$), corresponding to Lean~4.36.0 Identities~5--7 and Ledger Check~1.}
+\label{ch02:tab_isotropy_exp2_exp9}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccccp{5.0cm}@{}}
+\toprule
+Complex Comparison & Dimension & Leading Defect & Benchmark $|\mathbf{k}|$ & Voronoi Aniso. & Cubic Aniso. & Suppression Factor \\
+\midrule
+3D BCC vs.\ Simple Cubic (Exp~2) & $D = 3$ & $\mathcal{O}(k^4)$ ($5\times$ smaller) & $1.5$ & $\uwvdIsoBccPct\%$ & $\uwvdIsoCubPct\%$ & $\uwvdIsoFactor\times$ (Lean Id~5; LC~1) \\
+4D $D_4$ (24-cell) vs.\ Hypercubic (Exp~9) & $D = 4$ & \textbf{Exact Eucl.\ $SO(4)$ $\mathcal{O}(k^4) \equiv 0$} & $1.5$ & $\uwvdFourDDfourPct\%$ & $\uwvdFourDHcPct\%$ & $39.25\times$ ($\uwvdFourDFactor\times$; Lean Ids~6--7) \\
+4D $D_4$ (24-cell) vs.\ Hypercubic (Exp~9) & $D = 4$ & $\mathcal{O}(k^6)$ vs.\ $\mathcal{O}(k^4)$ & $0.4$ & $0.000891\%$ & $0.500487\%$ & $561.7\times$ ($\uwvdFourDFactorLowK\times$; $k^4$ vs.\ $k^2$) \\
+4D Poisson--Delaunay vs.\ Hypercubic & $D = 4$ & Statistical $SO(4)$ & $k\ell_{\mathrm{rms}} = 2.0$ & $\FlVorAnisoTwo\%$ & $\FlCubAnisoTwo\%$ & $>50\times$ (Meijering $\langle z_4 \rangle = \FlVorZExact$) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_uwvd_08_hopfion_breathing_4d_casimir.png}
+  \caption[Live 4D $D_4$ (24-cell) Euclidean $SO(4)$ isotropy, Casimir UV saturation, and Faddeev--Niemi shock preview]{Three-panel live output of Experiments~8, 9, and~10 (\codeid{verify_uwvd_v2_10exp_master.py}): (a)~preview of Experiment~8 gauge-invariant Faddeev--Niemi radial breathing ($\omega = \uwvdBreathOmega$ vs.\ exact $\sqrt{2} = \uwvdBreathOmegaExact$) and $-35\%$ radial collapse shock rebound ($R_{\min} = \uwvdShockRmin$, analyzed in full in Chapter~3); (b)~Experiment~9 exact 4D $D_4$ (24-cell) Voronoi--Delaunay Euclidean $SO(4)$ phase speed along {$[1000]$} (solid blue) and {$[1111]$} (dashed green) lying visually indistinguishable on top of one another due to exact $\mathcal{O}(k^4) \equiv 0$ Euclidean isotropy (Theorem~\ref{ch02:thm_d4_exact_o4}), contrasting sharply with the $39.25\times$ wider splitting of 4D Simple Hypercubic {$[1000]$} vs.\ {$[1111]$}; (c)~Experiment~10 discrete Casimir wave-channel force magnitude $|F_{\mathrm{Cas}}(d)|$ regulated by the canonical 4D double-quartic rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + s_{\min}^2 k^4)^{-2}$ recovering standard $\pi^2/(240 d^4)$ at $d/\sqrt{s_{\min}} = 20$ (ratio $\uwvdCasIrRatioF$) while saturating smoothly past the finite peak turnover at $d/\sqrt{s_{\min}} = \uwvdCasPeakD$ (Section~\ref{ch02:sec_casimir_uv}).}
+  \label{ch02:fig_4d_casimir_panel}
+\end{figure}
+
+% ==============================================================================
+\section{Consistency Benchmarks: Symplectic BSW Wave-Packet Refraction and Discrete BCC \texorpdfstring{$1/r^2$}{1/r\textasciicircum 2} Poisson Green's Function}
+\label{ch02:sec_refraction_newton}
+
+Having proved that circumcentric Voronoi--Delaunay wave operators achieve exact continuum speed ($c_0 \equiv 1$) and suppress discrete lattice anisotropy by up to $561.7\times$, we now address the third dynamical question of Section~\ref{ch02:sec_opening} through two explicit \textbf{numerical consistency benchmarks and illustrations} under stated weak-field postulates: (i)~verifying that symplectic BSW wave-packet evolution on a 3D BCC complex around a \emph{prescribed} Cayley--M\"obius capacity profile $C_v$ (Experiment~4) reproduces both attractive optical deflection and longitudinal Shapiro lag under the optical-metric postulate $n_v = C_v^{-2}$; and (ii)~verifying that exact inversion of the discrete circumcentric BCC Poisson Green's function (Experiment~7) under the static DEC capacity-energy functional recovers an isotropic $1/r$ interaction potential ($1/r^2$ force scaling) across $221{,}184$ vertices prior to the one-loop induced-gravity derivation of Einstein's equations in Section~\ref{ch02:sec_emergent_einstein}.
+
+\subsection{Consistency Benchmark: Symplectic BSW Wave-Packet Refraction and Shapiro Lag (Experiment 4)}
+\label{ch02:subsec_exp4_refraction}
+
+As a direct numerical consistency illustration of the optical-metric postulate ($n_v = C_v^{-2}$) and symplectic BSW wave mechanics (Proposition~\ref{ch01:prop_symplectic_dec}), \textbf{Live DEC Experiment~4} (\codeid{voronoi_dec_engine.py}) builds the exact $L = 6$ periodic 3D BCC Voronoi--Delaunay complex ($N_V = 2 \times 6^3 = 432$ vertices, $N_E = 3{,}024$ edges, $N_T = 2{,}592$ tetrahedra) with all circumcentric Hodge stars $\star_0, \star_1$ computed from vertex coordinates. A \emph{prescribed} static optical capacity well centered at $\mathbf{x}_c = (3.0, 3.0, 3.0)$ with smoothed core width $r_0^{\mathrm{core}} = 0.85$ and effective coupling $G M_{\mathrm{eff}} = 0.22$ implements the Cayley--M\"obius profile of Eq.~\eqref{ch01:eq_exact_C_iso}:
+\begin{equation}
+  u_v \;=\; \frac{G M_{\mathrm{eff}}}{\sqrt{|\mathbf{x}_v - \mathbf{x}_c|_{T^3}^2 + (0.85)^2}},
+  \qquad
+  C_v \;=\; \frac{1 - u_v/2}{1 + u_v/2},
+  \qquad
+  c_{\mathrm{loc},v}^2 \;=\; C_v^4.
+  \label{ch02:eq_exp4_capacity}
+\end{equation}
+At the center of the closed-vortex well, the vacuum capacity dips to $C_{\min} = \uwvdRefrCmin$, raising the local optical refractive index to $n_{\max} = C_{\min}^{-2} = 1.683$.
+
+A localized Gaussian wave packet of width $\sigma = 0.65$ and carrier wavenumber $k_x = 4\pi/L = 2.094\,\text{rad/unit}$ is initialized at $\mathbf{x}_0 = (1.5, 4.15, 3.0)$---impact parameter $b = 1.15$ above the vortex core---and launched along the $+x$ direction:
+\begin{equation}
+  \psi_v(0) \;=\; e^{-|\mathbf{x}_v - \mathbf{x}_0|^2/(2\sigma^2)}\cos\bigl(k_x(x_v - x_0)\bigr),
+  \qquad
+  \dot{\psi}_v(0) \;=\; c_{\mathrm{loc},v}\,k_x\,e^{-|\mathbf{x}_v - \mathbf{x}_0|^2/(2\sigma^2)}\sin\bigl(k_x(x_v - x_0)\bigr).
+  \label{ch02:eq_exp4_init}
+\end{equation}
+We evolve two identical runs---one in free flat space ($C_v \equiv 1$) and one in the vortex capacity well~\eqref{ch02:eq_exp4_capacity}---for $180$ relational steps ($\Delta\lambda = 0.015$, total interval $\lambda = 2.70$) using the exact symplectic St\"ormer--Verlet integrator of Proposition~\ref{ch01:prop_symplectic_dec} (Eq.~\eqref{ch01:eq_verlet_dec}), tracking the circular-mean wave-energy centroid $(x_c(\lambda), y_c(\lambda))$ weighted by local wave energy density $w_v = \frac{1}{2}(\star_{0,v}/C_v^4)\dot{\psi}_v^2 + \frac{1}{2}\star_{0,v} k_x^2 \psi_v^2$.
+
+The live simulation produces three unambiguous, zero-parameter dynamical signatures (Figure~\ref{ch01:fig_voronoi_wave_vortex}(c) and Table~\ref{ch02:tab_exp4_exp7}):
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Exact symplectic Hamiltonian conservation:} Relative total wave-energy drift remains tiny across the full $180$-step trajectory: $|\Delta H / H_0| = 3.705\times 10^{-5}$ in flat space and $\uwvdRefrDrift$ inside the curved vortex well, confirming zero numerical dissipation or spurious energy injection.
+  \item \textbf{Attractive optical gravitational deflection ($\Delta y < 0$):} Because the lower edge of the wave packet samples deeper capacity depletion ($C < 1$, slower $c_{\mathrm{loc}} = C^2 c_0$) than its upper edge, the wavefront tilts dynamically toward the vortex center at $y = 3.0$, deflecting the centroid downward by $\Delta y = y_{\mathrm{vort}} - y_{\mathrm{free}} = \uwvdRefrDy$ lattice units!
+  \item \textbf{Simultaneous longitudinal Shapiro time delay ($\Delta x < 0$):} Because $c_{\mathrm{loc}} = C^2 c_0 < c_0$ everywhere inside the prescribed well (Lean Identity~2), the refracted packet lags strictly behind its free-space twin along the propagation axis by $\Delta x = x_{\mathrm{vort}} - x_{\mathrm{free}} = \uwvdRefrDx$ lattice units.
+\end{enumerate}
+
+\subsection{Consistency Benchmark: Discrete BCC Poisson Green's Function on \texorpdfstring{$221{,}184$}{221,184} Vertices (Experiment 7, Ledger Check 3)}
+\label{ch02:subsec_exp7_newton}
+
+To benchmark how the discrete circumcentric BCC Hodge--de~Rham Laplacian reproduces the continuum inverse-square interaction under the static weak-field capacity postulate, consider two localized closed-vortex energy densities $\rho_1(\mathbf{x})$ and $\rho_2(\mathbf{x})$ sourcing weak vacuum capacity depletion $\delta C(\mathbf{x}) \equiv 1 - C(\mathbf{x}) \ll 1$ governed by the postulated static DEC wave-capacity energy functional (whose continuum origin is derived from one-loop standing-wave variation in Section~\ref{ch02:sec_emergent_einstein}):
+\begin{equation}
+  \mathcal{E}[\delta C]
+  \;=\; \frac{c_0^4}{8\pi G_{\mathrm{ind}}}\left[
+    \frac{1}{2}\bigl\langle d_0\delta C,\; d_0\delta C \bigr\rangle_{\star_1}
+    - \frac{4\pi G_{\mathrm{ind}}}{c_0^2}\bigl\langle \rho_1 + \rho_2,\; \delta C \bigr\rangle_{\star_0}
+  \right],
+  \label{ch02:eq_capacity_energy_func}
+\end{equation}
+where the negative sign of the source term reflects that depleting capacity ($\delta C > 0$, slowing internal vortex clocks by $C = 1 - \delta C$) lowers the rest energy $E_{\mathrm{vort}} = \int C(\mathbf{x})\rho(\mathbf{x}) c_0^2\,\dd^3 x$ of every closed vortex sitting inside the well! Varying Eq.~\eqref{ch02:eq_capacity_energy_func} with respect to $\delta C$ gives the exact discrete circumcentric Poisson equation
+\begin{equation}
+  \bigl(d_0^\top \star_1 d_0\bigr)\,\delta C \;=\; \frac{4\pi G_{\mathrm{ind}}}{c_0^2}\,\star_0\bigl(\rho_1 + \rho_2\bigr)
+  \quad\Longleftrightarrow\quad
+  \Delta_0^{\mathrm{DEC}}\,\delta C \;=\; \frac{4\pi G_{\mathrm{ind}}}{c_0^2}\bigl(\rho_1 + \rho_2\bigr).
+  \label{ch02:eq_dec_poisson}
+\end{equation}
+Substituting the linear superposition solution $\delta C = \delta C_1 + \delta C_2$ back into the on-shell energy functional~\eqref{ch02:eq_capacity_energy_func} separates identically into position-independent self-energies plus the mutual gravitational interaction potential:
+\begin{equation}
+  \mathcal{E}_{\mathrm{on\text{-}shell}}
+  \;=\; \mathcal{E}_{\mathrm{self},1} + \mathcal{E}_{\mathrm{self},2} + E_{\mathrm{int}}(\mathbf{r}),
+  \qquad
+  E_{\mathrm{int}}(\mathbf{r}) \;=\; -4\pi G_{\mathrm{ind}} m_1 m_2\,G_{\mathrm{DEC}}(\mathbf{r}),
+  \label{ch02:eq_Eint_green}
+\end{equation}
+where $G_{\mathrm{DEC}}(\mathbf{r})$ is the exact discrete Green's function of the circumcentric 3D BCC Hodge--de~Rham Laplacian $\mathbf{L}_0 \equiv d_0^\top \star_1 d_0$. Notice the decisive negative sign: because the interaction energy is $-\frac{1}{2}$ times the positive overlap energy, moving two closed vortices closer together increases their shared capacity depletion and lowers total field-plus-vortex energy---making gravity strictly \textbf{attractive}!
+
+\begin{workedderivation}{Exact $2\times 2$ Bloch--Fourier Inversion of the Circumcentric $L = 48$ BCC Poisson Operator}
+To test whether $G_{\mathrm{DEC}}(\mathbf{r})$ reproduces the exact continuum $1/(4\pi r)$ law---and thus an isotropic $1/r^2$ Newtonian force---directly on a large 3D Voronoi--Delaunay complex without finite-size distortion, \textbf{Live DEC Experiment~7} (\codeid{verify_uwvd_v2_10exp_master.py}) solves Eq.~\eqref{ch02:eq_dec_poisson} exactly on the periodic $L = 48$ BCC complex:
+\begin{equation}
+  N_V \;=\; 2 \times 48^3 \;=\; \uwvdNewtNv,
+  \qquad
+  N_E \;=\; 7 N_V \;=\; 1{,}548{,}288,
+  \qquad
+  N_T \;=\; 6 N_V \;=\; 1{,}327{,}104.
+  \label{ch02:eq_exp7_mesh}
+\end{equation}
+Because the BCC lattice decomposes into two interleaved cubic sublattices $A$ (integer sites $\mathbf{x}$) and $B$ (body centers $\mathbf{x} + (\tfrac{1}{2}, \tfrac{1}{2}, \tfrac{1}{2})$), the discrete stiffness operator $\mathbf{L}_0 = d_0^\top \star_1 d_0$ (with $\star_{1,\mathrm{ax}} = \frac{1}{8}$, $\star_{1,\mathrm{dg}} = \frac{3}{8}$, diagonal sum $6\cdot\frac{1}{8} + 8\cdot\frac{3}{8} = \frac{15}{4} = 3.75$ from Theorem~\ref{ch02:thm_bcc_stiffness}) block-diagonalizes cleanly in 3D discrete Fourier space $\mathbf{k} \in \frac{2\pi}{L}\mathbb{Z}_L^3$ into a $2\times 2$ Hermitian matrix:
+\begin{equation}
+  \widehat{\mathbf{L}}_0(\mathbf{k}) \;=\; \begin{pmatrix} D(\mathbf{k}) & O(\mathbf{k}) \\ O^*(\mathbf{k}) & D(\mathbf{k}) \end{pmatrix},
+  \label{ch02:eq_bcc_2x2_bloch}
+\end{equation}
+with exact diagonal intra-sublattice symbol and off-diagonal inter-sublattice coupling
+\begin{align}
+  D(\mathbf{k}) &\;=\; \frac{15}{4} - \frac{1}{4}\bigl(\cos k_x + \cos k_y + \cos k_z\bigr), \nonumber\\
+  O(\mathbf{k}) &\;=\; -\frac{3}{8}\bigl(1 + e^{-\ii k_x}\bigr)\bigl(1 + e^{-\ii k_y}\bigr)\bigl(1 + e^{-\ii k_z}\bigr).
+  \label{ch02:eq_bcc_DO_symbols}
+\end{align}
+Checking $\mathbf{k} = \mathbf{0}$ yields $D(\mathbf{0}) = 3$, $O(\mathbf{0}) = -3$, so the constant zero mode $(1, 1)^\top$ lies in $\ker\widehat{\mathbf{L}}_0(\mathbf{0})$ (matching $b_0 = 1$) while the staggered optical mode $(1, -1)^\top$ carries eigenvalue $6$ (inverse $\frac{1}{6}$, contributing $\pm\frac{1}{12}$ to the $A$/$B$ zero-momentum components). For every non-zero mode $\mathbf{k} \neq \mathbf{0}$, the determinant $\det\widehat{\mathbf{L}}_0(\mathbf{k}) = D(\mathbf{k})^2 - |O(\mathbf{k})|^2 > 0$ is strictly positive, yielding the exact closed-form sublattice Green's functions by 3D inverse FFT:
+\begin{equation}
+  \widehat{G}_A(\mathbf{k}) \;=\; \frac{D(\mathbf{k})}{D(\mathbf{k})^2 - |O(\mathbf{k})|^2},
+  \qquad
+  \widehat{G}_B(\mathbf{k}) \;=\; \frac{-O^*(\mathbf{k})}{D(\mathbf{k})^2 - |O(\mathbf{k})|^2}
+  \qquad (\mathbf{k} \neq \mathbf{0}),
+  \label{ch02:eq_bcc_green_fft}
+\end{equation}
+with $\widehat{G}_A(\mathbf{0}) = +\frac{1}{12}$, $\widehat{G}_B(\mathbf{0}) = -\frac{1}{12}$ projecting out the uniform zero mode cleanly.
+
+Applying the real-space discrete operator $\mathbf{L}_0$ directly to $(G_A, G_B)$ confirms exact satisfaction of the neutralized periodic Poisson equation $\mathbf{L}_0 G = \delta_{\mathbf{0}} - N_V^{-1}$ across all $\uwvdNewtNv$ vertices to machine-precision residual $8.88\times 10^{-16}$! Finally, subtracting the exact leading periodic-torus uniform-background curvature $r^2/(6 L^3)$ unwraps the infinite-volume interaction potential $E_{\mathrm{int}}(r) = -4\pi[G_{\mathrm{unw}}(r) - B_c]$ across all three crystallographic rays $[100]$, $[110]$, and $[111]$ over $r \in [2.5, 8.6]$ BCC units:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item Fitted continuum Newton prefactor: $A_{\mathrm{Newt}} = \uwvdNewtA$ (exact continuum $1.0000$, error $+0.27\%$);
+  \item Fitted log--log potential slope: $p_E = \uwvdNewtSlope$ (exact $-1.0000$), implying force law exponent $p_F = \uwvdNewtForceSlope$ (exact $-2.0000$ inverse-square Newton law!);
+  \item Maximum relative deviation from exact $1/r$ across all three axes: $\uwvdNewtMaxErrPct\%$;
+  \item Directional isotropy of $r |E_{\mathrm{int}}(r)|$: $1.00134$ along $[100]$, $1.00287$ along $[110]$, and $1.00409$ along $[111]$---an extraordinary \textbf{$\uwvdNewtAnisoPct\%$ directional Newton anisotropy}!
+\end{itemize}
+All integer and rational threshold checks of Experiment~7 are cross-checked arithmetically in Lean~4.36.0 Ledger Check~3 (\codeid{ledger_exp6_exp7_exp8_thresholds}).
+\end{workedderivation}
+
+Table~\ref{ch02:tab_exp4_exp7} records the full zero-mock numerical consistency benchmarks of Experiments~4 and~7, and Figure~\ref{ch02:fig_newton_bcc}(c) plots the discrete BCC Green's-function potential $|E_{\mathrm{int}}(r)|$ across $[100]$, $[110]$, and $[111]$ collapsing seamlessly onto the exact continuum $1/r$ ($F \propto 1/r^2$) line.
+
+\begin{table}[!htbp]
+\centering
+\caption[Live DEC consistency benchmarks Exp 4 and Exp 7: symplectic wave refraction and $L = 48$ BCC Poisson Green's function]{Deterministic numerical consistency benchmarks for Live DEC Experiment~4 (symplectic BSW wave-packet refraction around a prescribed capacity profile $C_v$ on $L = 6$ BCC) and Live DEC Experiment~7 (exact discrete BCC Poisson Green's function consistency on $L = 48$ BCC, $\uwvdNewtNv$ vertices; Lean~4.36.0 Ledger Check~3).}
+\label{ch02:tab_exp4_exp7}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccp{5.0cm}@{}}
+\toprule
+Experiment & Diagnostic Observable & Continuum / Exact & Live DEC Result & Consistency Benchmark \\
+\midrule
+Exp~4 ($L=6$ BCC) & Complex size $(N_V, N_E, N_T)$ & $(2,14,12)\,6^3$ & $(432, 3{,}024, 2{,}592)$ & Well-centered BCC mesh \\
+Exp~4 ($L=6$ BCC) & Core capacity $C_{\min}$ / index $n_{\max}$ & $C < 1$, $n = C^{-2}$ & $\uwvdRefrCmin$ / $1.683$ & Prescribed capacity well $C_v$ \\
+Exp~4 ($L=6$ BCC) & Symplectic energy drift $|\Delta H/H_0|$ & $< 10^{-3}$ & $\uwvdRefrDrift$ & Exact Verlet conservation \\
+Exp~4 ($L=6$ BCC) & Transverse gravitational deflection $\Delta y$ & $< 0$ (attractive) & $\uwvdRefrDy$ & Wave packet bends toward core \\
+Exp~4 ($L=6$ BCC) & Longitudinal Shapiro delay $\Delta x$ & $< 0$ (slowdown) & $\uwvdRefrDx$ & Subluminal $c_{\mathrm{loc}} = C^2 c_0$ lag \\
+\midrule
+Exp~7 ($L=48$ BCC) & Complex size $(N_V, N_E, N_T)$ & $(2,14,12)\,48^3$ & $(\uwvdNewtNv, 1.55\mathrm{M}, 1.33\mathrm{M})$ & Macroscopic 3D BCC complex \\
+Exp~7 ($L=48$ BCC) & Discrete Poisson PDE residual & $0$ (exact) & $8.88\times 10^{-16}$ & Machine-epsilon Green's function \\
+Exp~7 ($L=48$ BCC) & Fitted Newton prefactor $A_{\mathrm{Newt}}$ & $1.0000$ & $\uwvdNewtA$ & $+0.27\%$ continuum match \\
+Exp~7 ($L=48$ BCC) & Potential / Force power-law slopes & $-1.0000$ / $-2.0000$ & $\uwvdNewtSlope$ / $\uwvdNewtForceSlope$ & Consistent $1/r^2$ Green's scaling \\
+Exp~7 ($L=48$ BCC) & Max $1/r$ deviation / 3-axis aniso. & $< 1.0\%$ / $< 0.5\%$ & $\uwvdNewtMaxErrPct\%$ / $\uwvdNewtAnisoPct\%$ & Isotropic $[100]/[110]/[111]$ potential \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_uwvd_02_hopf_derrick_newton.png}
+  \caption[Discrete BCC Poisson Green's function on $221{,}184$ vertices alongside gauge-invariant Faddeev--Niemi preview]{Three-panel live DEC synthesis of Experiments~6 and~7 (\codeid{verify_uwvd_v2_10exp_master.py}): (a)~preview of Experiment~6 strictly gauge-invariant Faddeev--Niemi Derrick bypass ($E_* \propto |Q_H|^{3/4}$) for Hopf charges $|Q_H| = 1, 2, 3$ (derived in Chapter~3); (b)~preview of exact discrete Gauss linking numbers $\Lk = 0, +1, -1, +2$ for closed vortices (Chapter~3); (c)~Experiment~7 discrete BCC Poisson Green's-function consistency benchmark $|E_{\mathrm{int}}(r)|$ solved exactly on the $L = 48$ periodic 3D BCC Voronoi--Delaunay complex ($\uwvdNewtNv$ vertices, $1{,}548{,}288$ edges, $1{,}327{,}104$ tetrahedra, PDE residual $8.88\times 10^{-16}$), showing {$[100]$} (blue circles), {$[110]$} (green squares), and {$[111]$} (red triangles) collapsing onto the exact continuum $1/r$ curve (black line; fitted slope $\uwvdNewtSlope$, force $F \propto r^{\uwvdNewtForceSlope}$, directional anisotropy $\uwvdNewtAnisoPct\%$, Lean~4.36.0 Ledger Check~3).}
+  \label{ch02:fig_newton_bcc}
+\end{figure}
+
+% ==============================================================================
+\section{Discrete Casimir Wave-Channel UV Saturation via \texorpdfstring{$F_{\mathrm{LW}}^{(2)}(k^2)$}{F\_LW\textasciicircum(2)(k\textasciicircum 2)} and Sub-Floor Scheme Classification}
+\label{ch02:sec_casimir_uv}
+
+One of the sharpest empirical and conceptual benchmarks of any vacuum-wave theory is the zero-temperature electromagnetic Casimir effect between two parallel conducting plates separated by distance $d$ (area $A \gg d^2$)~\cite{Schwinger1951,Lifshitz1956,Bordag2001,Lamoreaux1997,MohideenRoy1998,Bressi2002}. Standard continuum QED predicts an attractive energy per unit area $E_{\mathrm{Cas}}^{\mathrm{std}}/A = -\frac{\pi^2\hbar c_0}{720 d^3}$ and pressure $F_{\mathrm{Cas}}^{\mathrm{std}}/A = -\frac{\pi^2\hbar c_0}{240 d^4}$, which match sub-micrometer laboratory measurements cleanly yet diverge catastrophically to $-\infty$ as $d \to 0$. In UWVD~v2.1, the finite microscopic bandwidth of the Voronoi--Delaunay wave substrate---governed by the sole canonical 4D double-quartic rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + s_{\min}^2 k^4)^{-2}$ (with sole fundamental scale $s_{\min} = \ell_P^2/N_G$) and the derived benchmark coherence-floor ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$)---must accomplish two tasks simultaneously: (i)~reproduce the exact QED Casimir coefficients $-1/720$ and $-1/240$ without observable deviations across all laboratory separations $d \gg \sqrt{s_{\min}}, r_0$, and (ii)~tame the unphysical $d \to 0$ ultraviolet divergence into a strictly finite saturation ceiling.
+
+\subsection{Direct Wave-Channel Casimir Saturation under Canonical \texorpdfstring{$F_{\mathrm{LW}}^{(2)}(k^2)$}{F\_LW\textasciicircum(2)(k\textasciicircum 2)} (Experiment 10, Lean Identity 8)}
+\label{ch02:subsec_exp10_casimir}
+
+Consider the two physical transverse electromagnetic polarizations ($2$ Dirichlet-equivalent standing-wave channels) confined between ideal parallel plates at $z = 0$ and $z = d$ (working in dimensionless natural UV units $\hbar = c_0 = \sqrt{s_{\min}} = 1$, where the sole canonical rational fakeon filter is $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + k^4)^{-2}$, with zero use of the retired exponential filter). Between the plates, the transverse wavevector $\mathbf{k}_\perp \in \mathbb{R}^2$ is continuous while the normal wavevector is quantized into standing-wave harmonics $k_z = n\pi/d$ ($n = 1, 2, 3, \dots$). Weighting each standing-wave zero-point energy $\frac{1}{2}\omega(\mathbf{k}) = \frac{1}{2}\sqrt{k_\perp^2 + k_z^2}$ by the canonical 4D rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k_\perp^2 + k_z^2) = [1 + (k_\perp^2 + k_z^2)^2]^{-2}$ and integrating over the two-dimensional transverse plane $\int \frac{\dd^2 k_\perp}{(2\pi)^2} = \frac{1}{4\pi}\int_{x^2}^\infty \dd u$ ($u \equiv k_\perp^2 + x^2$, $x \equiv n\pi/d$) yields the exact closed-form regularized incomplete-Beta spectral weight per mode:
+\begin{equation}
+  g(x) \;\equiv\; \int_{x^2}^\infty \frac{\sqrt{u}}{(1 + u^2)^2}\,\dd u
+  \;=\; g_0\,I_{(1 + x^4)^{-1}}\!\left(\frac{5}{4},\,\frac{3}{4}\right),
+  \qquad
+  g_0 \;\equiv\; g(0) \;=\; \frac{1}{2}\,B\!\left(\frac{5}{4},\,\frac{3}{4}\right) \;=\; \frac{\pi\sqrt{2}}{8} \;\approx\; 0.555360,
+  \label{ch02:eq_cas_gmode}
+\end{equation}
+obtained via the substitution $y = (1 + u^2)^{-1} \in (0, (1+x^4)^{-1}]$, where $I_z(a, b) = B_z(a, b)/B(a, b)$ is the regularized incomplete Beta function. Subtracting the unbounded bulk vacuum energy proportional to $d$ (plus the $d$-independent plate self-energy $-\frac{1}{2}g(0)$ of the single $n = 0$ TM mode) produces the exact regulated Casimir energy and pressure per unit plate area:
+\begin{equation}
+  E_{\mathrm{Cas}}(d) \;=\; \frac{1}{4\pi}\left[\sum_{n=1}^\infty g\!\left(\frac{n\pi}{d}\right) - \frac{d}{\pi}\,I_{\mathrm{bulk}} + \frac{1}{2}g(0)\right],
+  \qquad
+  F_{\mathrm{Cas}}(d) \;=\; -\frac{\dd E_{\mathrm{Cas}}}{\dd d},
+  \label{ch02:eq_cas_E_F}
+\end{equation}
+where the bulk continuum integral $I_{\mathrm{bulk}} \equiv \int_0^\infty g(x)\,\dd x$ evaluates in closed form by Fubini's theorem:
+\begin{equation}
+  I_{\mathrm{bulk}} \;=\; \int_0^\infty \dd x \int_{x^2}^\infty \frac{\sqrt{u}}{(1 + u^2)^2}\,\dd u
+  \;=\; \int_0^\infty \frac{\sqrt{u}}{(1 + u^2)^2}\!\left(\int_0^{\sqrt{u}} \dd x\right)\dd u
+  \;=\; \int_0^\infty \frac{u}{(1 + u^2)^2}\,\dd u
+  \;=\; \frac{1}{2}.
+  \label{ch02:eq_cas_Ibulk}
+\end{equation}
+
+\begin{theorem}[Exact Infrared Casimir Recovery and Finite UV Saturation under Canonical $F_{\mathrm{LW}}^{(2)}(k^2)$ (Lean~4.36.0 Identity~8)]
+\label{ch02:thm_casimir_em}
+For the canonical rational-fakeon Casimir wave-channel functional~\eqref{ch02:eq_cas_gmode}--\eqref{ch02:eq_cas_E_F}:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Exact Euler--Maclaurin IR recovery ($d \gg \sqrt{s_{\min}}$):} Differentiating Eq.~\eqref{ch02:eq_cas_gmode} gives $g'(x) = -\frac{2 x^2}{(1 + x^4)^2}$, whose derivatives at $x = 0$ satisfy $g'(0) = 0$, $g''(0) = 0$, and $g'''(0) = -4$. With the fourth Bernoulli number $B_4 = -\frac{1}{30}$, the Euler--Maclaurin asymptotic expansion yields the exact standard QED Casimir energy and force coefficients (verified over any ordered field $F$ in Lean~4.36.0 as \codeid{uwvd_casimir_euler_maclaurin_exact_coefficient}):
+  \begin{equation}
+    c_E \;=\; \frac{1}{4}\!\left(-\frac{B_4}{24}\,g'''(0)\right) \;=\; -\frac{1}{720},
+    \qquad
+    c_F \;=\; 3 c_E \;=\; -\frac{1}{240},
+    \label{ch02:eq_lean_thm9}
+  \end{equation}
+  recovering $E_{\mathrm{Cas}}(d) \to -\frac{\pi^2}{720 d^3}$ and $F_{\mathrm{Cas}}(d) \to -\frac{\pi^2}{240 d^4}$ identically for $d/\sqrt{s_{\min}} \gg 1$.
+  \item \textbf{Exact ultraviolet finiteness ($d \to 0^+$):} Differentiating Eq.~\eqref{ch02:eq_cas_E_F} term-by-term gives
+  \begin{equation}
+    F_{\mathrm{Cas}}(d) \;=\; -\frac{1}{4\pi}\left[\sum_{n=1}^\infty \frac{2}{d}\,\frac{(n\pi/d)^3}{\bigl(1 + (n\pi/d)^4\bigr)^2} - \frac{I_{\mathrm{bulk}}}{\pi}\right].
+    \label{ch02:eq_cas_force_exact}
+  \end{equation}
+  As $d \to 0^+$, every cavity harmonic $n \ge 1$ is suppressed algebraically as $\frac{2 d^4}{(n\pi)^5} \to 0$ (summing to $\frac{2\zeta(5)}{\pi^5} d^4 \to 0$), eliminating the $1/d^4$ singularity completely and locking the sub-cutoff limit to the exact finite constant $F_{\mathrm{Cas}}(0^+) = +I_{\mathrm{bulk}}/(4\pi^2) = +1/(8\pi^2) \approx +0.012665$ after passing through a finite maximum attractive turnover!
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By the fundamental theorem of calculus on Eq.~\eqref{ch02:eq_cas_gmode}, $g'(x) = -2 x \cdot \frac{\sqrt{x^2}}{(1 + x^4)^2} = -\frac{2 x^2}{(1 + x^4)^2}$ for $x \ge 0$. Differentiating twice more gives $g''(x) = \frac{-4x + 12 x^5}{(1 + x^4)^3}$ and $g'''(x) = \frac{-4 + 104 x^4 - 84 x^8}{(1 + x^4)^4}$, whence $g'(0) = g''(0) = 0$, $g'''(0) = -4$, and $g^{(5)}(0) = 0$. Because $g(x) = \mathcal{O}(x^{-5})$ and all its derivatives vanish rapidly as $x \to \infty$, Euler--Maclaurin summation at step $h = \pi/d$ reads
+\begin{equation}
+  \sum_{n=1}^\infty g(nh) - \frac{1}{h}\int_0^\infty g(x)\,\dd x + \frac{1}{2}g(0)
+  \;=\; -\frac{B_2}{2!}\,h\,g'(0) - \frac{B_4}{4!}\,h^3\,g'''(0) + \mathcal{O}(h^7)
+  \;=\; -\frac{B_4}{24}\left(\frac{\pi}{d}\right)^3 g'''(0) + \mathcal{O}(d^{-7}).
+\end{equation}
+Dividing by $4\pi$ gives $E_{\mathrm{Cas}}(d) = c_E\,\pi^2/d^3 + \mathcal{O}(d^{-7})$ with $c_E = \frac{1}{4}(-(-1/30)/24)(-4) = -1/720$, and $F_{\mathrm{Cas}}(d) = -\dd E_{\mathrm{Cas}}/\dd d = 3 c_E\,\pi^2/d^4 = -\pi^2/(240 d^4)$. Finally, differentiating $g(n\pi/d)$ with respect to $d$ gives $\frac{\dd}{\dd d}g(n\pi/d) = (-n\pi/d^2)g'(n\pi/d) = +\frac{2}{d}\frac{(n\pi/d)^3}{(1 + (n\pi/d)^4)^2}$, establishing Eq.~\eqref{ch02:eq_cas_force_exact} and its finite $d \to 0^+$ limit $+I_{\mathrm{bulk}}/(4\pi^2) = +1/(8\pi^2)$.
+\end{proof}
+
+\textbf{Live DEC Experiment~10} (\codeid{verify_uwvd_v2_10exp_master.py}) evaluates Eqs.~\eqref{ch02:eq_cas_E_F} and~\eqref{ch02:eq_cas_force_exact} directly under the canonical rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + s_{\min}^2 k^4)^{-2}$ across $d/\sqrt{s_{\min}} \in [0.4, 24.0]$ (independently cross-checked against adaptive numerical quadrature to $< 10^{-12}$), yielding exact agreement with Theorem~\ref{ch02:thm_casimir_em} (Figure~\ref{ch02:fig_4d_casimir_panel}(c)):
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item At $d/\sqrt{s_{\min}} = 20.0$, the regulated Casimir energy and force recover standard QED to $E_{\mathrm{reg}}/E_{\mathrm{std}} = \uwvdCasIrRatioE$ and $F_{\mathrm{reg}}/F_{\mathrm{std}} = \uwvdCasIrRatioF$ ($0.019\%$ and $0.061\%$ respectively, converging as $\mathcal{O}((d/\sqrt{s_{\min}})^{-4})$);
+  \item As plate separation shrinks toward the microscopic Voronoi cell scale $\sqrt{s_{\min}}$, the attractive force turns over smoothly at $d/\sqrt{s_{\min}} = \uwvdCasPeakD$ with finite maximum attraction $F_{\mathrm{peak}} = \uwvdCasPeakF$ before saturating cleanly at the exact finite ceiling $F_{\mathrm{Cas}}(0^+) = +1/(8\pi^2) \approx +0.012665$ as $d \to 0^+$ (zero UV divergence!).
+\end{itemize}
+
+\subsection{Sub-Floor Worldline Proper-Time Scheme Classification Across the Benchmark Ansatz \texorpdfstring{$r_0 = 2\ell_P$}{r\_0 = 2l\_P}}
+\label{ch02:subsec_casimir_schemes}
+
+Because the infrared Casimir law is universal whereas sub-floor behavior at $d \lesssim r_0$ probes microscopic completion details, rigorous physical clarity demands comparing Experiment~10's canonical $F_{\mathrm{LW}}^{(2)}(k^2)$ mode-sum filter against the worldline proper-time representation~\cite{Schwinger1951,Gies2003} regulated directly at the derived benchmark coherence-floor ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}} = \MfRZeroVal\,\mathrm{m}$ ($\kappa_0 = 2$; not an independent fundamental scale beyond $s_{\min} = \ell_P^2/N_G$). Applying exact Poisson resummation to the cavity heat trace ($\sum_{k\ge 1} e^{-s(k\pi/d)^2} = \frac{d}{\sqrt{4\pi s}} - \frac{1}{2} + \frac{d}{\sqrt{\pi s}}\sum_{n\ge 1} e^{-n^2 d^2/s}$) expresses the renormalized $d$-dependent Casimir energy as a sum over closed wave paths winding $n \ge 1$ times between the plates:
+\begin{equation}
+  \frac{E_c(d)}{A} \;=\; -\frac{\hbar c_0\,d}{8\pi^2}\sum_{n\ge 1}\int_0^\infty \frac{\dd s}{s^3}\,w(s)\,e^{-n^2 d^2/s},
+  \label{ch02:eq_cas_worldline_master}
+\end{equation}
+where $w(s)$ is the proper-time regulator weight ($y \equiv d/r_0$, $a_n \equiv n^2 y^2$). Three distinct sub-floor completions clarify exactly what is universal versus scheme-dependent:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Scheme~A --- Hard proper-time floor $w_A(s) = \Theta(s - r_0^2)$:} Substituting $u = n^2 d^2/s$ yields closed incomplete-gamma sums:
+  \begin{equation}
+    \frac{E_c^A(d)}{A} \;=\; -\frac{\hbar c_0}{8\pi^2 d^3}\sum_{n\ge 1}\frac{1 - (1 + a_n)e^{-a_n}}{n^4},
+    \qquad
+    \frac{F_c^A(d)}{A} \;\xrightarrow{\;y\to 0^+\;}\; -\frac{\hbar c_0}{32\pi^2 r_0^4} \;\approx\; -9.17\times 10^{109}\,\mathrm{Pa},
+    \label{ch02:eq_cas_schemeA}
+  \end{equation}
+  with exponentially suppressed macroscopic corrections $E_c^A/E_c^{\mathrm{std}} = 1 - \frac{90}{\pi^4}(1 + y^2)e^{-y^2}$ ($< 1\%$ for $d \ge 2.93\,r_0$, $< 10^{-12}$ for $d \ge 5.85\,r_0$).
+  \item \textbf{Scheme~B --- Smooth exponential floor $w_B(s) = e^{-r_0^2/s}$:} Evaluating Eq.~\eqref{ch02:eq_cas_worldline_master} via $S(y) \equiv \sum_{n\ge 1}(n^2 y^2 + 1)^{-2} = \frac{1}{2}[\frac{\pi}{2y}\coth\frac{\pi}{y} + \frac{\pi^2}{2 y^2\sinh^2(\pi/y)} - 1]$ yields
+  \begin{equation}
+    \frac{E_c^B(d)}{A} \;=\; -\frac{\hbar c_0\,y}{8\pi^2 r_0^3}\,S(y),
+    \qquad
+    \frac{F_c^B(d)}{A} \;\xrightarrow{\;y\to 0^+\;}\; -\frac{\hbar c_0}{16\pi^2 r_0^4} \;\approx\; -1.83\times 10^{110}\,\mathrm{Pa},
+    \label{ch02:eq_cas_schemeB}
+  \end{equation}
+  saturating at exactly \emph{twice} the Scheme~A plateau with power-law IR approach $F_c^B/F_c^{\mathrm{std}} - 1 = -\frac{10}{3}\frac{\zeta(6)}{\zeta(4)} y^{-2}$ ($\sim 10^{-57}$ at $d = 1\,\mu\mathrm{m}$).
+  \item \textbf{Scheme~C --- Formal determinant shift $\ln\det(K e^{s_{\min}^2 K^2})$:} Under locality-preserving heat-kernel subtraction, $\ln\det(K e^{s_{\min}^2 K^2}) = \ln\det K + s_{\min}^2\Tr\Delta_E^2$ leaves $E_c(d)$ identically equal to $E_c^{\mathrm{std}}(d)$ at all $d > 0$ because every winding factor $e^{-n^2 d^2/t}$ has identically vanishing $t \to 0^+$ derivatives. By contrast, Experiment~10 applies the canonical rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2) = (1 + s_{\min}^2 k^4)^{-2}$ directly to the physical mode-energy sum (matching a finite-bandwidth Voronoi lattice), yielding finite saturation without formal subtraction cancellation.
+\end{enumerate}
+
+Table~\ref{ch02:tab_casimir_schemes} and Figures~\ref{ch02:fig_casimir_ratio}--\ref{ch02:fig_casimir_saturation} display the exact dimensionless ratios $E_c/E_c^{\mathrm{std}}$, $F_c/F_c^{\mathrm{std}}$, and force-saturation plateaus across $y = d/r_0 \in [10^{-2}, 20]$. Across all macroscopic laboratory distances ($d = 1\,\mu\mathrm{m} \implies y \approx 3.1\times 10^{28}$, $|F_c/A| = 1.30\times 10^{-3}\,\mathrm{Pa}$), Schemes~A, B, C, and Experiment~10 agree identically with QED~\cite{Lamoreaux1997,MohideenRoy1998,Bressi2002}, and in Earth's uniform gravitational field $g$ the optical clock shift $1 + g z/c_0^2$ imparts a fractional weight shift $g d / c_0^2 \approx 1.09\times 10^{-22}$, consistent with Casimir energy gravitating universally with $m = E_c / c_0^2$~\cite{Fulling2007}.
+
+\begin{table}[!htbp]
+\centering
+\caption[Dimensionless Casimir energy and force saturation across UV Schemes A, B, and Exp 10]{Dimensionless Casimir energy $e \equiv E_c r_0^3/(\hbar c_0 A)$ and force ratios $F_c/F_c^{\mathrm{std}}$ versus $y = d/r_0$ for proper-time hard floor (Scheme~A) and smooth floor (Scheme~B) across the derived benchmark ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$), alongside Live Experiment~10 (canonical $F_{\mathrm{LW}}^{(2)}(k^2)$ mode filter: IR ratio $\uwvdCasIrRatioF$ at $d/\sqrt{s_{\min}} = 20$, finite turnover at $\uwvdCasPeakD$).}
+\label{ch02:tab_casimir_schemes}
+\small
+\begin{tabularx}{\linewidth}{@{}rcccccX@{}}
+\toprule
+$y = d/r_0$ & $e_{\mathrm{std}}$ & $e_A$ (hard) & $e_B$ (smooth) & $F^A/F^{\mathrm{std}}$ & $F^B/F^{\mathrm{std}}$ & Physical Regime \\
+\midrule
+$0.01$ & $-1.371\times 10^4$ & $-7.451\times 10^{-3}$ & $-9.884\times 10^{-3}$ & $7.70\times 10^{-10}$ & $1.54\times 10^{-9}$ & Deep sub-floor plateau \\
+$0.10$ & $-13.71$ & $-7.166\times 10^{-3}$ & $-9.314\times 10^{-3}$ & $7.70\times 10^{-6}$ & $1.54\times 10^{-5}$ & Sub-floor saturation \\
+$0.50$ & $-0.1097$ & $-5.900\times 10^{-3}$ & $-6.782\times 10^{-3}$ & $4.81\times 10^{-3}$ & $9.59\times 10^{-3}$ & Saturation knee \\
+$1.00$ & $-1.371\times 10^{-2}$ & $-4.317\times 10^{-3}$ & $-3.886\times 10^{-3}$ & $0.0769$ & $0.118$ & Benchmark floor $d = r_0$ \\
+$2.00$ & $-1.713\times 10^{-3}$ & $-1.568\times 10^{-3}$ & $-1.131\times 10^{-3}$ & $0.735$ & $0.498$ & UV--IR crossover \\
+$3.00$ & $-5.077\times 10^{-4}$ & $-5.071\times 10^{-4}$ & $-4.168\times 10^{-4}$ & $0.9927$ & $0.719$ & Near-QED recovery \\
+$5.00$ & $-1.097\times 10^{-4}$ & $-1.097\times 10^{-4}$ & $-1.019\times 10^{-4}$ & $1 - 6\times 10^{-9}$ & $0.884$ & Exact exponential lock (A) \\
+$10.00$ & $-1.371\times 10^{-5}$ & $-1.371\times 10^{-5}$ & $-1.345\times 10^{-5}$ & $1 - 2\times 10^{-40}$ & $0.969$ & Macroscopic QED limit \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{fig_casimir_ratio_to_standard.png}
+  \caption[Casimir energy and force ratios to standard QED across the benchmark ansatz $r_0 = 2\ell_P$]{Dimensionless ratios $E_c/E_c^{\mathrm{std}}$ (left) and $F_c/F_c^{\mathrm{std}}$ (right) versus plate separation $d/r_0$ for hard proper-time floor (Scheme~A, solid blue) and smooth exponential floor (Scheme~B, dashed orange) normalized to the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, illustrating exact convergence to unity for $d \gg r_0$ and complete quenching of the ultraviolet singularity as $d/r_0 \to 0$.}
+  \label{ch02:fig_casimir_ratio}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.68\textwidth]{fig_casimir_force_saturation.png}
+  \caption[Casimir force UV saturation plateaus across the benchmark ansatz $r_0 = 2\ell_P$]{Dimensionless Casimir pressure magnitude $|F_c|\,r_0^4/(\hbar c_0 A)$ versus $d/r_0$ on logarithmic axes (normalized to the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$), contrasting the divergent continuum QED law $\pi^2/(240 y^4)$ (dotted black) against finite saturation plateaus at $1/(32\pi^2)$ (Scheme~A, solid blue) and $1/(16\pi^2)$ (Scheme~B, dashed orange).}
+  \label{ch02:fig_casimir_saturation}
+\end{figure}
+
+\FloatBarrier
+
+% ==============================================================================
+\section{Emergent Einstein Field Equations from Standing-Wave Spectrum Variation and Gauge-Dominated UV Stability}
+\label{ch02:sec_emergent_einstein}
+
+Experiments~4 and~7 provided numerical consistency benchmarks showing that under the static capacity postulates, a prescribed depletion $C(\mathbf{x})$ refracts wave packets and the discrete BCC Poisson Green's function reproduces an isotropic $1/r$ ($1/r^2$ force) potential. Yet Axiom~\ref{ch01:ax_capacity} sets the bare tree-level Einstein--Hilbert coupling strictly to zero ($G_{\mathrm{bare}}^{-1} \equiv 0$, $N_{\mathrm{grav}} \equiv 0$). We now resolve the fourth and deepest dynamical question of Section~\ref{ch02:sec_opening}: \emph{how the macroscopic Newton constant $G_{\mathrm{ind}} > 0$ and the complete nonlinear Einstein field equations emerge directly from varying the vacuum standing-wave spectrum on a curved Voronoi--Delaunay coframe geometry, why three fermion generations are required for attractive gravity, and how ultraviolet gauge dominance stabilizes regular de~Sitter cores and forces pre-inflationary $SO(10) \to \mathrm{SM}$ symmetry breaking.}
+
+\subsection{Standing-Wave Spectrum Variation, Seeley--DeWitt Induction, and the Supertrace Sign Flip (Lean Identity 15)}
+\label{ch02:subsec_induced_einstein_sdw}
+
+When the microscopic Voronoi--Delaunay coframe $e^a{}_\mu(x)$ curves (inducing macroscopic metric $g_{\mu\nu} = \eta_{ab} e^a{}_\mu e^b{}_\nu$), the discrete Hodge--de~Rham Laplacian spectrum $\Delta_p$ of every zero-point standing wave shifts in response to local spacetime curvature. In the continuum infrared limit below $\mu_{\mathrm{floor}}$ (following Sakharov's elastic-spacetime insight~\cite{Sakharov1968,Visser2002}, realized microscopically here as discrete standing-wave spectral response at $G_{\mathrm{bare}}^{-1} \equiv 0$), integrating out one-loop standing-wave fluctuations of the Standard Model cochain spectrum generates the gravitational effective action
+\begin{equation}
+\label{ch02:eq_wave_heat_kernel}
+\resizebox{0.93\linewidth}{!}{$\displaystyle \Gamma_{\mathrm{wave}}[g]
+  \;=\; \frac{\hbar}{2}\sum_{\text{bosons}} \ln\det\Delta_B \;-\; \frac{\hbar}{2}\sum_{\text{fermions}} \ln\det\Delta_F
+  \;=\; \frac{\hbar}{32\pi^2}\int \dd^4 x\,\sqrt{-g}\int_0^\infty \frac{\dd s}{s^3}\,\widetilde{W}(s/s_{\min})\Bigl[a_0 + a_1 s R + a_2 s^2\mathcal{R}^2 + \dots\Bigr],$}
+\end{equation}
+where each fluctuation operator has canonical Laplace type $\Delta = -(g^{\mu\nu}\nabla_\mu\nabla_\nu + E)$ with bundle curvature $\Omega_{\mu\nu} = [\nabla_\mu, \nabla_\nu]$~\cite{BirrellDavies1982,Vassilevich2003}:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{0-form real scalar waves ($N_s$):} $\Delta_0 = -\Box + \xi R$ ($E_0 = -\xi R$, $\Omega = 0$), yielding $a_0^{(0)} = +1$, $a_1^{(0)} = \frac{1 - 6\xi}{6}$, and $a_2^{(0)}\mathcal{R}^2 = \frac{1}{120} C^2 - \frac{1}{360}\mathcal{G}_{\mathrm{GB}} + \frac{1}{2}(\frac{1}{6}-\xi)^2 R^2$.
+  \item \textbf{Spin-$1/2$ two-component Weyl waves ($N_{\mathrm{Weyl}}$):} Squaring the curved-space Dirac operator gives the Lichnerowicz operator $\Delta_{1/2} = -\Box + \frac{1}{4} R\,\mathbf{I}_4$ ($E_{1/2} = -\frac{1}{4} R\,\mathbf{I}_4$, $\operatorname{tr}(\Omega^2) = -\frac{1}{2} R_{\mu\nu\rho\sigma}^2$). Multiplying by the fermionic loop sign $(-1)$ and halving for a Weyl spinor gives $a_0^{(\mathrm{Weyl})} = -2$, $a_1^{(\mathrm{Weyl})} = +\frac{1}{6}$, and exact cancellation of $R^2$ in $a_2$ by classical Weyl invariance.
+  \item \textbf{1-form massless gauge waves ($N_v$) minus $2$ scalar Faddeev--Popov ghosts:} In Feynman gauge, the Bochner--Weitzenb\"ock vector operator is $\Delta_1^\mu{}_\nu = -\delta^\mu_\nu\Box + R^\mu{}_\nu$ ($E_1^\mu{}_\nu = -R^\mu{}_\nu$, $\Omega^\mu{}_{\nu\alpha\beta} = R^\mu{}_{\nu\alpha\beta}$), yielding $\operatorname{tr}(\frac{1}{6}R\delta^\mu_\nu - R^\mu{}_\nu) = -\frac{1}{3}R$; subtracting $2$ minimally coupled scalar ghosts ($-2\times\frac{1}{6}R = -\frac{1}{3}R$) gives $a_0^{(1)} = 4 - 2 = +2$ and the strictly \textbf{negative (anti-screening)} curvature shift $a_1^{(1)} = -\frac{4}{6} = -\frac{2}{3} < 0$!
+\end{itemize}
+
+Summing over $N_s$ real scalars, $N_{\mathrm{Weyl}}$ two-component Weyl fermions, and $N_v$ gauge bosons yields the total local standing-wave Seeley--DeWitt coefficients (Table~\ref{ch02:tab_sdw_spins}):
+\begin{equation}
+  a_0 \;=\; A_0 \;=\; N_s - 2 N_{\mathrm{Weyl}} + 2 N_v,
+  \qquad
+  a_1 \;=\; \frac{A_1}{6},
+  \qquad
+  A_1 \;\equiv\; N_s(1 - 6\xi) + N_{\mathrm{Weyl}} - 4 N_v.
+  \label{ch02:eq_A0_A1_supertrace}
+\end{equation}
+Inserting $a_1 = A_1/6$ and the double-quartic fakeon Mellin integral $\int_0^\infty \frac{\dd s}{s^2}\widetilde{W}(s/s_{\min}) = I_1/s_{\min}$ ($I_1 = \pi/4 = \EgIOneExact$) into Eq.~\eqref{ch02:eq_wave_heat_kernel} induces the macroscopic Einstein--Hilbert stiffness directly from vacuum standing waves:
+\begin{equation}
+  \frac{1}{16\pi G_{\mathrm{ind}}} \;=\; \frac{A_1\,I_1}{192\pi^2 s_{\min}}
+  \quad\Longleftrightarrow\quad
+  G_{\mathrm{ind}}^{-1} \;=\; \frac{A_1\,I_1}{12\pi\,s_{\min}}
+  \;=\; \frac{A_1}{48\,s_{\min}}
+  \quad\Longrightarrow\quad
+  N_G \;\equiv\; \frac{\ell_P^2}{s_{\min}} \;=\; \frac{12\pi}{A_1\,I_1} \;=\; \frac{48}{A_1}.
+  \label{ch02:eq_G_ind_derived}
+\end{equation}
+
+\begin{theorem}[Standing-Wave Supertrace Sign Flip, Official $\mathrm{SM} + 3\nu_R$ Field Content, and $N_G = 48$ UV Matching (Lean~4.36.0 Identity~15)]
+\label{ch02:thm_supertrace_sign_flip}
+With bare Newton coupling set strictly to zero ($G_{\mathrm{bare}}^{-1} \equiv 0$), the induced gravitational coupling~\eqref{ch02:eq_G_ind_derived} is attractive ($G_{\mathrm{ind}} > 0$) if and only if the spin-weighted standing-wave supertrace satisfies $A_1 > 0$. Specifically:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Pure $SU(3)_c$ gluon waves ($N_s = 0, N_W = 0, N_v = 8$):} $A_1(0, 0, 0, 8) = -32 < 0$ (strictly anti-screening / repulsive induced gravity).
+  \item \textbf{Official field content $\mathrm{SM} + 3\nu_R$ ($N_s = 4, N_W = 48, N_v = 12$) vs.\ minimal SM and UV matching:} For $N_g$ generations at $\xi_H = 0$, $A_1$ is strictly negative for $N_g = 1$ ($-29$ minimal / $-28$ with $\nu_R$) and $N_g = 2$ ($-14$ / $-12$), flipping sign to strictly positive precisely at \textbf{three generations} ($N_g = 3$). Crucially:
+  \begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+    \item \emph{Minimal SM reference} ($N_W = 45, \xi_H = 0$): $A_1 = 4 + 45 - 48 = +1 \implies N_G = 48$ ($M_{\mathrm{UV}} = \sqrt{48}\,M_{\mathrm{Pl}} = \EgMuvGeV\,\mathrm{GeV}$).
+    \item \emph{Uncompensated official $\mathrm{SM} + 3\nu_R$} ($N_W = 48, \xi_H = 0$): $A_1 = 4 + 48 - 48 = +4 \implies N_G = 48/4 = 12$ ($M_{\mathrm{UV}} = 2\sqrt{3}\,M_{\mathrm{Pl}}$).
+    \item \emph{Canonical $N_G = 48$ ($A_1^{\mathrm{tot}} = +1$) retained with $3\nu_R$ via explicit UV matching:} either $\xi_H(M_{\mathrm{UV}}) = 1/8$ in pure $\mathrm{SM} + 3\nu_R$ ($4(1 - 6/8) + 48 - 48 = +1$), or $\xi_{\Phi_R}^* = 1/12$ ($\xi_H = 0$) in gauged $U(1)_{B-L}$ ($N_s^{\Phi_R} = 2, N_v = 13$: $4 + 2(1 - 6/12) + 48 - 4\cdot 13 = +1$).
+  \end{itemize}
+  All six algebraic relations are machine-checked over arbitrary ordered fields $F$ in Lean~4.36.0 Identity~15 (\codeid{uwvd_induced_gravity_supertrace_and_uv_matching}).
+  \item \textbf{Direct discrete DEC spectral evaluation on curved Voronoi--Delaunay complexes (Experiment~5 \& 600-cell $S^3$):} Directly diagonalizing the discrete Hodge--de~Rham Laplacians $\Delta_0$ and $\Delta_1^\perp$ on the positively curved regular 600-cell $S^3$ ($V = 120, E = 720, F = 1200, T = 600$, $\chi = 0$; Figure~\ref{ch01:fig_voronoi_wave_vortex}(d) and Chapter~4) exhibits the discrete Bochner 1-form spectral gap ($\lambda_1^{(0)} = \uwvdSixLamZero$ matching exact unit-$S^3$ $3.0$, mult.\ $4$; $\lambda_1^{(1\perp)} = \uwvdSixLamOne$, mult.\ $6$, carrying a $+10.6\%$ finite-mesh offset relative to exact continuum $4.0$). At the benchmark heat-kernel scale $t = 0.15$, the $t$-dependent 1-form vs.\ 0-form heat-trace ratio per polarization $(k_1^\perp(t) - k_0(t))/k_0(t)$ evaluates to \textbf{$\uwvdSixScreenPct\%$} (cross-checked in Lean~4.36.0 Ledger Check~2, \codeid{ledger_exp5_600cell_thresholds}). Independent flat-subtracted DEC heat-kernel evaluation on curved geodesic Voronoi--Delaunay $S^2$ spheres ($V = 642$)~\cite{PavliukVoronoiBootstrap2026} recovers $c_{\mathrm{scalar}}^{\mathrm{DEC}} = +0.1806$ ($+\frac{1}{6}$), $c_{\mathrm{Dirac}}^{\mathrm{DEC}} = +0.3222$ ($+\frac{1}{3}$, $96.7\%$), and $c_{\mathrm{gauge}}^{\mathrm{DEC}} = -0.6611$ ($-\frac{2}{3}$, $99.2\%$), directly exhibiting the purely discrete sign flip from Pure $SU(3)$ ($-5.289$) to minimal SM ($+0.038 > 0$) and $\mathrm{SM} + 3\nu_R$ ($+0.521 > 0$).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[!htbp]
+\centering
+\caption[Spin-by-spin standing-wave Seeley--DeWitt coefficients for $\mathrm{SM} + 3\nu_R$ and UV matching]{Local four-dimensional standing-wave Seeley--DeWitt coefficients $a_0$, $6 a_1$ ($A_1$), and $a_2$ per species and totaled across minimal SM, uncompensated official $\mathrm{SM} + 3\nu_R$ ($\xi_H = 0 \Rightarrow N_G = 12$), and both UV-matched $N_G = 48$ ($A_1^{\mathrm{tot}} = +1$) completions (Lean Identity~15).}
+\label{ch02:tab_sdw_spins}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm}cccccX@{}}
+\toprule
+Standing-Wave Species / Model & Mult.\ $(N_s, N_W, N_v)$ & $a_0$ & $6 a_1$ ($A_1$) & $120\,a_2[C^2]$ & $-360\,a_2[\mathcal{G}_{\mathrm{GB}}]$ & $72\,a_2[R^2]$ / $N_G$ \\
+\midrule
+0-form real scalar ($\xi$) & per scalar & $+1$ & $1-6\xi$ & $+1$ & $+1$ & $36(\frac{1}{6}-\xi)^2$ \\
+Weyl fermion (spin $1/2$) & per Weyl & $-2$ & $+1$ & $+3$ & $+11/2$ & $0$ \\
+1-form gauge vector $-$ $2$ ghosts & per vector & $+2$ & $-4$ & $+12$ & $+62$ & $0$ \\
+\midrule
+Minimal SM ($\xi_H = 0$, ref.) & $(4, 45, 12)$ & $-62$ & $+1$ & $+283$ & $+995.5$ & $+4$ ($N_G = 48$) \\
+\textbf{Official $\mathrm{SM}+3\nu_R$ ($\xi_H = 0$)} & $(4, 48, 12)$ & $\mathbf{-68}$ & $\mathbf{+4}$ & $\mathbf{+292}$ & $\mathbf{+1012}$ & $+4$ ($\mathbf{N_G = 12}$) \\
+\textbf{$\mathrm{SM}+3\nu_R$ UV-matched ($\xi_H = \tfrac{1}{8}$)} & $(4, 48, 12)$ & $\mathbf{-68}$ & $\mathbf{+1}$ & $\mathbf{+292}$ & $\mathbf{+1012}$ & $+\tfrac{1}{4}$ ($\mathbf{N_G = 48}$) \\
+\textbf{Gauged $U(1)_{B-L}$ ($\xi_{\Phi_R}^* = \tfrac{1}{12}$)} & $(6, 48, 13)$ & $\mathbf{-64}$ & $\mathbf{+1}$ & $\mathbf{+306}$ & $\mathbf{+1076}$ & $+4.5$ ($\mathbf{N_G = 48}$) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Note an important ultraviolet transparency point regarding heavy completions ($\nu_R$ at $M_R \sim 10^{13}\,\mathrm{GeV}$ or $SO(10)$ at $M_{\mathrm{GUT}} = 10^{15.61}\,\mathrm{GeV}$): because the massive threshold suppression factor under $F_{\mathrm{LW}}^{(2)}(k_E^2) = (1 + s_{\min}^2 k_E^4)^{-2}$ is $I_{\mathrm{LW2}}(\alpha)/I_{\mathrm{LW2}}(0) = [1 - \alpha^2 + \frac{2}{\pi}\alpha(1+\alpha^2) + \frac{4}{\pi}\alpha\ln\alpha]/(1+\alpha^2)^2$ ($\alpha \equiv m^2/M_{\mathrm{UV}}^2$), sub-cutoff heavy multiplets remain active inside the induced-$G$ integral (only $2.95\times 10^{-9}$ of the integral lies below $M_{\mathrm{GUT}}$). Retaining canonical $A_1^{\mathrm{tot}}(M_{\mathrm{UV}}) = +1$ ($N_G = 48$) with $3\nu_R$ therefore requires an explicit UV matching condition: either $\xi_H(M_{\mathrm{UV}}) = \frac{1}{8} = 0.125$ in pure $\mathrm{SM} + 3\nu_R$, or one heavy-scalar curvature coupling at $M_{\mathrm{UV}}$ in gauged UV embeddings---$\xi_{\Phi_R}^* = \frac{1}{12} = 0.08333$ in minimal $U(1)_{B-L}$ (benchmark RG sensitivity $|\partial A_1/\partial\xi_0| = \FtBlDynSensCommon$ under full dynamic $\xi_H \leftrightarrow \xi_{\Phi_R}$ running with Higgs portal $\lambda_{H\Phi} = \FtBlDynLamHP$, $\FtBlDynSoftVsSoTen\times$ softer than $SO(10)$), $\frac{31}{384} = 0.08073$ in $D$-broken Pati--Salam, or $\frac{139}{1608} = 0.08644$ in minimal $SO(10)$ (steep gauge-box sensitivity $|\partial A_1/\partial\xi_0| = \FtSoTenSensXi$ below $\hat{\lambda}_{126,0} = \FtSoTenMaxLamLandau$). Deriving this heavy-sector neutrality condition directly from the discrete microscopic action remains an explicitly recorded open frontier.
+
+\subsection{Feynman--Deser Spin-2 Uniqueness, TEGR Contortion Bridge, and Comparison with \texorpdfstring{$U(1)^4$}{U(1)\textasciicircum 4} Gravity}
+\label{ch02:subsec_deser_tegr}
+
+Once standing-wave variation~\eqref{ch02:eq_wave_heat_kernel} generates a positive two-derivative stiffness $(16\pi G_{\mathrm{ind}})^{-1} > 0$ for the collective coframe metric fluctuation $\mathfrak{g}^{\mu\nu} \equiv \sqrt{-g}\,g^{\mu\nu} = \eta^{\mu\nu} + \mathfrak{h}^{\mu\nu}$ without introducing extra massless scalar dilatons, why must its complete \emph{nonlinear} infrared field equations close uniquely into Einstein's General Relativity? This infrared uniqueness bridge is supplied by the classic first-order Palatini bootstrap of Feynman~\cite{Feynman1995} and Deser~\cite{Deser1970}.
+
+\begin{theorem}[Feynman--Deser Uniqueness of Nonlinear Induced Einstein Dynamics]
+\label{ch02:thm_feynman_deser}
+Starting from the free massless Fierz--Pauli spin-2 action in first-order Palatini form ($16\pi G_{\mathrm{ind}} = c_0 = 1$),
+\begin{equation}
+  S_0[\mathfrak{h}, \Gamma] \;=\; \int \dd^4 x\,\Bigl[\mathfrak{h}^{\mu\nu}\bigl(\partial_\lambda\Gamma^\lambda{}_{\mu\nu} - \partial_\nu\Gamma^\lambda{}_{\mu\lambda}\bigr) + \eta^{\mu\nu}\bigl(\Gamma^\rho{}_{\mu\nu}\Gamma^\lambda{}_{\rho\lambda} - \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\rho}\bigr)\Bigr],
+  \label{ch02:eq_palatini_S0}
+\end{equation}
+coupling $\mathfrak{h}^{\mu\nu}$ self-consistently to its own quadratic Belinfante--Noether stress-energy tensor $t_{\mu\nu}(\Gamma) \equiv \delta S_0/\delta\bar{\mathfrak{g}}^{\mu\nu}|_{\bar{\mathfrak{g}}=\eta} = \Gamma^\rho{}_{\mu\nu}\Gamma^\lambda{}_{\rho\lambda} - \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\rho}$ adds a single cubic self-interaction $S_1[\mathfrak{h},\Gamma] = \int \dd^4 x\,\mathfrak{h}^{\mu\nu} t_{\mu\nu}(\Gamma)$. Because $S_1$ contains no background metric $\eta^{\mu\nu}$ ($\delta S_1/\delta\bar{\mathfrak{g}}^{\mu\nu} \equiv 0$), the bootstrap terminates identically at cubic order and assembles into the exact nonlinear Einstein--Hilbert--Palatini action:
+\begin{equation}
+  S_0[\mathfrak{h}, \Gamma] + S_1[\mathfrak{h}, \Gamma]
+  \;=\; \int \dd^4 x\,\bigl(\eta^{\mu\nu} + \mathfrak{h}^{\mu\nu}\bigr) R_{\mu\nu}(\Gamma)
+  \;=\; \int \dd^4 x\,\mathfrak{g}^{\mu\nu} R_{\mu\nu}(\Gamma).
+  \label{ch02:eq_ehp_resummed}
+\end{equation}
+Imposing volume-preserving unimodular variations $\det(\eta^{\mu\nu} + \mathfrak{h}^{\mu\nu}) = -1$ locks the infrared field equations uniquely to the trace-free unimodular Einstein equations~\eqref{ch01:eq_unimodular_eom}~\cite{Ellis2011}.
+\end{theorem}
+
+\begin{proof}
+Varying $S_0[\mathfrak{h},\Gamma]$ with respect to $\Gamma^\lambda{}_{\mu\nu}$ recovers the linearized Levi-Civita connection $\Gamma^\lambda{}_{\mu\nu}[\mathfrak{h}] = \frac{1}{2}\eta^{\lambda\rho}(\partial_\mu h_{\nu\rho} + \partial_\nu h_{\mu\rho} - \partial_\rho h_{\mu\nu})$ ($h_{\mu\nu} = -\mathfrak{h}_{\mu\nu} + \frac{1}{2}\eta_{\mu\nu}\mathfrak{h}$), while varying with respect to $\mathfrak{h}^{\mu\nu}$ reproduces the linearized Fierz--Pauli equation $G^{(1)}_{\mu\nu}(h) = 0$. Promoting $\eta^{\mu\nu} \to \bar{\mathfrak{g}}^{\mu\nu}$ temporarily in the quadratic connection block of Eq.~\eqref{ch02:eq_palatini_S0} yields the self-energy tensor $t_{\mu\nu}(\Gamma) = \delta S_0/\delta\bar{\mathfrak{g}}^{\mu\nu}|_{\bar{\mathfrak{g}}=\eta} = \Gamma^\rho{}_{\mu\nu}\Gamma^\lambda{}_{\rho\lambda} - \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\rho}$. Coupling $\mathfrak{h}^{\mu\nu}$ linearly to $t_{\mu\nu}(\Gamma)$ generates $S_1[\mathfrak{h},\Gamma] = \int \dd^4 x\,\mathfrak{h}^{\mu\nu} t_{\mu\nu}(\Gamma)$, which is completely independent of $\eta^{\mu\nu}$; hence $\delta S_1/\delta\bar{\mathfrak{g}}^{\mu\nu} \equiv 0$, terminating the self-coupling iteration identically at cubic order. Adding the total divergence $\int \dd^4 x\,\eta^{\mu\nu}(\partial_\lambda\Gamma^\lambda{}_{\mu\nu} - \partial_\nu\Gamma^\lambda{}_{\mu\lambda})$ reassembles $S_0 + S_1$ into Eq.~\eqref{ch02:eq_ehp_resummed} verbatim.
+\end{proof}
+
+Simultaneously, expressing the induced Einstein--Hilbert density in the Weitzenb\"ock teleparallel gauge ($\omega^a{}_{b\mu} \equiv 0$, Weitzenb\"ock connection $\hat{\Gamma}^\lambda{}_{\mu\nu} = e_a{}^\lambda\partial_\mu e^a{}_\nu$, torsion $T^\lambda{}_{\mu\nu} = \hat{\Gamma}^\lambda{}_{\mu\nu} - \hat{\Gamma}^\lambda{}_{\nu\mu}$, contortion $K^\lambda{}_{\mu\nu} \equiv \hat{\Gamma}^\lambda{}_{\mu\nu} - \mathring{\Gamma}^\lambda{}_{\mu\nu}$) yields the exact coordinate-independent \textbf{Teleparallel Equivalent of General Relativity (TEGR)} identity:
+\begin{equation}
+  e\,R(\mathring{\omega}) + e\,\mathbb{T} - 2\,\partial_\mu\!\bigl(e\,T^\mu\bigr) \;\equiv\; 0,
+  \qquad
+  \mathbb{T} \;\equiv\; \frac{1}{4} T^{\rho\mu\nu} T_{\rho\mu\nu} + \frac{1}{2} T^{\rho\mu\nu} T_{\nu\mu\rho} - T_\rho T^\rho.
+  \label{ch02:eq_tegr_identity}
+\end{equation}
+Indeed, subtracting metric-compatibility of $\hat{\Gamma}$ and $\mathring{\Gamma}$ gives antisymmetry $K_{\lambda\mu\nu} + K_{\nu\mu\lambda} = 0$, which together with $K^\lambda{}_{\mu\nu} - K^\lambda{}_{\nu\mu} = T^\lambda{}_{\mu\nu}$ solves uniquely for $K_{\lambda\mu\nu} = \frac{1}{2}(T_{\mu\lambda\nu} + T_{\nu\lambda\mu} + T_{\lambda\mu\nu})$ with traces $K^\mu{}_{\mu\nu} = T_\nu$ and $K^\lambda{}_{\mu}{}^\mu = -T^\lambda$. Expanding the identically vanishing Weitzenb\"ock curvature $\hat{R}^\rho{}_{\sigma\mu\nu}(\mathring{\Gamma} + K) \equiv 0$, contracting to the scalar identity $0 \equiv R(\mathring{\omega}) - 2\mathring{\nabla}_\mu T^\mu - T_\rho T^\rho + K_{\lambda\nu\mu} K^{\lambda\mu\nu}$, and using $4 K_{\lambda\nu\mu} K^{\lambda\mu\nu} = T^{\rho\mu\nu} T_{\rho\mu\nu} + 2 T^{\rho\mu\nu} T_{\nu\mu\rho}$ proves Eq.~\eqref{ch02:eq_tegr_identity} identically, casting the induced Einstein equations into the Yang--Mills-like divergence form $\partial_\nu(e\,S_a{}^{\mu\nu}) - e\,j_a{}^\mu = (8\pi G_{\mathrm{ind}}/c_0^4)\,e\,\Theta_a{}^\mu$ with superpotential $S_\rho{}^{\mu\nu} \equiv \frac{1}{2}(K^{\mu\nu}{}_\rho + \delta^\mu_\rho T^\nu - \delta^\nu_\rho T^\mu)$.
+
+Table~\ref{ch02:tab_uwvd_vs_pt} summarizes the six-axis structural comparison between UWVD~v2.1 and the flat-space $U(1)^4$ \emph{Unified Gravity} proposal of Partanen and Tulkki~\cite{PartanenTulkki2025}, clarifying how non-compact $\mathrm{Spin}(3,1)$ coframe covariance, unimodular $\mathrm{SDiff}(\mathcal{M})$ decoupling, all-loop fakeon finiteness, and discrete Voronoi--Delaunay numerical benchmarks separate UWVD from flat-background gauge-gravity sketches.
+
+\begin{table}[!htbp]
+\centering
+\caption[Six-axis structural comparison between UWVD v2.1 and Partanen--Tulkki $U(1)^4$ gravity]{Six-axis technical comparison contrasting UWVD~v2.1 against the flat-space $U(1)^4$ gauge-gravity proposal of Partanen and Tulkki~\cite{PartanenTulkki2025} across symmetry group, Weinberg--Witten evasion, loop finiteness, unitarity, vacuum energy, and strong-field/cosmological reach.}
+\label{ch02:tab_uwvd_vs_pt}
+\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.8cm}X@{}}
+\toprule
+Structural Axis & UWVD~v2.1 (Voronoi--Delaunay Wave--Vortex) & Partanen--Tulkki $U(1)^4$~\cite{PartanenTulkki2025} \\
+\midrule
+Symmetry group & Non-compact $\mathrm{Spin}(3,1) \times \mathrm{SM}$ coframe + unimodular $\mathrm{SDiff}(\mathcal{M})$ on $(K, K^*)$ & Four compact unitary $U(1)^4$ symmetries on flat Minkowski background \\
+Weinberg--Witten~\cite{WeinbergWitten1980} & Evaded cleanly via dynamical coframe & Flat-space limit faces unresolved Weinberg--Witten tension \\
+Multi-loop finiteness & All-loop $L \ge 2$ super-renormalizable ($\omega = 10 - 6L$, $I_{\mathrm{GS}}^{(2)} = \EgIGSLW$) & Tree and 1-loop BRST studied; multi-loop renormalizability open \\
+Unitarity \& UV floor & Double-quartic fakeon ($\le \EgOptFakeonRes$) shielded below OS2-positive benchmark floor $r_0 = 2\ell_P$ ($\kappa_0=2$ ansatz) & Flat-space 1-loop BRST; nonlinear higher-order cuts open \\
+Vacuum energy & Unimodular $\mathrm{SDiff}(\mathcal{M})$ enforces $\Omega_\Lambda^{\mathrm{bare}} \equiv 0$; NEC cosmology (Ch.~8) & Cosmological constant problem outside published scope \\
+Strong gravity / cosmos & Regular $S^4$ BH cores ($r_0 = 2\ell_P$ ansatz), $1/r^2$ DEC Green's benchmark, galaxies, CMB, $S_8$ & Weak-field QFT, 1-loop WEP, and TEGR limit only \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Gauge-Dominated Ultraviolet de~Sitter Core Stability and the Ghost-Free \texorpdfstring{$SO(10) \to \mathrm{SM}$}{SO(10) -> SM} Corridor}
+\label{ch02:subsec_gauge_ds_corridor}
+
+The negative spin-1 anti-screening coefficient ($-4 N_v$ in Eq.~\eqref{ch02:eq_A0_A1_supertrace}) poses a crisp physical question across energy scales: (i)~can deconfined gluons in terrestrial quark--gluon plasma (QGP) or neutron-star cores perturb $G_{\mathrm{ind}}$? And (ii)~what prevents a spin-2 ghost instability ($c_1 < 0$) in extreme ultraviolet gauge-dominated phases such as $SO(10)$ grand unification ($N_v = 45 \implies -4 N_v = -180$, yielding $A_1 = -32.78$ for $10_{\mathbb{C}} + 126_{\mathbb{C}}$ at $\lambda = 0$ and $A_1 = -112.0$ for minimal $10_{\mathbb{C}}$) or inside Planckian regular black-hole cores?
+
+At hadronic and compact-star energies, the mass-threshold factor under $F_{\mathrm{LW}}^{(2)}$ suppresses gluon deconfinement shifts by $(E/M_{\mathrm{UV}})^2 \ln(M_{\mathrm{UV}}/E)$: $\Delta G/G \sim 3.3\times 10^{-41}$ in QGP ($T_c = 156\,\mathrm{MeV}$) and $\Delta G/G \sim 2.9\times 10^{-39}$ in neutron-star cores ($\mu_B = 1.5\,\mathrm{GeV}$), leaving WEP, GW170817, and Chapter~5 nuclear equations of state completely untouched. At extreme curvature where $c_1 \equiv \frac{1}{2} A_1^{\mathrm{eff}} M_{\mathrm{Pl,red}}^2 < 0$, however, including the induced quadratic $a_2$ operator $\alpha_R R^2$ together with its one-loop trace-anomaly running $\beta_R R^2 \ln(R/\mu^2)$ ($\beta_R < 0$) or cubic $a_3$ term $\gamma_3 R^3$ ($\gamma_3 < 0$) flips the stability sign completely!
+
+\begin{theorem}[Gauge-Dominated UV de~Sitter Core Stability and Ghost-Free $SO(10) \to \mathrm{SM}$ Corridor]
+\label{ch02:thm_gauge_ds_corridor}
+Consider the induced strong-curvature effective Lagrangian $f(R)$ in a gauge-dominated ultraviolet phase where $c_1 \equiv \frac{1}{2} A_1^{\mathrm{eff}} M_{\mathrm{Pl,red}}^2 < 0$ and $\alpha_R > 0$:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{One-loop trace-anomaly de~Sitter core ($f(R) = c_1 R + \alpha_R R^2 + \beta_R R^2\ln(R/\mu^2)$, $\beta_R < 0$):} The trace equation $R f'(R) - 2 f(R) = -c_1 R + \beta_R R^2 = 0$ fixes an exact de~Sitter core at $R_{\mathrm{dS}} = c_1/\beta_R > 0$ obeying the exact Faraoni--Starobinsky stability sign-flip identity
+  \begin{equation}
+    f'(R_{\mathrm{dS}}) - R_{\mathrm{dS}}\,f''(R_{\mathrm{dS}}) \;\equiv\; -c_1 \;=\; |c_1| \;>\; 0,
+    \label{ch02:eq_ds_log_stab}
+  \end{equation}
+  guaranteeing simultaneous tensor ghost-freedom ($f' > 0$), Dolgov--Kawasaki tachyon-freedom ($f'' > 0$), and positive scalaron mass-squared ($m_{\mathrm{eff}}^2 = |c_1|/[3 f''(R_{\mathrm{dS}})] > 0$) whenever $\alpha_{\mathrm{eff}}(R_{\mathrm{dS}}) > \frac{3}{2}|\beta_R|$.
+  \item \textbf{Heat-kernel $a_1 + a_2 + a_3$ black-hole core ($f(R) = c_1 R + \alpha_R R^2 + \gamma_3 R^3$, $\gamma_3 < 0$):} At the de~Sitter root $R_{\mathrm{dS}} = \sqrt{c_1/\gamma_3} > 0$,
+  \begin{equation}
+    f'(R_{\mathrm{dS}}) - R_{\mathrm{dS}}\,f''(R_{\mathrm{dS}}) \;\equiv\; -2 c_1 \;=\; 2|c_1| \;>\; 0,
+    \label{ch02:eq_ds_cubic_stab}
+  \end{equation}
+  establishing simultaneous $f' > 0$, $f'' > 0$, $m_{\mathrm{eff}}^2 > 0$ whenever $\alpha_R R_{\mathrm{dS}} > 3|c_1|$. At the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$) for a regular black-hole core ($R_{\mathrm{core}} = 24\pi M_{\mathrm{Pl,red}}^2 = \vTwoSixOsRcore\,M_{\mathrm{Pl,red}}^2$, Chapter~9) with $A_1 = -32.78$, this requires only $\alpha_R > \vTwoSixOsAlphaCrit$---cleared already at $\mathcal{O}(1)$ one-loop coupling ($\alpha_R = 1$: $1.53\times$ margin) and by $8.59\times 10^8\times$ at the Starobinsky scale $\alpha_R = 5.602\times 10^8$.
+  \item \textbf{Pre-inflationary ghost-free corridor and GUT monopole dilution:} Along any cosmological exit from a gauge-dominated $SO(10)$ phase ($c_1 < 0$) into the attractive Standard Model phase ($c_1^{\mathrm{SM}} > 0$), tensor ghost-freedom $f'(R) = c_1(t) + 2\alpha_R R(t) > 0$ forces symmetry breaking to occur strictly above the ghost wall:
+  \begin{equation}
+    R \;>\; R_{\min} \;\equiv\; \frac{|c_1|}{2\alpha_R}
+    \quad\Longleftrightarrow\quad
+    H_{\mathrm{SB}} \;>\; H_{\min} \;=\; \sqrt{\frac{|A_1|\,M_{\mathrm{Pl,red}}^2}{48\,\alpha_R}}.
+    \label{ch02:eq_so10_corridor}
+  \end{equation}
+  At $\alpha_R = 5.602\times 10^8$ (Chapter~8), Eq.~\eqref{ch02:eq_so10_corridor} forces $H_{\mathrm{SB}} > H_{\min} = 8.50\times 10^{13}\,\mathrm{GeV} = 5.68\,H_{\mathrm{inf}}(N_* = 55)$ for $10_{\mathbb{C}} + 126_{\mathbb{C}}$ ($3.62\,H_{\mathrm{inf}}$ with a $\mathbf{54}$; $10.50\,H_{\mathrm{inf}}$ for minimal $10_{\mathbb{C}}$)---strictly preceding the $55\text{--}60$ observable e-folds of Starobinsky inflation at $H_{\mathrm{inf}} = 1.50\times 10^{13}\,\mathrm{GeV}$~\cite{Starobinsky1980}, automatically diluting GUT monopoles and protecting all CMB acoustic peaks!
+\end{enumerate}
+\end{theorem}
+
+Table~\ref{ch02:tab_gauge_corridor} and Figure~\ref{ch02:fig_gauge_ds_corridor} summarize this entire anti-screening hierarchy across nuclear, compact-object, black-hole, and grand-unified phases.
+
+\begin{table}[!htbp]
+\centering
+\caption[Scale hierarchy of spin-1 gluon/gauge anti-screening from QGP to $SO(10)$]{Quantitative scale hierarchy of spin-$1$ standing-wave anti-screening across nuclear, compact-star, regular black-hole core, and $SO(10)$ grand-unification regimes under $F_{\mathrm{LW}}^{(2)}$ ($M_{\mathrm{UV}} = \EgMuvGeV\,\mathrm{GeV}$, $\alpha_R^{\mathrm{Staro}} = 5.602\times 10^8$).}
+\label{ch02:tab_gauge_corridor}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccp{5.0cm}@{}}
+\toprule
+Physical Regime / Phase & Scale $E$ or $A_1^{\mathrm{eff}}$ & $\Delta G/G$ or $H_{\min}$ & Tensor/Scalaron Sign & Outcome \\
+\midrule
+QGP crossover ($T_c = 156\,\mathrm{MeV}$) & $E/M_{\mathrm{UV}} = 1.8\times 10^{-21}$ & $\Delta G/G \sim 3.3\times 10^{-41}$ & $A_1 = +1 > 0$ & WEP \& GR intact \\
+Neutron-star core ($\mu_B = 1.5\,\mathrm{GeV}$) & $E/M_{\mathrm{UV}} = 1.8\times 10^{-20}$ & $\Delta G/G \sim 2.9\times 10^{-39}$ & $A_1 = +1 > 0$ & Ch.~5 EoS \& GW170817 intact \\
+BH core ($R_{\mathrm{core}} = \vTwoSixOsRcore\,M_{\mathrm{Pl,red}}^2$) & $A_1 = -32.78$ & $\alpha_R > \vTwoSixOsAlphaCrit$ suffices & $f', f'', m_{\mathrm{eff}}^2 > 0$ & Stable ghost-free dS core \\
+$SO(10)$ $10_{\mathbb{C}} + 126_{\mathbb{C}} + 54$ & $A_1 = -13.32$ & $H_{\min} = 5.42\times 10^{13}\,\mathrm{GeV}$ & $3.62\,H_{\mathrm{inf}}$ corridor & Pre-inflationary exit \\
+$SO(10)$ $10_{\mathbb{C}} + 126_{\mathbb{C}}$ & $A_1 = -32.78$ & $H_{\min} = 8.50\times 10^{13}\,\mathrm{GeV}$ & $5.68\,H_{\mathrm{inf}}$ corridor & GUT monopoles diluted \\
+$SO(10)$ minimal $10_{\mathbb{C}}$ ($\xi = 0$) & $A_1 = -112.0$ & $H_{\min} = 1.57\times 10^{14}\,\mathrm{GeV}$ & $10.50\,H_{\mathrm{inf}}$ corridor & Ghost-free exit above $H_{\mathrm{inf}}$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig_ch2_gauge_ds_so10_corridor.png}
+  \caption[Gauge-dominated UV de~Sitter core stability and pre-inflationary $SO(10) \to \mathrm{SM}$ corridor]{Phase structure of Theorem~\ref{ch02:thm_gauge_ds_corridor}: (a)~tensor kinetic weight $f'(R)$ and Dolgov--Kawasaki stability weight $40\,f''(R)$ across the gauge-dominated ultraviolet phase ($A_1 = -32.78$, $c_1 = -16.39\,M_{\mathrm{Pl,red}}^2$) for cubic $a_1+a_2+a_3$ ($\alpha_R = 1.0, 2.0$) and one-loop trace-anomaly log ($\alpha_{\mathrm{eff}} = 1.5$) cores, confirming simultaneous ghost-freedom, tachyon-freedom, and linear stability ($m_{\mathrm{eff}}^2 > 0$, $\alpha_R > \vTwoSixOsAlphaCrit$) at the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$) for a regular black-hole core ($R_{\mathrm{core}} = \vTwoSixOsRcore\,M_{\mathrm{Pl,red}}^2$); (b)~pre-inflationary $SO(10) \to \mathrm{SM}$ exit corridor in the $(|A_1^{\mathrm{eff}}|, H/H_{\mathrm{inf}})$ plane showing the forbidden ghost wall $f'(R) \le 0$ ($H \le H_{\min}$) and all three Table~\ref{ch02:tab_gauge_corridor} models forced strictly above the Starobinsky plateau $H_{\mathrm{inf}}(N_* = 55) = 1.50\times 10^{13}\,\mathrm{GeV}$, diluting GUT monopoles while keeping the LiteBIRD low-$\ell$ window accessible.}
+  \label{ch02:fig_gauge_ds_corridor}
+\end{figure}
+
+\FloatBarrier
+
+% ==============================================================================
+\section{Covariant Raychaudhuri Wave Focusing and Infrared Screening Law~I}
+\label{ch02:sec_raychaudhuri_focusing}
+
+The emergent unimodular Einstein equations~\eqref{ch01:eq_unimodular_eom} govern how local energy density bends spacetime curvature, but in a pure wave--vortex ontology the direct geometric observable of gravity is the \textbf{focusing or defocusing of congruences of wave-front normals}---precisely what the optical deflection of Experiment~4 exhibited on a 3D BCC mesh. Let $\Theta(x)$ be the global relational wave phase on the curved manifold $\mathcal{M}$, defining the hypersurface-orthogonal unit timelike wave-front four-velocity $u_\mu \equiv \partial_\mu\Theta / \sqrt{-g^{\alpha\beta}\partial_\alpha\Theta\partial_\beta\Theta}$ ($u_\mu u^\mu = -1$, zero vorticity $\omega_{\mu\nu} \equiv 0$) with expansion scalar $\theta \equiv \nabla_\mu u^\mu$, shear tensor $\sigma_{\mu\nu} \equiv h_{(\mu}{}^\alpha h_{\nu)}{}^\beta \nabla_\alpha u_\beta - \frac{1}{3}\theta h_{\mu\nu}$ ($h_{\mu\nu} \equiv g_{\mu\nu} + u_\mu u_\nu$), and four-acceleration $a_\mu \equiv u^\nu\nabla_\nu u_\mu$.
+
+\begin{workedderivation}{Wave-Front Raychaudhuri Focusing Equation and Coupling to Emergent Einstein Dynamics}
+Applying the Ricci identity $(\nabla_\mu\nabla_\nu - \nabla_\nu\nabla_\mu) u^\mu = R_{\nu\alpha} u^\alpha$ to the congruence expansion $\theta = \nabla_\mu u^\mu$ and contracting with $u^\nu$ gives
+\begin{equation}
+  u^\nu\nabla_\nu(\nabla_\mu u^\mu) \;=\; u^\nu\nabla_\mu\nabla_\nu u^\mu - R_{\nu\alpha} u^\nu u^\alpha
+  \;=\; \nabla_\mu\bigl(u^\nu\nabla_\nu u^\mu\bigr) - (\nabla_\mu u^\nu)(\nabla_\nu u^\mu) - R_{\mu\nu} u^\mu u^\nu.
+\end{equation}
+Decomposing the transverse velocity gradient of the irrotational wave-front congruence ($\omega_{\mu\nu} \equiv 0$) as $\nabla_\mu u_\nu = \frac{1}{3}\theta h_{\mu\nu} + \sigma_{\mu\nu} - u_\mu a_\nu$ evaluates $(\nabla_\mu u^\nu)(\nabla_\nu u^\mu) = \frac{1}{3}\theta^2 + \sigma_{\mu\nu}\sigma^{\mu\nu}$, yielding the exact \textbf{covariant wave-front Raychaudhuri equation}:
+\begin{equation}
+  \frac{\dd\theta}{\dd\tau} \;=\; -\frac{1}{3}\theta^2 - \sigma_{\mu\nu}\sigma^{\mu\nu} + \nabla_\mu a^\mu - R_{\mu\nu} u^\mu u^\nu.
+  \label{ch02:eq_raychaudhuri}
+\end{equation}
+Substituting the emergent Einstein equation $R_{\mu\nu} = \frac{8\pi G_{\mathrm{ind}}}{c_0^4}(T_{\mu\nu} - \frac{1}{2}g_{\mu\nu} T) + \Lambda_{\mathrm{IR}} g_{\mu\nu}$ directly connects wave-front focusing to local closed-vortex energy density and pressure:
+\begin{equation}
+  -R_{\mu\nu} u^\mu u^\nu \;=\; -\frac{4\pi G_{\mathrm{ind}}}{c_0^4}\bigl(\rho c_0^2 + 3 P\bigr) + \Lambda_{\mathrm{IR}}.
+  \label{ch02:eq_raychaudhuri_source}
+\end{equation}
+Equation~\eqref{ch02:eq_raychaudhuri_source} displays the exact physical unity of UWVD~v2.1 across every curvature regime:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Weak-field and galactic attraction ($\rho c_0^2 + 3 P > 0$):} The focusing term $-R_{\mu\nu} u^\mu u^\nu < 0$ converges neighboring wave rays toward closed-vortex matter concentrations, reproducing optical deflection and $1/r^2$ Newtonian attraction (Experiments~4 and~7).
+  \item \textbf{Planck-core defocusing bounce (benchmark ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, $\kappa_0 = 2$):} Deep inside collapsing matter, once energy density approaches the vacuum-depletion floor $\varepsilon_0$, the effective equation of state crosses $P_{\mathrm{eff}} \to -\varepsilon_0$ ($\rho c_0^2 + 3 P_{\mathrm{eff}} < 0$), flipping the sign of $-R_{\mu\nu} u^\mu u^\nu > 0$ so wave congruences defocus smoothly into a regular de~Sitter core with zero curvature singularity (Chapter~9).
+\end{itemize}
+\end{workedderivation}
+
+Remarkably, the Raychaudhuri expansion scalar $\theta = \nabla_\mu u^\mu$ also solves one of the sharpest structural puzzles bridging Part~I (local gravity) to Part~III (galactic dynamics and precision cosmology, Chapters~6--8). In the complete single-action covariant theory~\cite{PavliukSAEG}, the infrared horizon standing-wave sector (responsible for the galactic Radial Acceleration Relation at $a_0 = c_0 H_0/(2\pi) = \FlAzeroUPD\,\mathrm{m\,s^{-2}}$ with zero dark-matter particles) is switched on when the dimensionless acceleration invariant $Y \equiv c_0^4 a_\mu a^\mu / a_0^2$ drops below unity. If $Y$ entered the screening argument alone without cosmological expansion screening, then on linear cosmological scales where $Y \ll 1$, nonlinear 3D particle-mesh (PM) simulations show that unscreened horizon enhancement drives a catastrophic clustering blow-up ($S_8 = \VTwoThreeYZeroFourSEight$ at weak uniform screening $y_0 = 0.04$, or $S_8 = \VTwoThreeEfePmSEight$ under uniform cosmic-web external-field screening, violating Planck/Euclid $S_8 \in [0.76, 0.85]$ by more than $20\sigma$!).
+
+The unique, zero-new-field, strictly covariant screening invariant constructed directly from the wave-front congruence $u^\mu$ combines the acceleration scalar $Y$ with the positive-expansion part of the Raychaudhuri scalar, $\theta_+ \equiv \max(\nabla_\mu u^\mu, 0)$ (\textbf{Covariant Screening Law~I}):
+\begin{equation}
+  \mathcal{I}_{\mathrm{cov}} \;\equiv\; Y + \left(\frac{2 c_0\,\theta_+}{3 a_0}\right)^2,
+  \qquad
+  \theta_+ \;\equiv\; \max\!\bigl(\nabla_\mu u^\mu,\; 0\bigr),
+  \qquad
+  Y \;\equiv\; \frac{c_0^4\,a_\mu a^\mu}{a_0^2}.
+  \label{ch02:eq_raychaudhuri_law1}
+\end{equation}
+Because $\theta_+$ acts as a purely geometric covariant switch distinguishing collapsing/bound structures from the expanding Hubble flow, Eq.~\eqref{ch02:eq_raychaudhuri_law1} simultaneously satisfies four disparate observational regimes with \emph{zero free parameters} (Figure~\ref{ch02:fig_raychaudhuri_screening}):
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Bound and virialized systems (Solar System, SPARC galaxies, Milky Way):} Inside stationary or bound orbits, $\theta \le 0 \implies \theta_+ \equiv 0$, so $\mathcal{I}_{\mathrm{cov}} \equiv Y$ identically! Solar System Cassini screening ($e^{-\sqrt{x_{\mathrm{Sat}}}}$) and galactic rotation curves (Chapter~6) are completely untouched.
+  \item \textbf{Early JWST massive halo collapse ($z \approx 10.5$):} Once an overdense protogalactic region reaches turnaround and begins collapsing, $\theta \le 0 \implies \theta_+ \equiv 0$ switches off Hubble screening automatically, accelerating $3\sigma$ halo collapse to $z_{\mathrm{coll}} = \VTwoThreeLawOneJwst$ (matching GN-z11 at $z = 10.60$~\cite{Bunker2023} vs.\ $\Lambda$CDM's $\VTwoThreeGrJwst$!).
+  \item \textbf{Linear and weakly nonlinear 3D PM cosmology ($S_8$ and $P(k)$):} In the expanding Hubble background, $\theta = 3 H(z) > 0 \implies \frac{2 c_0 \theta_+}{3 a_0} = \frac{2 c_0 H(z)}{c_0 H_0 / (2\pi)} = 4\pi E(z) \approx \VTwoThreeFourPi\,E(z)$, automatically suppressing linear-scale clustering enhancement so that exact 3D PM simulations match Planck/Euclid $P(k)$ to $P(k=0.25)/P_{\mathrm{GR}} = \VTwoThreeLawOnePkRat$ (well inside $\pm 15\%$ tolerance) and yield $S_8 = \VTwoThreeLawOneSEight$!
+  \item \textbf{Local KBC supervoid $H_0$ vs.\ $S_8$ exclusion curve:} As proved by the 3D PM exclusion locus in Figure~\ref{ch02:fig_raychaudhuri_screening}(a), no scale-independent screening threshold can simultaneously hold $S_8 \le 0.85$ and raise the local KBC supervoid expansion rate to the SH0ES Cepheid value $H_0^{\mathrm{loc}} = 73.04 \pm 1.04\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$~\cite{Riess2022}. Covariant Law~I uniquely predicts $H_0^{\mathrm{loc}} = \VTwoThreeLawOneKbcHZero\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$---in clean agreement with JWST TRGB/JAGB measurements ($69.85 \pm 1.75\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$~\cite{Freedman2025})---while transparently recording that if SH0ES $73.04$ persists, a separate scale-dependent ($k < 0.02\,h\,\mathrm{Mpc}^{-1}$) void operator would be required (Chapter~8).
+\end{enumerate}
+
+Table~\ref{ch02:tab_scale_decoupling} synthesizes the hierarchical scale separation across more than sixty orders of magnitude in curvature---confirming that ultraviolet fakeon operators, intermediate Einstein/optical gravity, and infrared Raychaudhuri-screened horizon standing waves never cross-contaminate one another.
+
+\begin{table}[!htbp]
+\centering
+\caption[Hierarchical scale decoupling across five curvature regimes of UWVD v2.1]{Quantitative cross-contamination audit across five physical curvature regimes spanning $> 60$ decades from the fakeon scale $M_{\mathrm{UV}}$ down to galactic outskirts, verifying clean separation of ultraviolet, post-Newtonian, and Covariant Law~I infrared sectors.}
+\label{ch02:tab_scale_decoupling}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lcccp{5.0cm}@{}}
+\toprule
+Physical Regime & UV Fakeon Sector & GR / Optical Core & IR Raychaudhuri / $\mathcal{Q}_D$ & Empirical Benchmark \\
+\midrule
+UV pole ($q = \FlMuvGeV\,\mathrm{GeV}$) & $\mathcal{O}(1)$ ($0.75$ cap) & UV-regulated & $\sim 10^{-108}$ & All-loop finiteness ($L\ge 2$) \\
+LHC $2\to 2$ ($q = 14\,\mathrm{TeV}$) & $\FlMollerLHC$ shift & Pure GR / TEGR & $\sim 10^{-120}$ & Collider unitarity intact \\
+Saturn / Cassini ($9.54\,\mathrm{AU}$) & $\sim 10^{-191}$ & $\Psi \equiv \Phi$, $\gamma = 1$ & $\sim 10^{-334}$ ($\theta_+ = 0$) & $|Q_2| < 3\times 10^{-27}\,\mathrm{s}^{-2}$~\cite{Hees2014} \\
+GW170817 ($100\,\mathrm{Hz}$) & $0$ on-shell & $c_T \equiv c_0$ & $\equiv 0$ ($\delta u_\mu[h^{\mathrm{TT}}]\equiv 0$) & $|c_T/c_0 - 1| \lesssim 10^{-15}$~\cite{Abbott2017} \\
+Linear 3D PM / Galaxies & $\sim 10^{-224}$ & Transitions to RAR & Law~I: $4\pi E(z)$ / $\theta_+ = 0$ & $S_8 = \VTwoThreeLawOneSEight$, JWST $z = \VTwoThreeLawOneJwst$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig20_covariant_raychaudhuri_screening.png}
+  \caption[Covariant Raychaudhuri Screening Law I ($\mathcal{I}_{\mathrm{cov}}$) and 3D PM $S_8$ vs.\ KBC $H_0$ tradeoff]{Quantitative verification of Covariant Raychaudhuri Screening Law~I ($\mathcal{I}_{\mathrm{cov}} = Y + (2 c_0\theta_+/(3 a_0))^2$, Eq.~\eqref{ch02:eq_raychaudhuri_law1}): (a)~exact 3D particle-mesh (PM) exclusion locus in the $(H_0^{\mathrm{loc}}, S_8)$ plane showing that uniform screening ($y_0 = 0.04 \to S_8 = \VTwoThreeYZeroFourSEight$) and late-time unscreening ($z_u = 5.0 \to S_8 = \VTwoThreeLateFiveSEight$) violate cosmic-shear bounds catastrophically, whereas Covariant Law~I (green star: $S_8 = \VTwoThreeLawOneSEight$, $H_0^{\mathrm{loc}} = \VTwoThreeLawOneKbcHZero\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$) hits both $S_8$ and JWST TRGB/JAGB cleanly; (b)~3D PM nonlinear power-spectrum ratio $P(k=0.25)/P_{\mathrm{GR}}$ vs.\ screening threshold $y_{\mathrm{scr},0}$, showing Covariant Law~I at $4\pi = \VTwoThreeFourPi$ sitting cleanly inside the $\pm 15\%$ Planck+Euclid tolerance band ($P/P_{\mathrm{GR}} = \VTwoThreeLawOnePkRat$); (c)~simultaneous bar comparison proving that \emph{only} Covariant Law~I hits both $S_8 \approx 0.84$ and early JWST $3\sigma$ collapse $z_{\mathrm{coll}} = \VTwoThreeLawOneJwst$ (matching GN-z11); (d)~summary panel of Law~I regimes and five open-boundary closures across the treatise.}
+  \label{ch02:fig_raychaudhuri_screening}
+\end{figure}
+
+\FloatBarrier
+
+% ==============================================================================
+\section{Chapter 2 Synthesis, Lean 4.36.0 Algebraic Identities \& Ledger Checks, and Bridge to Part II}
+\label{ch02:sec_synthesis}
+
+Consistent with the treatise-wide Lean~4.36.0 transparency breakdown (\textbf{18 universal ordered-field algebraic identities} in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean}, plus \textbf{4 zero-axiom arithmetic ledger checks} in \codeid{UWVD_Ledger_Checks.lean} explicitly separated from universal identities, alongside \textbf{112 inherited companion UPD theorems} whose independent audit remains open), Table~\ref{ch02:tab_lean_ch02} compiles Chapter~2's five universal algebraic identities (Identities~5--8 and~15) together with its three separate arithmetic ledger checks (Ledger Checks~1--3; zero \texttt{sorry}, zero custom axioms).
+
+\begin{table}[!htbp]
+\centering
+\caption[Chapter 2 Lean 4.36.0 ordered-field algebraic identities and separate arithmetic ledger checks]{Chapter~2 universal algebraic identities (Identities~5--8 and~15 of 18, \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean}) and separate zero-axiom arithmetic ledger checks (Ledger Checks~1--3 of 4, \codeid{UWVD_Ledger_Checks.lean}, explicitly separated from universal theorems; pure Lean~4.36.0, zero \texttt{sorry}, zero custom axioms).}
+\label{ch02:tab_lean_ch02}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{6.0cm}cX@{}}
+\toprule
+Ref. & Lean~4.36.0 Identifier & Ch.~2 Ref. & Verified Algebraic Identity / Threshold Check \\
+\midrule
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textit{Part A --- Universal Ordered-Field Algebraic Identities (\codeid{UWVD_Wave_Vortex_Formal_Proofs.lean}, 5 of 18)}} \\
+Id~5 & \codeid{uwvd_bcc_voronoi_hodge_continuum_dispersion} & Thm~\ref{ch02:thm_bcc_stiffness} & 3D BCC Hodge stars ($\frac{1}{2}, \frac{1}{8}, \frac{3}{8}$) lock $c_0^2 \equiv 1$ \\
+Id~6 & \codeid{uwvd_4d_d4_voronoi_exact_o4_isotropy} & Thm~\ref{ch02:thm_d4_exact_o4} & 4D $D_4$ (24-cell) Eucl.\ $SO(4)$ quartic $= -\frac{1}{12}|\mathbf{k}|^4$ \\
+Id~7 & \codeid{uwvd_4d_hypercubic_breaks_o4_isotropy} & Thm~\ref{ch02:thm_hc_breaks_o4} & 4D Hypercubic Eucl.\ $SO(4)$ defect $= +\frac{1}{6}\sum_{i<j} k_i^2 k_j^2 > 0$ \\
+Id~8 & \codeid{uwvd_casimir_euler_maclaurin_exact_coefficient} & Thm~\ref{ch02:thm_casimir_em} & Canonical $F_{\mathrm{LW}}^{(2)}$ Casimir IR: $c_E = -\frac{1}{720}$, $c_F = -\frac{1}{240}$ \\
+Id~15 & \codeid{uwvd_induced_gravity_supertrace_and_uv_matching} & Thm~\ref{ch02:thm_supertrace_sign_flip} & $A_1$: $-32$ ($SU(3)$), $+1$ (SM), $+4 \Rightarrow N_G=12$ ($\mathrm{SM}+3\nu_R$, $\xi_H=0$), $+1 \Rightarrow N_G=48$ ($\xi_H=\frac{1}{8}$ or $U(1)_{B-L}$ $\xi_{\Phi_R}^*=\frac{1}{12}$) \\
+\midrule
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textit{Part B --- Separate Zero-Axiom Arithmetic Ledger Checks (\codeid{UWVD_Ledger_Checks.lean}, 3 of 4; not universal theorems)}} \\
+LC~1 & \codeid{ledger_exp2_exp3_thresholds} & Sec.~\ref{ch02:subsec_bcc_isotropy} & Threshold check: Exp~2 $4.88\times$ BCC isotropy (\& Exp~3) \\
+LC~2 & \codeid{ledger_exp5_600cell_thresholds} & Thm~\ref{ch02:thm_supertrace_sign_flip} & Threshold check: Exp~5 600-cell $\chi=0$, gap, $t=0.15$ shift \\
+LC~3 & \codeid{ledger_exp6_exp7_exp8_thresholds} & Sec.~\ref{ch02:subsec_exp7_newton} & Threshold check: Exp~7 $L=48$ BCC counts/$1/r$ fit (\& Exps~6, 8) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{keyresult}{Part I Synthesis (Chapters 1--2) and Bridge to Part II}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Four historic obstructions resolved:} The sole canonical 4D covariant double-quartic rational fakeon completion $G_{\mathrm{LW}}^{(2)}(k)$ (with the earlier exponential filter retired) eliminates the 3D BPS superluminal scalar ($\lambda \equiv 1, \alpha \equiv 0, c_T \equiv c_0$), guarantees all-loop $L \ge 2$ finiteness ($\omega = 10 - 6L$, $I_{\mathrm{GS}}^{(2)} = \EgIGSLW$) and optical-theorem unitarity ($\le \EgOptFakeonRes$), and yields the smooth regular potential $V_{\mathrm{LW}}^{(2)}(0) = -\EgPotZeroCoeff\,G_{\mathrm{ind}} m_1 m_2 M_{\mathrm{UV}}$ shielded $8\sqrt{3} = \EgShieldMargin\times$ above the OS2-positive benchmark floor ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$, derived from the sole fundamental scale $s_{\min} = \ell_P^2/N_G$).
+  \item \textbf{Isotropic Voronoi--Delaunay wave geometry verified:} 3D BCC suppresses wave anisotropy $4.88\times$ over Simple Cubic (Exp~2, Lean Identity~5, Ledger Check~1), while the 4D $D_4$ (24-cell) root-system 5-design eliminates $\mathcal{O}(k^4)$ \textbf{Euclidean $SO(4)$} anisotropy \emph{identically} (Exp~9, Lean Identities~6--7: $\uwvdFourDFactor\times$ better at $|\mathbf{k}| = 1.5$, $\uwvdFourDFactorLowK\times$ at $|\mathbf{k}| = 0.4$; passage to Lorentzian isotropy requires Wick rotation).
+  \item \textbf{Consistency benchmarks and UV-finite Casimir waves:} Under explicit weak-field postulates, symplectic BSW Verlet evolution refracts and delays wave packets around a prescribed capacity profile $C_v$ ($\Delta y = \uwvdRefrDy$, $\Delta x = \uwvdRefrDx$, drift $\uwvdRefrDrift$, Exp~4); exact $L = 48$ BCC Poisson Green's-function inversion ($\uwvdNewtNv$ vertices, residual $8.88\times 10^{-16}$) confirms isotropic $1/r$ ($1/r^2$ force) scaling (slope $\uwvdNewtSlope$, anisotropy $\uwvdNewtAnisoPct\%$, Exp~7, Ledger Check~3); and the canonical rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2)$ reproduces exact QED Casimir coefficients ($-1/720, -1/240$; Lean Identity~8, IR match $\uwvdCasIrRatioE$, Exp~10) while capping the $d \to 0^+$ limit at $+1/(8\pi^2)$.
+  \item \textbf{Induced Einstein dynamics and covariant focusing:} One-loop standing-wave variation of the official $\mathrm{SM} + 3\nu_R$ spectrum at $G_{\mathrm{bare}}^{-1} \equiv 0$ yields the three-generation supertrace sign flip ($A_1 = +4 \Rightarrow N_G = 12$ at $\xi_H = 0$, or canonical UV-matched $A_1^{\mathrm{tot}} = +1 \Rightarrow N_G = 48$ at $\xi_H = 1/8$ / $U(1)_{B-L}$ $\xi_{\Phi_R}^* = 1/12$; Lean Identity~15, Ledger Check~2), nonlinear Einstein/TEGR uniqueness via Feynman--Deser, ghost-free gauge-dominated de~Sitter cores ($\alpha_R > \vTwoSixOsAlphaCrit$), pre-inflationary $SO(10) \to \mathrm{SM}$ breaking ($H_{\mathrm{SB}} > 5.68\,H_{\mathrm{inf}}$), and Covariant Raychaudhuri Screening Law~I ($S_8 = \VTwoThreeLawOneSEight$, JWST $z_{\mathrm{coll}} = \VTwoThreeLawOneJwst$).
+\end{itemize}
+\end{keyresult}
+
+\begin{scopecomment}{Open Frontiers Recorded at the Close of Part I}
+Maintaining strict scientific transparency, three open theoretical boundaries remain recorded at the end of Part~I: (i)~a fully non-perturbative all-orders continuum proof of curved-space fakeon unitarity beyond perturbative loop orders (physically superseded above $\mu_{\mathrm{floor}}$ by the OS2-positive discrete Voronoi floor parametrized by the derived benchmark ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, $\kappa_0 = 2$); (ii)~microscopic derivation of the ultraviolet matching condition maintaining canonical $A_1^{\mathrm{tot}}(M_{\mathrm{UV}}) = +1$ ($N_G = 48$) for official $\mathrm{SM}+3\nu_R$ ($\xi_H(M_{\mathrm{UV}}) = 1/8$ or gauged $U(1)_{B-L}$ $\xi_{\Phi_R}^* = 1/12$, plus $\Delta A_1^{\mathrm{heavy}}(M_{\mathrm{UV}}) = 0$ above $SO(10)$ thresholds) directly from the discrete Voronoi action; and (iii)~observational resolution of the $H_0^{\mathrm{loc}}$ fork between JWST TRGB/JAGB ($69.85$, matched zero-parameter by Covariant Law~I at $\VTwoThreeLawOneKbcHZero$) and SH0ES Cepheids ($73.04$).
+\end{scopecomment}
+
+Part~I has shown how smooth emergent spacetime geometry, relativistic optical refraction, and Einstein's field equations crystallize from propagating $p$-form waves on circumcentric 3D BCC and 4D $D_4$ Voronoi--Delaunay complexes. Yet one foundational mystery still awaits microscopic construction: \emph{what are the localized massive bodies that source vacuum capacity depletion $C(x)$ in the first place, why do they never collapse into singularities under Derrick's theorem, and how do closed topological vortices generate color confinement, the $SU(3)_c$ glueball mass gap, and hadronic mass?} We turn to that exact wave--vortex theory of matter in Part~II, beginning in Chapter~3 with closed dual vortex rings ($d_2 n \equiv 0$), chiral Beltrami Hopfions, global non-perturbative bypass of Derrick's theorem, and $-35\%$ collapse-shock survival.

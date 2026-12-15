@@ -1,0 +1,37 @@
+{
+  "lean_version": "4.36.0",
+  "algebraic_identities": {
+    "file": "UWVD_Wave_Vortex_Formal_Proofs.lean",
+    "exit_code": 0,
+    "elapsed_sec": 8.74,
+    "audited_declarations": 18,
+    "zero_axiom_declarations": 0,
+    "sorry_count": 0,
+    "warning_count": 0,
+    "error_count": 0,
+    "bad_axioms": [],
+    "PASS": true,
+    "tail": []
+  },
+  "ledger_checks": {
+    "file": "UWVD_Ledger_Checks.lean",
+    "exit_code": 0,
+    "elapsed_sec": 2.33,
+    "audited_declarations": 4,
+    "zero_axiom_declarations": 4,
+    "sorry_count": 0,
+    "warning_count": 0,
+    "error_count": 0,
+    "bad_axioms": [],
+    "PASS": true,
+    "tail": []
+  },
+  "uwvd_universal_algebraic_identities": 18,
+  "uwvd_zero_axiom_ledger_checks": 4,
+  "inherited_upd_companion_theorems_audit_open": 112,
+  "sorry_count": 0,
+  "warning_count": 0,
+  "error_count": 0,
+  "bad_axioms": [],
+  "ALL_PASSED": true
+}

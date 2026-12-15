@@ -39,13 +39,13 @@ HOME_DIR = Path.home()
 VD_DATA_DIR = Path(
     os.environ.get(
         "UPD_VD_DATA_DIR",
-        str(HOME_DIR / ".gemini" / "antigravity" / "scratch" / "su3_4d_voronoi_delaunay_bootstrap" / "data"),
+        str(MONO_ROOT / "data"),
     )
 )
 CASIMIR_JSON = Path(
     os.environ.get(
         "UPD_CASIMIR_JSON",
-        str(HOME_DIR / "Desktop" / "Zenodo_Upload_Packages" / "ZENODO_UPLOAD_PACKAGE_CASIMIR_EFFECT_UPD" / "data" / "casimir_upd_results.json"),
+        str(MONO_ROOT / "data" / "casimir_upd_results.json"),
     )
 )
 LEAN_EXE = Path(
