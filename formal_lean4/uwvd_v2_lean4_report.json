@@ -3,7 +3,7 @@
   "algebraic_identities": {
     "file": "UWVD_Wave_Vortex_Formal_Proofs.lean",
     "exit_code": 0,
-    "elapsed_sec": 8.74,
+    "elapsed_sec": 245.25,
     "audited_declarations": 18,
     "zero_axiom_declarations": 0,
     "sorry_count": 0,
@@ -16,7 +16,7 @@
   "ledger_checks": {
     "file": "UWVD_Ledger_Checks.lean",
     "exit_code": 0,
-    "elapsed_sec": 2.33,
+    "elapsed_sec": 5.08,
     "audited_declarations": 4,
     "zero_axiom_declarations": 4,
     "sorry_count": 0,

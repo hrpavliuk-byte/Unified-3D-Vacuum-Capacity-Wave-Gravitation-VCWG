@@ -37,12 +37,12 @@ theorem ledger_exp6_exp7_exp8_thresholds :
     ((7500 : Int) = 75 * 100) := by
   decide
 
-/-- Ledger Check 4 (Astro & Cosmo): MW 1-param fit (x1.41, 0.93% vs linear) vs nominal (11.1%),
+/-- Ledger Check 4 (Astro & Cosmo, H0=69.01): MW 1-param fit (x1.39, 0.97% vs linear) vs nominal (10.7%),
     and Pan+/DES Delta AIC (-0.79, -2.02) vs Delta chi^2 (-2.79, -4.02). -/
 theorem ledger_mw_and_cosmo_aic_thresholds :
-    ((1700 : Int) - 1579 < 200) ∧
-    ((93 : Int) < 100) ∧
-    ((111 : Int) > 100) ∧
+    ((1700 : Int) - 1536 < 200) ∧
+    ((97 : Int) < 100) ∧
+    ((107 : Int) > 100) ∧
     ((-279 : Int) + 200 = -79) ∧
     ((-402 : Int) + 200 = -202) := by
   decide

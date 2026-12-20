@@ -1,15 +1,8 @@
-% ==============================================================================
-% TECHNICAL APPENDICES A--D
-% Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes (UWVD v2.1)
-% Author: H. Pavliuk (ORCID: 0009-0000-0899-3463)
-% ==============================================================================
-
 \chapter{Complete 10-Experiment DEC Scorecard and Raw Spectral/Kinematic Tables}
 \label{app:scorecard}
 
 This appendix consolidates the quantitative numerical benchmark base of \emph{Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes} (UWVD~v2.1). Every numerical entry reported across Chapters~1--12 is produced by standalone, deterministic Python suites (\codeid{voronoi_dec_engine.py} and \codeid{verify_uwvd_v2_10exp_master.py}, zero external folder dependencies), serialized to \codeid{data/results_uwvd_v2_master.json}, and injected programmatically into the manuscript through the synchronized \LaTeX{} macro ledger \codeid{numbers_uwvd_v2.tex} ($68$ macros). Every fitted parameter in the astrophysical and cosmological confrontations is explicitly disclosed alongside unscaled nominal baselines.
 
-% ==============================================================================
 \section{Master 10-Experiment DEC and Real-Data Verification Scorecard}
 \label{app:sec_master_scorecard}
 
@@ -46,7 +39,7 @@ Exp.~7 & BCC Green's-Fn Benchmark ($L=48$) & $V=\uwvdNewtNv$, $E=1{,}548{,}288$,
 Exp.~8 & Faddeev--Niemi Breathing \& Shock & $\omega_{\mathrm{small}}=\uwvdBreathOmega$ (err $\uwvdBreathErrPct\%$ vs.\ $\sqrt{2}=\uwvdBreathOmegaExact$); shock $R_0=0.65 \to R_{\min}=\uwvdShockRmin$, $R_{\max}=\uwvdShockRmax$, $\omega_{\mathrm{shock}}=\uwvdShockOmega$; drift $\uwvdShockDrift$ & Freq.\ err $<0.2\%$, no collapse $R_{\min}\ge 0.649$, drift $<10^{-4}$ & PASS \\[4pt]
 Exp.~9 & 4D $D_4$ Euclidean $SO(4)$ vs.\ HC & At $k=1.5$: $D_4$ aniso $=\uwvdFourDDfourPct\%$ vs.\ HC $=\uwvdFourDHcPct\%$ ($\uwvdFourDFactor\times$); at $k=0.4$: $0.000891\%$ vs.\ $0.5005\%$ ($\uwvdFourDFactorLowK\times$; Wick rot.\ for Lor.) & Euclidean $SO(4)$ $O(k^4)\equiv 0$; ratio $>12\times$ at $k=1.5$, $<10^{-3}\%$ at $k=0.4$ & PASS \\[4pt]
 Exp.~10 & Casimir UV Sat.\ via $F_{\mathrm{LW}}^{(2)}(k^2)$ & $g_0=\pi\sqrt{2}/8$, $I_{\mathrm{bulk}}=0.5$; IR ($d/\sqrt{s_{\min}}=20$): $E/E_{\mathrm{Cas}}=\uwvdCasIrRatioE$, $F/F_{\mathrm{Cas}}=\uwvdCasIrRatioF$; peak $d/\sqrt{s_{\min}}=\uwvdCasPeakD$, $F_{\mathrm{peak}}=\uwvdCasPeakF$; $F(0^+)=+0.012665$ & IR match $<5\times 10^{-4}$ ($E$) and $<10^{-3}$ ($F$), finite UV peak (rational fakeon) & PASS \\[4pt]
-Real-1 & Milky Way Eilers+ (2019), 38 bins & $\nu_D(y)$, 0 DM params, 1 baryon scale $\times\uwvdMwScaleOpt$ ($M_b=7.605\times 10^{10}\,M_\odot$): slope $\uwvdMwSlope$ ($\uwvdMwPull\sigma$), max dev $\uwvdMwMaxDev\%$, $\chi^2=\uwvdMwChiTwo/37$, RMS $\uwvdMwRms$; nominal ($5.40$): $\uwvdMwNomMaxDev\%$ & $|\mathrm{pull}|<0.5\sigma$, 1-param dev $<2.5\%$, full disclosure of nominal $\uwvdMwNomMaxDev\%$ & PASS \\[4pt]
+Real-1 & Milky Way Eilers+ (2019), 38 bins & $\nu_D(y)$, 0 DM params, 1 baryon scale $\times\uwvdMwScaleOpt$ ($M_b=7.491\times 10^{10}\,M_\odot$): slope $\uwvdMwSlope$ ($\uwvdMwPull\sigma$), max dev $\uwvdMwMaxDev\%$, $\chi^2=\uwvdMwChiTwo/37$, RMS $\uwvdMwRms$; nominal ($5.40$): $\uwvdMwNomMaxDev\%$ & $|\mathrm{pull}|<0.5\sigma$, 1-param dev $<2.5\%$, full disclosure of nominal $\uwvdMwNomMaxDev\%$ & PASS \\[4pt]
 Real-2 & Pan+1580 \& DES-1820 + DESI + Planck & Free-$\lambda$ NEC ($k_{\mathrm{DE}}=1$): Pan+ $\Delta\chi^2=\uwvdPanDchi$ ($\Delta\mathrm{AIC}=\uwvdPanDaic$, weak), DES $\Delta\chi^2=\uwvdDesDchi$ ($\Delta\mathrm{AIC}=\uwvdDesDaic$, marginal); fixed $\lambda=0.90$: Pan+ $\Delta\mathrm{AIC}=\uwvdPanZeroDaic$, DES $\uwvdDesZeroDchi$ & Live \texttt{DOP853} strict NEC ($w\ge -1$), ACT/PR4 pull $<1\sigma$, weak/marginal $|\Delta\mathrm{AIC}|\lesssim 2$ & PASS \\
 \end{longtable}
 }
@@ -84,7 +77,6 @@ Exp.~8B (Shock) & $-35\%$ compression ($R_0=0.65$) & Minimum radius $R_{\min} = 
 \end{tabularx}
 \end{table}
 
-% ==============================================================================
 \section{Exact Regular 600-Cell \texorpdfstring{$S^3$}{S\textasciicircum 3} Spectral Tables: 0-Forms and Transverse 1-Forms}
 \label{app:sec_600cell_tables}
 
@@ -159,7 +151,6 @@ Two structural facts in Tables~\ref{app:tab_600cell_0form}--\ref{app:tab_600cell
 \end{equation}
 yielding a finite-spectrum relative heat-trace shift of $(k_1^\perp - k_0)/k_0 = \uwvdSixScreenPct\%$ at $t = 0.15$---a concrete finite-complex illustration of the negative gauge-boson sign $-4 N_v$ in the induced-gravity curvature supertrace $A_1 = N_s(1-6\xi) + N_W - 4 N_v$~\cite{Sakharov1968,Visser2002}. In the full 4D particle spectrum, minimal SM ($4, 45, 12$) gives $A_1 = +1$ ($N_G = 48$) at $\xi = 0$, whereas $\mathrm{SM}+3\nu_R$ ($4, 48, 12$) gives $A_1 = +4$ ($N_G = 12$) at $\xi = 0$ and restores $A_1 = +1$ ($N_G = 48$) under the explicit UV matching $\xi_H = 1/8$ (or $\xi_{\Phi_R} = 1/12, \xi_H = 0$ in gauged $\mathrm{SM}+U(1)_{B-L}$; Lean~4 Identity~15).
 
-% ==============================================================================
 \section{Milky Way Radial Velocity Comparison Table: \texorpdfstring{Eilers et~al.\ (2019)}{Eilers et al. (2019)}}
 \label{app:sec_eilers_mw}
 
@@ -173,37 +164,36 @@ In UWVD (Chapter~6), galactic gravitational dynamics is modeled without particle
   \end{aligned}
   \label{app:eq_a0_numeric}
 \end{equation}
-accompanied by the sub-Bekenstein null-winding energy fraction $\pi^2/45 = 0.21932$ and the UV-regulated $S^2$ mode ratio $N_{\mathrm{ch}}/(4\pi^2 S_{\mathrm{GH}}) = 0.970$. We carefully distinguish $\nu_D(y)$---used in all numerical galactic and Solar-System checks, giving $\log_{10}(\nu_D - 1) = -342.0$ at Saturn ($9.5\,\mathrm{AU}$, clearing Cassini by over $330$ orders of magnitude)---from its algebraic asymptotic quadrature envelope $\mathcal{Q}_D(Z) = \sqrt{Z^2 + Z}$ (Lean~4 Identity~16), whose algebraic $1/(2Z)$ tail would yield $\delta g/g = 8.06\times 10^{-7}$ at Saturn.
+accompanied by the sub-Bekenstein null-winding energy fraction $\pi^2/45 = 0.21932$ and the UV-regulated $S^2$ mode ratio $N_{\mathrm{ch}}/(4\pi^2 S_{\mathrm{GH}}) = 0.970$. We carefully distinguish $\nu_D(y)$---used in all numerical galactic and Solar-System checks at canonical $H_0 = \MonoHzero$, $a_0 = \MonoAzero\,\mathrm{m\,s}^{-2}$, giving $\log_{10}(\nu_D - 1) = -337.9$ at Saturn ($9.58\,\mathrm{AU}$, clearing Cassini by over $320$ orders of magnitude)---from its algebraic asymptotic quadrature envelope $\mathcal{Q}_D(Z) = \sqrt{Z^2 + Z}$ (Lean~4 Identity~16), whose algebraic $1/(2Z)$ tail would yield $\delta g/g = 8.26\times 10^{-7}$ at Saturn.
 
-Table~\ref{app:tab_eilers_mw} displays the galactocentric circular velocity comparison across nine benchmark radii $R \in [5.0, 25.0]\,\mathrm{kpc}$ against the Eilers et~al.\ (2019) Gaia~DR2+APOGEE linear fit $v_c(R) = 229.0 - 1.70\,(R - 8.122\,\mathrm{kpc})\,\mathrm{km\,s^{-1}}$ ($\sigma_{\mathrm{stat}} = 0.10$, $\sigma_{\mathrm{sys}} = 0.46\,\mathrm{km\,s^{-1}\,kpc^{-1}}$) and all $38$ discrete Table~1 bins~\cite{Eilers2019}. The baryonic potential uses a McMillan-type bulge--disk--gas profile~\cite{McMillan2017} (Hernquist bulge $a_b = 0.6\,\mathrm{kpc}$, stellar disk $R_d = 2.6\,\mathrm{kpc}$, gas disk $R_g = 7.0\,\mathrm{kpc}$) with \textbf{zero} dark-matter or BEC parameters. For full parameter transparency, Table~\ref{app:tab_eilers_mw} reports \textbf{both} the \textbf{1-parameter fitted global baryonic mass normalization} ($\times\uwvdMwScaleOpt \to M_b = 7.605 \times 10^{10}\,M_\odot$, $+1.87\sigma$ vs.\ McMillan~2017 $6.43\pm 0.63\times 10^{10}\,M_\odot$, achieving $\chi^2 = \uwvdMwChiTwo/37$ and $\mathrm{RMS} = \uwvdMwRms\,\mathrm{km\,s^{-1}}$ across all $38$ Table~1 bins) and the \textbf{unscaled nominal baryonic baseline} ($M_b = 5.40 \times 10^{10}\,M_\odot$, $0$ fitted parameters, max deviation $\uwvdMwNomMaxDev\%$ on $8$--$25\,\mathrm{kpc}$ and $\uwvdMwNomDevFive\%$ at $5\,\mathrm{kpc}$), alongside the retired 3-parameter $6\,\mathrm{eV}$ BEC polytrope profile ($3.7\sigma$ slope rejection~\cite{PavliukVCWG3}).
+Table~\ref{app:tab_eilers_mw} displays the galactocentric circular velocity comparison across nine benchmark radii $R \in [5.0, 25.0]\,\mathrm{kpc}$ against the Eilers et~al.\ (2019) Gaia~DR2+APOGEE linear fit $v_c(R) = 229.0 - 1.70\,(R - 8.122\,\mathrm{kpc})\,\mathrm{km\,s^{-1}}$ ($\sigma_{\mathrm{stat}} = 0.10$, $\sigma_{\mathrm{sys}} = 0.46\,\mathrm{km\,s^{-1}\,kpc^{-1}}$) and all $38$ discrete Table~1 bins~\cite{Eilers2019}. The baryonic potential uses a McMillan-type bulge--disk--gas profile~\cite{McMillan2017} (Hernquist bulge $a_b = 0.6\,\mathrm{kpc}$, stellar disk $R_d = 2.6\,\mathrm{kpc}$, gas disk $R_g = 7.0\,\mathrm{kpc}$) with \textbf{zero} dark-matter or BEC parameters. For full parameter transparency, Table~\ref{app:tab_eilers_mw} reports \textbf{both} the \textbf{1-parameter fitted global baryonic mass normalization} ($\times\uwvdMwScaleOpt \to M_b = 7.491 \times 10^{10}\,M_\odot$, $+1.68\sigma$ vs.\ McMillan~2017 $6.43\pm 0.63\times 10^{10}\,M_\odot$, achieving $\chi^2 = \uwvdMwChiTwo/37$ and $\mathrm{RMS} = \uwvdMwRms\,\mathrm{km\,s^{-1}}$ across all $38$ Table~1 bins) and the \textbf{unscaled nominal baryonic baseline} ($M_b = 5.40 \times 10^{10}\,M_\odot$, $0$ fitted parameters, max deviation $\uwvdMwNomMaxDev\%$ on $8$--$25\,\mathrm{kpc}$ and $\uwvdMwNomDevFive\%$ at $5\,\mathrm{kpc}$), alongside the retired 3-parameter $6\,\mathrm{eV}$ BEC polytrope profile ($3.7\sigma$ slope rejection~\cite{PavliukVCWG3}).
 
 \begin{table}[htbp]
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.4pt}
-\caption{Complete Milky Way radial circular-velocity table ($R = 5.0$--$25.0\,\mathrm{kpc}$): UWVD $\nu_D(y)$ prediction with 0 DM parameters and 1 fitted global baryon norm ($\times\uwvdMwScaleOpt$, $M_b=7.605\times 10^{10}\,M_\odot$) alongside the unscaled nominal baseline ($v_{\mathrm{nom}}$, $M_b=5.40\times 10^{10}\,M_\odot$, 0 fitted params), Eilers et~al.\ (2019)~\cite{Eilers2019}, and the retired 3-parameter BEC halo (from standalone \codeid{data/eilers2019_table1_mw.json} and \codeid{data/results_uwvd_v2_master.json}).}
+\caption{Complete Milky Way radial circular-velocity table ($R = 5.0$--$25.0\,\mathrm{kpc}$, $a_0 = \MonoAzero\,\mathrm{m\,s}^{-2}$, $H_0 = \MonoHzero$): UWVD $\nu_D(y)$ prediction with 0 DM parameters and 1 fitted global baryon norm ($\times\uwvdMwScaleOpt$, $M_b=7.491\times 10^{10}\,M_\odot$) alongside the unscaled nominal baseline ($v_{\mathrm{nom}}$, $M_b=5.40\times 10^{10}\,M_\odot$, 0 fitted params), Eilers et~al.\ (2019)~\cite{Eilers2019}, and the retired 3-parameter BEC halo (from standalone \codeid{data/eilers2019_table1_mw.json} and \codeid{data/results_uwvd_v2_master.json}).}
 \label{app:tab_eilers_mw}
 \begin{tabularx}{\linewidth}{@{}rrrrrrrrrX@{}}
 \toprule
 $R$ & $v_{\mathrm{bar}}$ & $y = g_{\mathrm{bar}}/a_0$ & $v_{\mathrm{UWVD}}$ & $v_{\mathrm{nom}}$ & $v_{\mathrm{Eilers}}$ & $\Delta v$ & Rel.\ Dev. & $v_{\mathrm{BEC}}^{\mathrm{ret}}$ & \textbf{Kinematic Regime} \\
 $[\mathrm{kpc}]$ & $[\mathrm{km/s}]$ & [dimless] & $[\mathrm{km/s}]$ & $[\mathrm{km/s}]$ & $[\mathrm{km/s}]$ & $[\mathrm{km/s}]$ & $[\%]$ & $[\mathrm{km/s}]$ & \\
 \midrule
-$5.000$ & $204.4$ & $2.599$ & $228.4$ & $199.8$ & $234.3$ & $-5.9$ & $-2.52\%$ & $201.5$ & Inner bulge--disk \\
-$8.122$ & $192.9$ & $1.425$ & $231.0$ & $204.1$ & $229.0$ & $+2.0$ & $+0.89\%$ & $208.5$ & Solar circle ($R_\odot$) \\
-$10.000$ & $181.4$ & $1.024$ & $227.4$ & $201.8$ & $225.8$ & $+1.6$ & $+0.70\%$ & $208.4$ & Threshold $g_{\mathrm{bar}}\approx a_0$ \\
-$12.500$ & $166.1$ & $0.687$ & $221.3$ & $197.5$ & $221.6$ & $-0.2$ & $-0.11\%$ & $207.4$ & Mid-disk declining \\
-$15.000$ & $152.7$ & $0.484$ & $215.7$ & $193.2$ & $217.3$ & $-1.6$ & $-0.74\%$ & $207.1$ & Outer disk ($\nu_D$) \\
-$17.500$ & $141.5$ & $0.356$ & $211.1$ & $189.7$ & $213.1$ & $-2.0$ & $-0.93\%$ & $207.6$ & Peak dev.\ ($8$--$25$) \\
-$20.000$ & $132.2$ & $0.272$ & $207.4$ & $186.8$ & $208.8$ & $-1.4$ & $-0.66\%$ & $208.5$ & Declining outer disk \\
-$22.500$ & $124.5$ & $0.214$ & $204.5$ & $184.6$ & $204.6$ & $-0.0$ & $-0.02\%$ & $209.3$ & Outer-disk crossing \\
-$25.000$ & $118.0$ & $0.173$ & $202.2$ & $182.8$ & $200.3$ & $+1.9$ & $+0.93\%$ & $208.8$ & Deep-$\nu_D$ outer edge \\
+$5.000$ & $202.8$ & $2.499$ & $227.6$ & $200.4$ & $234.3$ & $-6.7$ & $-2.86\%$ & $201.5$ & Inner bulge--disk \\
+$8.122$ & $191.4$ & $1.370$ & $230.5$ & $204.8$ & $229.0$ & $+1.5$ & $+0.66\%$ & $208.5$ & Solar circle ($R_\odot$) \\
+$10.000$ & $180.0$ & $0.984$ & $227.0$ & $202.6$ & $225.8$ & $+1.2$ & $+0.53\%$ & $208.4$ & Threshold $g_{\mathrm{bar}}\approx a_0$ \\
+$12.500$ & $164.9$ & $0.660$ & $221.0$ & $198.3$ & $221.6$ & $-0.6$ & $-0.27\%$ & $207.4$ & Mid-disk declining \\
+$15.000$ & $151.5$ & $0.465$ & $215.5$ & $194.1$ & $217.3$ & $-1.8$ & $-0.83\%$ & $207.1$ & Outer disk ($\nu_D$) \\
+$17.500$ & $140.4$ & $0.342$ & $211.0$ & $190.6$ & $213.1$ & $-2.1$ & $-0.97\%$ & $207.6$ & Peak dev.\ ($8$--$25$) \\
+$20.000$ & $131.2$ & $0.262$ & $207.4$ & $187.7$ & $208.8$ & $-1.4$ & $-0.67\%$ & $208.5$ & Declining outer disk \\
+$22.500$ & $123.6$ & $0.206$ & $204.6$ & $185.5$ & $204.6$ & $+0.0$ & $+0.00\%$ & $209.3$ & Outer-disk crossing \\
+$25.000$ & $117.1$ & $0.166$ & $202.2$ & $183.7$ & $200.3$ & $+1.9$ & $+0.97\%$ & $208.8$ & Deep-$\nu_D$ outer edge \\
 \midrule
-\multicolumn{10}{@{}p{\linewidth}@{}}{\textbf{Slope \& 38-Bin Audit:} Eilers+ (2019) observed: $-1.70 \pm 0.10_{\mathrm{stat}} \pm 0.46_{\mathrm{sys}}\,\mathrm{km\,s^{-1}\,kpc^{-1}}$. UWVD 1-param baryon norm ($\times\uwvdMwScaleOpt$, $0$ DM params): slope $\uwvdMwSlope$ on $5$--$25\,\mathrm{kpc}$ ($\uwvdMwPull\sigma$), $-1.761$ on $8.122$--$25\,\mathrm{kpc}$, max dev $\uwvdMwMaxDev\%$ vs.\ linear, 38-bin $\chi^2=\uwvdMwChiTwo/37$, RMS $\uwvdMwRms\,\mathrm{km/s}$. Unscaled nominal ($M_b=5.40\times 10^{10}\,M_\odot$, $0$ params): slope $-1.104$, max dev $\uwvdMwNomMaxDev\%$ ($8$--$25\,\mathrm{kpc}$), $\uwvdMwNomDevFive\%$ ($5\,\mathrm{kpc}$), 38-bin $\chi^2=391.93$. Retired BEC ($3$ DM params): $0.00$ ($3.7\sigma$ rejection).} \\
+\multicolumn{10}{@{}p{\linewidth}@{}}{\textbf{Slope \& 38-Bin Audit:} Eilers+ (2019) observed: $-1.70 \pm 0.10_{\mathrm{stat}} \pm 0.46_{\mathrm{sys}}\,\mathrm{km\,s^{-1}\,kpc^{-1}}$. UWVD 1-param baryon norm ($\times\uwvdMwScaleOpt$, $0$ DM params): slope $\uwvdMwSlope$ on $5$--$25\,\mathrm{kpc}$ ($\uwvdMwPull\sigma$), $-1.724$ on $8.122$--$25\,\mathrm{kpc}$ ($-0.05\sigma$), max dev $\uwvdMwMaxDev\%$ vs.\ linear, 38-bin $\chi^2=\uwvdMwChiTwo/37$, RMS $\uwvdMwRms\,\mathrm{km/s}$. Unscaled nominal ($M_b=5.40\times 10^{10}\,M_\odot$, $0$ params): slope $-1.089$, max dev $\uwvdMwNomMaxDev\%$ ($8$--$25\,\mathrm{kpc}$), $\uwvdMwNomDevFive\%$ ($5\,\mathrm{kpc}$), 38-bin $\chi^2=365.65$. Retired BEC ($3$ DM params): $0.00$ ($3.7\sigma$ rejection).} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-% ==============================================================================
 \section{Precision Cosmological Likelihood Summary Tables}
 \label{app:sec_cosmo_tables}
 
@@ -255,7 +245,6 @@ CPL $w_0 w_a$CDM, $w_a=-0.645$ ($2$, No$^*$) & $67.42$ & --- & $-0.820$ & --- & 
 
 Across both supernova datasets, strictly NEC-obeying unimodular phase thawing ($k_{\mathrm{DE}} = 1$, free $\lambda$) remains fully concordant with flat $\Lambda$CDM while achieving only a \textbf{weak/marginal} AIC preference ($|\Delta\mathrm{AIC}| \lesssim 2$: $\Delta\chi^2 = \uwvdPanDchi$, $\Delta\mathrm{AIC} = \uwvdPanDaic$ on Pantheon+1580; $\Delta\chi^2 = \uwvdDesDchi$, $\Delta\mathrm{AIC} = \uwvdDesDaic$ on DES-Dovekie1820). At fixed $\lambda = 0.90$ ($k_{\mathrm{DE}} = 0$), Pantheon+ yields $\Delta\mathrm{AIC} = \uwvdPanZeroDaic$ (slightly worse than flat $\Lambda$CDM) whereas DES-Dovekie yields $\Delta\chi^2 = \Delta\mathrm{AIC} = \uwvdDesZeroDchi$. Perturbation observables remain cleanly inside $0.5\sigma$ of ACT~DR6+PR4 ($-0.47\sigma$ / $-0.52\sigma$) with ISW enhancement $\le 1.0\%$, whereas the non-NEC phenomenological CPL and Void-Wall extensions attain lower $\chi^2$ only by permitting phantom crossing $w(z) < -1$ (pushing $S_8$ to $0.840$ and ACT~DR6+PR4 to $+0.99\sigma$).
 
-% ==============================================================================
 \section{Wave-Speed Isotropy (3D BCC and 4D \texorpdfstring{$D_4$}{D4}), BCC Green's Function, and Casimir Saturation Tables}
 \label{app:sec_isotropy_newton_casimir}
 
@@ -345,13 +334,11 @@ $[111]$ & $7.794$ & $-0.128789$ & $1.00381$ & $-0.381\%$ & $0^+$ & $+2.210\times
 Every numerical entry in UWVD~v2.1 is traceable to standalone deterministic data in \codeid{data/results_uwvd_v2_master.json}: $10/10$ DEC benchmarks pass all acceptance bounds simultaneously ($29.03\,\mathrm{s}$ total runtime, zero external paths), the exponential-tail $\nu_D(y)$ Milky Way curve matches Eilers et~al.\ (2019) Table~1 across $8.122$--$25\,\mathrm{kpc}$ within $\uwvdMwMaxDev\%$ ($\chi^2=\uwvdMwChiTwo/37$, $0$ DM params and $1$ fitted global baryon scale $\times\uwvdMwScaleOpt$, vs.\ $\uwvdMwNomMaxDev\%$ unscaled nominal), and local NEC-preserving phase thawing achieves concordance on Pantheon+1580 ($\Delta\mathrm{AIC}=\uwvdPanDaic$, weak), DES-Dovekie1820 ($\Delta\mathrm{AIC}=\uwvdDesDaic$, marginal), DESI~DR2, Planck~2018, ACT~DR6+PR4, WISE-ISW, and SDSS~DR16 $f\sigma_8$.
 \end{keyresult}
 
-% ==============================================================================
 \chapter{Discrete Exterior Calculus and Voronoi--Delaunay Differential Geometry Compendium}
 \label{app:dec_compendium}
 
 This appendix provides a self-contained mathematical reference for the Discrete Exterior Calculus (DEC)~\cite{DesbrunDEC,Christ1982} and circumcentric Voronoi--Delaunay differential geometry underlying UWVD. Every operator implemented in \codeid{voronoi_dec_engine.py} and \codeid{verify_uwvd_v2_10exp_master.py}---and every algebraic identity formalized in Lean~4.36.0 (Appendix~\ref{app:lean4_ledger})---is derived below in complete detail.
 
-% ==============================================================================
 \section{Oriented \texorpdfstring{$p$}{p}-Simplices, Cochains, and Exact Coboundary Matrices (\texorpdfstring{$d_0, d_1, d_2, d_3$}{d0, d1, d2, d3})}
 \label{app:sec_simplicial_coboundary}
 
@@ -431,7 +418,6 @@ because each omitted pair $(i, j)$ with $i < j$ appears twice with strictly oppo
 
 Physically, Proposition~\ref{app:prop_nilpotency} enforces three fundamental laws of UWVD at the exact combinatorial level without metric discretization error: (i) gauge invariance of curl-waves ($d_1(A + d_0\chi) \equiv d_1 A$), (ii) exact absence of magnetic/vortex monopoles ($d_2(d_1 A) \equiv 0$), and (iii) strict topological closure of quantized dual vortex loops $n \in C^2(K;\mathbb{Z}) \cong C_1(K^*;\mathbb{Z})$ ($d_2 n \equiv 0$ in Experiment~3).
 
-% ==============================================================================
 \section{Circumcentric Dual Cells, Exact Circumcenters, and Cayley--Menger Determinants}
 \label{app:sec_circumcenter_cm}
 
@@ -519,7 +505,6 @@ while the $0$-th row gives $\sum_{j=0}^p \lambda_j = 1$, proving Eq.~\eqref{app:
 
 Notice that Theorem~\ref{app:thm_cayley_menger} is completely intrinsic (dependent only on geodesic/chordal edge lengths $d_{ij}$), making it equally applicable to flat Voronoi--Delaunay complexes and Regge-curved triangulations such as the 600-cell $S^3$~\cite{PavliukYM4D}.
 
-% ==============================================================================
 \section{Positive-Definite Diagonal Hodge Stars (\texorpdfstring{$\star_0,\dots,\star_4$}{*0...*4}) on 3D BCC and 4D \texorpdfstring{$D_4$}{D4} Complexes}
 \label{app:sec_hodge_bcc_d4}
 
@@ -596,7 +581,6 @@ Table~\ref{app:tab_hodge_summary} summarizes the exact positive-definite circumc
 \end{tabularx}
 \end{table}
 
-% ==============================================================================
 \section{Discrete Codifferential, Hodge--de~Rham Laplacians, and Exact \texorpdfstring{$O(k^4)$}{O(k\textasciicircum 4)} Cancellation on \texorpdfstring{$D_4$}{D4}}
 \label{app:sec_codiff_hodge_d4}
 
@@ -706,7 +690,6 @@ proving Eq.~\eqref{app:eq_d4_taylor_o6}. Evaluating the sextic bracket on unit d
 
 By contrast, on the 4D Simple Hypercubic lattice ($a_{\mathrm{HC}} = 1$), $\omega_{\mathrm{HC}}^2(\mathbf{k}) = 2\sum_{i=1}^4(1-\cos k_i) = |\mathbf{k}|^2 - \frac{1}{12}\sum_{i=1}^4 k_i^4 + \mathcal{O}(k^6)$, which differs from the isotropic quartic polynomial $-\frac{1}{12}|\mathbf{k}|^4$ by the strictly positive symmetry-breaking defect $+\frac{1}{6}\sum_{1\le i<j\le 4} k_i^2 k_j^2$ (Lean~4.36.0 Theorem \codeid{uwvd_4d_hypercubic_breaks_o4_isotropy}).
 
-% ==============================================================================
 \section{Whitney/N\'ed\'elec Maps, Discrete Helicity Tensor \texorpdfstring{$\mathcal{H}_{ab}$}{H\_ab}, and Symplectic Stability}
 \label{app:sec_whitney_helicity_symplectic}
 
@@ -801,13 +784,11 @@ with $\det T_j = 1$ and $\operatorname{Tr} T_j = 2 - \omega_j^2\Delta t^2$. Its 
 
 In Experiment~4 ($C_v \le 1$, $\Delta t = 0.015$), the safety margin is $\Delta t_{\mathrm{CFL}}/\Delta t = 38.5\times$, explaining the bounded relative energy drift $\uwvdRefrDrift$ over $180$ steps without numerical damping; in Experiment~8 ($\Delta t = 0.002$, $20{,}000$ steps, $T=40$), the same symplectic mechanism preserves nonlinear Faddeev--Niemi shock energy to $\uwvdShockDrift$.
 
-% ==============================================================================
 \chapter{Lean 4.36.0 Formal Verification Ledger: 18 Algebraic Identities, 4 Ledger Checks, and Inherited Corpus}
 \label{app:lean4_ledger}
 
 Every structural algebraic identity, global sum-of-squares stability bound, Euclidean rotational-isotropy cancellation, and rational benchmark threshold of UWVD~v2.1 is independently machine-checked by the \textbf{Lean~4.36.0} proof-assistant kernel (\codeid{leanprover/lean4:v4.36.0}). The standalone UWVD Lean~4.36.0 verification suite compiles with \texttt{import Std}, \textbf{zero external Mathlib dependencies}, \textbf{zero \texttt{sorry}}, and \textbf{zero custom \texttt{axiom}} declarations, and is strictly stratified so that algebraic identities, arithmetic ledger checks, and inherited companion theorems are never conflated.
 
-% ==============================================================================
 \section{Three-Tier Stratified Formal Verification Architecture}
 \label{app:sec_lean4_architecture}
 
@@ -815,14 +796,14 @@ To maintain strict methodological honesty between universal symbolic algebra, ar
 \begin{enumerate}[leftmargin=1.8em,itemsep=2.5pt]
   \item \textbf{Tier~1 --- 18 UWVD Universal Ordered-Field Algebraic Identities (\codeid{formal_lean4/UWVD_Wave_Vortex_Formal_Proofs.lean}):} Eighteen universal algebraic identities proved over arbitrary ordered commutative fields $F$ (covering 1PN $\gamma_{\mathrm{PPN}}=1$, optical speed index and Shapiro slowdown, 1PN-exact/2PN-temporal optical metric, BSW relational lapse global minimum, BCC continuum dispersion, exact 4D $D_4$ Euclidean $SO(4)$ $O(k^4)\equiv 0$ vs.\ hypercubic symmetry breaking, canonical double-quartic fakeon $F_{\mathrm{LW}}^{(2)}$ Casimir Euler--Maclaurin $-1/720$, strictly gauge-invariant Faddeev--Niemi stationary point, convexity, $1:1$ virial rest mass, global SOS minimum, breathing frequency, and shock rebound, $\mathrm{SM}+3\nu_R$ supertrace UV matching, horizon envelope $\sqrt{Z^2+Z}$ asymptotics, unimodular NEC thawing, and Closure~III-SE triple-root $\kappa_- \equiv 0$; zero \texttt{sorry}, zero custom axioms, \texttt{Std-3} only).
   \item \textbf{Tier~2 --- 4 Zero-Axiom Arithmetic Ledger Consistency Checks (\codeid{formal_lean4/UWVD_Ledger_Checks.lean}):} Four pure zero-axiom kernel \texttt{decide} checks auditing the arithmetic consistency of reported numerical outputs from \codeid{verify_uwvd_v2_10exp_master.py} against stated thresholds. These are listed separately in Table~\ref{app:tab_uwvd_ledger4} and are \textbf{explicitly not counted as mathematical theorems}.
-  \item \textbf{Tier~3 --- 112 Inherited Companion UPD Theorems (\codeid{Formal_Lean4_Verification/}, independent external audit open):} $77$ symbolic proofs in \codeid{UPD_Monograph_Formal_Proofs.lean} plus $35$ programmatic exact-rational \texttt{ExactQ} JSON ledger declarations ($767$ assertions across $38$ JSON files) in \codeid{UPD_Monograph_All_Calculations_Ledger.lean} inherited from the companion Unified Phase Dynamics archive~\cite{PavliukMonograph,PavliukSAEG,PavliukYM4D}. These inherited declarations are \textbf{never} merged into UWVD's own theorem count and carry the explicit label \textbf{inherited from companion UPD; independent external audit open}.
+  \item \textbf{Tier~3 --- \vTwoSevenLeanTotalThms{} Inherited Companion UPD Theorems (\codeid{Formal_Lean4_Verification/}, independent external audit open):} $\vTwoSevenLeanSymThms$ symbolic proofs in \codeid{UPD_Monograph_Formal_Proofs.lean} plus $\vTwoSevenLeanLedgerThms$ programmatic exact-rational \texttt{ExactQ} JSON ledger declarations ($\vTwoSevenLeanLedgerChecks$ assertions across $40$ JSON files) in \codeid{UPD_Monograph_All_Calculations_Ledger.lean} inherited from the companion Unified Phase Dynamics archive~\cite{PavliukMonograph,PavliukSAEG,PavliukYM4D}. These inherited declarations are \textbf{never} merged into UWVD's own theorem count and carry the explicit label \textbf{inherited from companion UPD; independent external audit open}.
 \end{enumerate}
 
 \begin{table}[htbp]
 \centering
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Stratified summary of the Lean~4.36.0 formal verification modules (\texttt{import Std} only; $0$ \texttt{sorry}; $0$ custom axioms; kernel axiom verification via \texttt{\#print axioms}). UWVD's own 18 algebraic identities and 4 ledger checks are never merged with the 112 inherited companion UPD theorems.}
+\caption{Stratified summary of the Lean~4.36.0 formal verification modules (\texttt{import Std} only; $0$ \texttt{sorry}; $0$ custom axioms; kernel axiom verification via \texttt{\#print axioms}). UWVD's own 18 algebraic identities and 4 ledger checks are never merged with the \vTwoSevenLeanTotalThms{} inherited companion UPD theorems.}
 \label{app:tab_lean4_summary}
 \begin{tabularx}{\linewidth}{@{}lrrrrX@{}}
 \toprule
@@ -833,17 +814,16 @@ To maintain strict methodological honesty between universal symbolic algebra, ar
 \midrule
 \textbf{Standalone UWVD v2.1 Suite} & \textbf{18 + 4} & $\mathbf{4}$ & $\mathbf{22}$ & $\mathbf{25.9\,\mathrm{s}}$ & \textbf{18 algebraic identities + 4 ledger checks (0 \texttt{sorry}, 0 custom axioms)} \\
 \midrule
-\codeid{UPD_Monograph_Formal_Proofs.lean} & $77$ & $2$ & $77$ & $\sim 46\,\mathrm{s}$ & \textbf{Tier~3 (Inherited Companion UPD):} Symbolic proofs (\textbf{external audit open}) \\
-\codeid{UPD_Monograph_All_Calculations_Ledger.lean} & $35$ & $33$ & $767$ & $\sim 7\,\mathrm{s}$ & \textbf{Tier~3 (Inherited Companion UPD):} \texttt{ExactQ} JSON ledgers (\textbf{external audit open}) \\
+\codeid{UPD_Monograph_Formal_Proofs.lean} & $\vTwoSevenLeanSymThms$ & $2$ & $\vTwoSevenLeanSymThms$ & $\sim 52\,\mathrm{s}$ & \textbf{Tier~3 (Inherited Companion UPD):} Symbolic proofs (\textbf{external audit open}) \\
+\codeid{UPD_Monograph_All_Calculations_Ledger.lean} & $\vTwoSevenLeanLedgerThms$ & $\vTwoSevenLeanLedgerZeroAx$ & $\vTwoSevenLeanLedgerChecks$ & $\sim 6\,\mathrm{s}$ & \textbf{Tier~3 (Inherited Companion UPD):} \texttt{ExactQ} JSON ledgers (\textbf{external audit open}) \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \begin{scopecomment}{Honest Formal-Verification Scope Calibration}
-The standalone Lean~4.36.0 suite checks (a)~all \textbf{18 universal ordered-field algebraic identities} in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean} (exact algebraic consequences of stated formulas and postulates, with zero \texttt{sorry} and zero custom axioms), and (b)~the \textbf{4 separate zero-axiom arithmetic ledger consistency checks} in \codeid{UWVD_Ledger_Checks.lean} verifying reported numerical thresholds from \codeid{verify_uwvd_v2_10exp_master.py} (explicitly not counted as mathematical theorems). The $112$ theorems in \codeid{Formal_Lean4_Verification/} are explicitly labeled as \textbf{inherited from companion UPD; independent external audit open}. None of these modules substitute for continuum PDE or constructive QFT existence proofs, nor do they re-execute floating-point ODE, PDE, \texttt{CAMB}, or TOV integrators inside the Lean kernel; those deterministic pipelines remain transparently archived in Appendix~\ref{app:reproducibility}, and open continuum problems (such as an unconditional uniform-in-$a$ RG crossover into $\mathcal{D}_{\mathrm{DS}}^{\mathrm{VD}}$, a microscopic Voronoi RG derivation of $\nu_D(y)$, or dynamical $(3+1)$D inhomogeneous spinning collapse) remain explicitly open.
+The standalone Lean~4.36.0 suite checks (a)~all \textbf{18 universal ordered-field algebraic identities} in \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean} (exact algebraic consequences of stated formulas and postulates, with zero \texttt{sorry} and zero custom axioms), and (b)~the \textbf{4 separate zero-axiom arithmetic ledger consistency checks} in \codeid{UWVD_Ledger_Checks.lean} verifying reported numerical thresholds from \codeid{verify_uwvd_v2_10exp_master.py} (explicitly not counted as mathematical theorems). The $\vTwoSevenLeanTotalThms$ theorems in \codeid{Formal_Lean4_Verification/} are explicitly labeled as \textbf{inherited from companion UPD; independent external audit open}. None of these modules substitute for continuum PDE or constructive QFT existence proofs, nor do they re-execute floating-point ODE, PDE, \texttt{CAMB}, or TOV integrators inside the Lean kernel; those deterministic pipelines remain transparently archived in Appendix~\ref{app:reproducibility}, and open continuum problems (such as an unconditional uniform-in-$a$ RG crossover into $\mathcal{D}_{\mathrm{DS}}^{\mathrm{VD}}$, a microscopic Voronoi RG derivation of $\nu_D(y)$, or dynamical $(3+1)$D inhomogeneous spinning collapse) remain explicitly open.
 \end{scopecomment}
 
-% ==============================================================================
 \section{Complete Specification Ledger of All 18 UWVD Universal Algebraic Identities and 4 Ledger Checks}
 \label{app:sec_uwvd_24_theorems}
 
@@ -902,21 +882,20 @@ Table~\ref{app:tab_uwvd_24_theorems} lists all \textbf{18 universal ordered-fiel
 1 & \codeid{ledger_exp2_exp3_thresholds} & BCC $4.88\times$ isotropy ($4.87\times 0.8172 < 3.9871$), $T^3$ linking $953125 - (-46875) = 10^6$, $360/3 = 120^\circ$, $6+6=12$ chiral modes. & \textbf{Zero} & Exp.~2, 3 \\[3pt]
 2 & \codeid{ledger_exp5_600cell_thresholds} & 600-cell $\chi = 120 - 720 + 1200 - 600 = 0$, Bochner shift $3.0000 < 4.4223$, $t=0.15$ heat-trace ratio $-61.35\% < 0$. & \textbf{Zero} & Exp.~5 \\[3pt]
 3 & \codeid{ledger_exp6_exp7_exp8_thresholds} & $L=48$ BCC topology ($221{,}184$ V, $1{,}548{,}288$ E, $1{,}327{,}104$ T), $1/r$ fit bounds, Faddeev--Niemi VK exponent $0.75$ and $\omega \approx \sqrt{2}$. & \textbf{Zero} & Exp.~6--8 \\[3pt]
-4 & \codeid{ledger_mw_and_cosmo_aic_thresholds} & MW 1-param norm ($\times 1.41$, $0.93\%$ vs.\ linear) vs.\ nominal ($11.1\%$), Pan+/DES $\Delta\mathrm{AIC}$ ($-0.79, -2.02$) vs.\ $\Delta\chi^2$ ($-2.79, -4.02$). & \textbf{Zero} & Ch.~6, 8 \\
+4 & \codeid{ledger_mw_and_cosmo_aic_thresholds} & MW 1-param norm ($\times 1.39$, $0.97\%$ vs.\ linear) vs.\ nominal ($10.7\%$), Pan+/DES $\Delta\mathrm{AIC}$ ($-0.79, -2.02$) vs.\ $\Delta\chi^2$ ($-2.79, -4.02$). & \textbf{Zero} & Ch.~6, 8 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-% ==============================================================================
-\section{Structured Part I--V Index of the 112 Inherited Companion UPD Theorems (external audit open)}
+\section{Structured Part I--V Index of the \vTwoSevenLeanTotalThms{} Inherited Companion UPD Theorems (external audit open)}
 \label{app:sec_upd_112_corpus}
 
-Because UWVD is the Poincar\'e--Hodge dual wave--vortex representation of \emph{Unified Phase Dynamics of Feynman Path Contours}~\cite{PavliukMonograph}, the archival bundle retains the companion $112$-theorem Lean~4.36.0 corpus under \codeid{Formal_Lean4_Verification/}. To preserve strict accounting boundaries, these $112$ declarations are \textbf{explicitly labeled as inherited from companion UPD, with independent external audit open}, and are never added to UWVD's own $18$ algebraic identities. Tables~\ref{app:tab_upd_77_symbolic} and~\ref{app:tab_upd_35_ledger} index the $77$ symbolic declarations and $35$ programmatic exact-rational calculation-ledger declarations ($767$ checked assertions across $38$ JSON files) for reference.
+Because UWVD is the Poincar\'e--Hodge dual wave--vortex representation of \emph{Unified Phase Dynamics of Feynman Path Contours}~\cite{PavliukMonograph}, the archival bundle retains the companion $\vTwoSevenLeanTotalThms$-theorem Lean~4.36.0 corpus under \codeid{Formal_Lean4_Verification/}. To preserve strict accounting boundaries, these $\vTwoSevenLeanTotalThms$ declarations are \textbf{explicitly labeled as inherited from companion UPD, with independent external audit open}, and are never added to UWVD's own $18$ algebraic identities. Tables~\ref{app:tab_upd_77_symbolic} and~\ref{app:tab_upd_35_ledger} index the $\vTwoSevenLeanSymThms$ symbolic declarations and $\vTwoSevenLeanLedgerThms$ programmatic exact-rational calculation-ledger declarations ($\vTwoSevenLeanLedgerChecks$ checked assertions across $41$ JSON files) for reference.
 
 {\scriptsize
 \setlength{\tabcolsep}{3.0pt}
 \begin{longtable}{@{}r>{\raggedright\arraybackslash}p{5.50cm}>{\raggedright\arraybackslash}p{8.20cm}c@{}}
-\caption{Part~I--V index of the $77$ \textbf{inherited companion UPD} symbolic proofs in \codeid{UPD_Monograph_Formal_Proofs.lean} (\textbf{independent external audit open}; Lean~4.36.0, $0$ \texttt{sorry}, $0$ custom axioms; entries marked $^\dagger$ are zero-axiom kernel reductions).}
+\caption{Part~I--V index of the $\vTwoSevenLeanSymThms$ \textbf{inherited companion UPD} symbolic proofs in \codeid{UPD_Monograph_Formal_Proofs.lean} (\textbf{independent external audit open}; Lean~4.36.0, $0$ \texttt{sorry}, $0$ custom axioms; entries marked $^\dagger$ are zero-axiom kernel reductions).}
 \label{app:tab_upd_77_symbolic}\\
 \toprule
 \textbf{\#} & \textbf{Exact Lean~4 Identifier} & \textbf{Formal Theorem / Mathematical Result} & \textbf{Part} \\
@@ -932,7 +911,7 @@ Because UWVD is the Poincar\'e--Hodge dual wave--vortex representation of \emph{
 \endfoot
 \bottomrule
 \endlastfoot
-\multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part I --- Wave--Vortex Ontology, DEC, Unimodular Projection, and Emergent Gravitation (Ch.~1--2; $28$ theorems)}} \\
+\multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part I --- Wave--Vortex Ontology, DEC, Unimodular Projection, and Emergent Gravitation (Ch.~1--2; $30$ theorems)}} \\
 \midrule
 1 & \codeid{unimodular_trace_multiplier} & Exact unimodular Lagrange multiplier $\lambda = \frac{1}{4}(R + \kappa T)$ & Part~I \\
 2 & \codeid{unimodular_einstein_projection} & Trace-free unimodular projection $R_{\mu\nu} - \frac{1}{4}g_{\mu\nu}R = \kappa(T_{\mu\nu} - \frac{1}{4}g_{\mu\nu}T)$ & Part~I \\
@@ -962,74 +941,80 @@ Because UWVD is the Poincar\'e--Hodge dual wave--vortex representation of \emph{
 26 & \codeid{gauge_dominated_ds_core_cubic_and_corridor} & Cubic $f(R)$ UV de~Sitter core and ghost-free $SO(10)\to\mathrm{SM}$ corridor & Part~I \\
 27 & \codeid{so10_preinflation_corridor_and_bh_core_bounds} & Pre-inflationary $H_{\min} > 5.6 H_{\mathrm{inf}}$ monopole dilution and $\alpha_R > 0.652$ bound & Part~I \\
 28 & \codeid{emergent_gravity_zero_bare_and_voronoi_hex_identities} & Zero-bare-gravity scaling $s_{\min}/\ell_P^2 = A_1/48$ and hexagonal Voronoi identity & Part~I \\
+29 & \codeid{d4_two_shell_symanzik_positivity_identity} & Exact 4D $D_4$ two-shell Symanzik positivity $\alpha=3/8$, $D\in[0,8/3]$ & Part~I \\
+30 & \codeid{sm_3nur_uv_matching_xi_and_conformal_separation} & $\mathrm{SM}+3\nu_R$ UV matching ($\xi_H=1/8$, $5/36$, $2/15$) vs.\ conformal core & Part~I \\
 \midrule
 \multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part II --- Closed Vortices, 4D $SU(3)$ Voronoi--Delaunay Confinement, and Hadrons (Ch.~3--5; $11$ theorems)}} \\
 \midrule
-29 & \codeid{su3_decoupling_and_hessian_25pct_sharpening} & Pure $SU(3)$ quark decoupling and $+25\%$ Hessian gap sharpening & Part~II \\
-30 & \codeid{bcc_dec_equipartition_and_be_gains} & BCC Hodge equipartition and Bakry--\'Emery LSI gains ($+48.5\%$ 4D, $+72.1\%$ 3D) & Part~II \\
-31 & \codeid{cell600_topology_and_be_doubling} & Regular 600-cell $S^3\times S^1_\tau$ topology and Bakry--\'Emery doubling identity & Part~II \\
-32 & \codeid{cell600_combinatorics_and_be_bounds} & 600-cell combinatorics ($\chi=0$, $240\cdot 3=720$, $566+154=720$) and $+99.7\%$ LSI bound & Part~II \\
-33 & \codeid{dual_iv_conic_weak_duality_soundness} & General $(n,m)$ conic Dual-IV weak-duality soundness over arbitrary ordered $F$ & Part~II \\
-34 & \codeid{su3_vortex_cubic_invisibility_and_casimir_scaling} & $SU(3)$ center-vortex $(a/R_v)^6$ cubic invisibility and Casimir scaling & Part~II \\
-35 & \codeid{su3_beta_coefficients_and_strong_coupling_plaquette} & Exact 1-loop/2-loop $SU(3)$ beta coefficients ($11, 102$) and $7/54$ plaquette & Part~II \\
-36 & \codeid{steiner_y_junction_and_nucleon_charges} & Equilateral Fermat--Torricelli--Steiner Y-junction squared length $L_Y^2 = 3L^2$ & Part~II \\
-37 & \codeid{nucleon_quark_charges_and_baryon_number} & Exact proton/neutron valence quark charge sums ($+1, 0$) and baryon number & Part~II \\
-38 & \codeid{ns_eos_causality_and_observational_bounds} & Causal neutron-star EoS sound-speed and NICER/GW170817 observational bounds & Part~II \\
-39 & \codeid{ksrf_vmd_universal_vector_identities} & KSRF/VMD $g_\omega^2 = 9m_\rho^2/(8f_\pi^2)$, rearrangement pressure, $\mu$-invariance & Part~II \\
+31 & \codeid{su3_decoupling_and_hessian_25pct_sharpening} & Pure $SU(3)$ quark decoupling and $+25\%$ Hessian gap sharpening & Part~II \\
+32 & \codeid{bcc_dec_equipartition_and_be_gains} & BCC Hodge equipartition and Bakry--\'Emery LSI gains ($+48.5\%$ 4D, $+72.1\%$ 3D) & Part~II \\
+33 & \codeid{cell600_topology_and_be_doubling} & Regular 600-cell $S^3\times S^1_\tau$ topology and Bakry--\'Emery doubling identity & Part~II \\
+34 & \codeid{cell600_combinatorics_and_be_bounds} & 600-cell combinatorics ($\chi=0$, $240\cdot 3=720$, $566+154=720$) and $+99.7\%$ LSI bound & Part~II \\
+35 & \codeid{dual_iv_conic_weak_duality_soundness} & General $(n,m)$ conic Dual-IV weak-duality soundness over arbitrary ordered $F$ & Part~II \\
+36 & \codeid{su3_vortex_cubic_invisibility_and_casimir_scaling} & $SU(3)$ center-vortex $(a/R_v)^6$ cubic invisibility and Casimir scaling & Part~II \\
+37 & \codeid{su3_beta_coefficients_and_strong_coupling_plaquette} & Exact 1-loop/2-loop $SU(3)$ beta coefficients ($11, 102$) and $7/54$ plaquette & Part~II \\
+38 & \codeid{steiner_y_junction_and_nucleon_charges} & Equilateral Fermat--Torricelli--Steiner Y-junction squared length $L_Y^2 = 3L^2$ & Part~II \\
+39 & \codeid{nucleon_quark_charges_and_baryon_number} & Exact proton/neutron valence quark charge sums ($+1, 0$) and baryon number & Part~II \\
+40 & \codeid{ns_eos_causality_and_observational_bounds} & Causal neutron-star EoS sound-speed and NICER/GW170817 observational bounds & Part~II \\
+41 & \codeid{ksrf_vmd_universal_vector_identities} & KSRF/VMD $g_\omega^2 = 9m_\rho^2/(8f_\pi^2)$, rearrangement pressure, $\mu$-invariance & Part~II \\
 \midrule
-\multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part III --- Horizon Standing Waves, Lensing, CMB, Inflation, and NEC Cosmology (Ch.~6--8; $15$ theorems)}} \\
+\multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part III --- Horizon Standing Waves, Lensing, CMB, Inflation, and NEC Cosmology (Ch.~6--8; $19$ theorems)}} \\
 \midrule
-40 & \codeid{btfr_deep_mond_flat_rotation_curve} & Exact deep-MOND flat velocity curve and BTFR identity $v^4 = G M a_0$ & Part~III \\
-41 & \codeid{linear_y_bose_einstein_nogo} & Linear-$y$ Bose--Einstein No-Go theorem obstructing galactic flat curves & Part~III \\
-42 & \codeid{model_f_weak_field_expansion_remainder} & Exact weak-field expansion remainder for Model~F gravitational response & Part~III \\
-43 & \codeid{sparc_2700_rms_scatter_reduction} & SPARC $2{,}700$-point RAR scatter reduction ($> 3.84\times$ vs.\ baryonic baseline) & Part~III \\
-44 & \codeid{null_winding_qd_hybrid_gap_and_holographic_ratio} & Horizon $S^1_{\beta_H}$ null-winding $\mathcal{Q}_D$ hybrid gap and $N_{\mathrm{ch}} = (2\pi)^2 S_{\mathrm{GH}}$ & Part~III \\
-45 & \codeid{horizon_s2_spectral_mode_count_and_sub_bekenstein_budget} & Horizon $S^2$ Voronoi pixel count, sub-Bekenstein $\pi^2/45$, $12 S_{\mathrm{GH}}$ density & Part~III \\
-46 & \codeid{einstein_aether_luminal_exact_manifold} & Exact luminal Einstein--aether manifold ($c_T^2=c_S^2=1, c_V^2=2, \alpha_2=0$) & Part~III \\
-47 & \codeid{cosh_dust_ghost_free_and_sound_speed} & Entropic $\cosh$-dust ghost-freedom and collisionless sound-speed ceiling & Part~III \\
-48 & \codeid{starobinsky_inflation_N57_bounds} & Starobinsky inflation spectral bounds ($n_s, r$) at $N = 57$ e-folds & Part~III \\
-49 & \codeid{unimodular_horizon_omega_lambda} & Unimodular cosmic-horizon energy fraction $\Omega_\Lambda$ geometric relation & Part~III \\
-50 & \codeid{padmanabhan_equipartition_exact_identities} & Exact Padmanabhan holographic equipartition coefficients ($-1, -\frac{1}{2}, +1$) & Part~III \\
-51 & \codeid{condensate_on_rg_inverse_flow} & $O(N)$ post-inflationary condensate exact one-loop RG inverse flow & Part~III \\
-52 & \codeid{unimodular_mode2_nec_and_desi_chi2} & Unimodular Mode-2 strict NEC preservation and DESI $\chi^2$ threshold bounds & Part~III \\
-53 & \codeid{preinflation_tensor_saturation_and_boost} & Pre-inflationary Jordan-frame tensor saturation $P_T(H) > P_T^{R^2}$ & Part~III \\
-54 & \codeid{inflation_xi_shielding_ceiling_and_sm_rg_fixed_point} & Emergent-gravity shielding ceiling $A_1 < 192 \iff \xi_{\mathrm{BS}}^{\mathrm{Higgs}} < 191/24$ & Part~III \\
+42 & \codeid{btfr_deep_mond_flat_rotation_curve} & Exact deep-MOND flat velocity curve and BTFR identity $v^4 = G M a_0$ & Part~III \\
+43 & \codeid{linear_y_bose_einstein_nogo} & Linear-$y$ Bose--Einstein No-Go theorem obstructing galactic flat curves & Part~III \\
+44 & \codeid{model_f_weak_field_expansion_remainder} & Exact weak-field expansion remainder for Model~F gravitational response & Part~III \\
+45 & \codeid{sparc_2700_rms_scatter_reduction} & SPARC $2{,}700$-point RAR scatter reduction ($> 3.84\times$ vs.\ baryonic baseline) & Part~III \\
+46 & \codeid{null_winding_qd_hybrid_gap_and_holographic_ratio} & Horizon $S^1_{\beta_H}$ null-winding $\mathcal{Q}_D$ hybrid gap and $N_{\mathrm{ch}} = (2\pi)^2 S_{\mathrm{GH}}$ & Part~III \\
+47 & \codeid{horizon_s2_spectral_mode_count_and_sub_bekenstein_budget} & Horizon $S^2$ Voronoi pixel count, sub-Bekenstein $\pi^2/45$, $12 S_{\mathrm{GH}}$ density & Part~III \\
+48 & \codeid{einstein_aether_luminal_exact_manifold} & Exact luminal Einstein--aether manifold ($c_T^2=c_S^2=1, c_V^2=2, \alpha_2=0$) & Part~III \\
+49 & \codeid{cosh_dust_ghost_free_and_sound_speed} & Entropic $\cosh$-dust ghost-freedom and collisionless sound-speed ceiling & Part~III \\
+50 & \codeid{starobinsky_inflation_N57_bounds} & Starobinsky inflation spectral bounds ($n_s, r$) at $N = 57$ e-folds & Part~III \\
+51 & \codeid{unimodular_horizon_omega_lambda} & Unimodular cosmic-horizon energy fraction $\Omega_\Lambda$ geometric relation & Part~III \\
+52 & \codeid{padmanabhan_equipartition_exact_identities} & Exact Padmanabhan holographic equipartition coefficients ($-1, -\frac{1}{2}, +1$) & Part~III \\
+53 & \codeid{condensate_on_rg_inverse_flow} & $O(N)$ post-inflationary condensate exact one-loop RG inverse flow & Part~III \\
+54 & \codeid{unimodular_mode2_nec_and_desi_chi2} & Unimodular Mode-2 strict NEC preservation and DESI $\chi^2$ threshold bounds & Part~III \\
+55 & \codeid{preinflation_tensor_saturation_and_boost} & Pre-inflationary Jordan-frame tensor saturation $P_T(H) > P_T^{R^2}$ & Part~III \\
+56 & \codeid{inflation_xi_shielding_ceiling_and_sm_rg_fixed_point} & Emergent-gravity shielding ceiling $A_1 < 192 \iff \xi_{\mathrm{BS}}^{\mathrm{Higgs}} < 191/24$ & Part~III \\
+57 & \codeid{khronon_tidal_omega_a_static_and_gw_blindness} & GW-blind Khronon tidal $\omega_a^4 = 6\Omega_K^4$ (static) and $a_\mu=0$ on linear TT GW & Part~III \\
+58 & \codeid{khronometric_upd_stability_ppn_and_growth_boost} & Canonical khronometric $\lambda,\beta=0$: $c_S^2>0$, exact finite $\alpha_2$, $G_C/G_N$ & Part~III \\
+59 & \codeid{smooth_theta_sq_icov_properties} & Smooth $\mathcal{I}_{\mathrm{cov}} = Y + (2c_0\vartheta/(3a_0))^2$ FLRW lock and stationarity & Part~III \\
+60 & \codeid{legendre_envelope_omega_ir_exact_positivity} & Exact Legendre Envelope-Theorem positivity $\Omega_{\mathrm{IR}}(E) > 0$ & Part~III \\
 \midrule
 \multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part IV --- Regular Black Holes, $S^4$ Core, Standard Model Anomalies, and Modular Flavor (Ch.~9--10; $17$ theorems)}} \\
 \midrule
-55 & \codeid{regular_bh_triple_root_zero_kappa} & Closure~III-SE triple-root zero Cauchy surface gravity ($\kappa_- \equiv 0$) & Part~IV \\
-56 & \codeid{hayward_extremal_horizon_uniqueness} & Universal Hayward extremal horizon radius identity ($x^2 = 3$) & Part~IV \\
-57 & \codeid{hayward_extremal_mu_crit_sq} & Exact Hayward extremal critical mass ratio ($4\mu_{\mathrm{crit}}^2 = 27$) & Part~IV \\
-58 & \codeid{hayward_l0_exact_rational_cancellations} & Exact Hayward core rational cancellations ($55296$, $3/2$, $3/16$, $1/4$) & Part~IV \\
-59 & \codeid{os_closed_bounce_exact_criterion} & Exact closed ($k=+1$) cubic $f(R)$ bounce criterion and flat ($k=0$) obstruction & Part~IV \\
-60 & \codeid{pade_21_global_convexity_and_ds_force} & Global algebraic convexity ($h'>0, h''>0$) of the $[2/1]$ Pad\'e kernel & Part~IV \\
-61 & \codeid{misner_sharp_fR_mass_evolution_identity} & Exact Misner--Sharp mass non-conservation identity in $f(R)$ interior collapse & Part~IV \\
-62 & \codeid{dss_senovilla_double_layer_nogo_and_scalaron_cancellation} & Exact DSS/Senovilla double-layer No-Go ($\mathcal{P}_{\mathrm{DL}}=0 \iff f'_+=f'_-$) & Part~IV \\
-63 & \codeid{s4_spectral_mode_derivative_and_ds_stability} & Exact $S^4$ spectral mode derivative and Starobinsky--Faraoni de~Sitter stability & Part~IV \\
-64 & \codeid{s4_coleman_inhomogeneous_core_existence_and_rw_unitarity} & Smooth inhomogeneous $S^4$ core existence and Regge--Wheeler cavity unitarity & Part~IV \\
-65 & \codeid{sm_15weyl_charge_quantization_uniqueness} & Universal 15-Weyl six-anomaly hypercharge and electric-charge uniqueness & Part~IV \\
-66 & \codeid{sm_16weyl_b_minus_l_flat_direction} & 16-Weyl $(B-L)$ flat anomaly direction and Majorana mass restoration & Part~IV \\
-67 & \codeid{koide_algebraic_characterization} & Exact algebraic characterization of the Koide charged-lepton mass relation & Part~IV \\
-68 & \codeid{sm_electric_charges_and_one_loop_beta_functions} & Exact SM electric charges ($Q=T_3+Y$) and 1-loop gauge betas ($\frac{41}{10}, -\frac{19}{6}, -7$) & Part~IV \\
-69 & \codeid{so10_scalar_compensation_nogo_bound} & Universal $SO(10)$ scalar-compensation sensitivity No-Go $|\partial A_1/\partial\xi_0| \ge 792$ & Part~IV \\
-70 & \codeid{modular_z3_st_mobius_covariance_and_sm_casimir_supertrace} & Non-vacuous $\mathbb{Z}_3^{ST}$ M\"obius covariance over $\mathbb{C}=F\times F$ and $-A_0^{\mathrm{SM}} = +62$ & Part~IV \\
-71 & \codeid{a4_quark_determinant_syzygy_and_strong_cp_law} & Exact $A_4$ quark determinant syzygy $\det M_b=0$ and real-determinant $\bar{\theta}=0$ & Part~IV \\
+61 & \codeid{regular_bh_triple_root_zero_kappa} & Closure~III-SE triple-root zero Cauchy surface gravity ($\kappa_- \equiv 0$) & Part~IV \\
+62 & \codeid{hayward_extremal_horizon_uniqueness} & Universal Hayward extremal horizon radius identity ($x^2 = 3$) & Part~IV \\
+63 & \codeid{hayward_extremal_mu_crit_sq} & Exact Hayward extremal critical mass ratio ($4\mu_{\mathrm{crit}}^2 = 27$) & Part~IV \\
+64 & \codeid{hayward_l0_exact_rational_cancellations} & Exact Hayward core rational cancellations ($55296$, $3/2$, $3/16$, $1/4$) & Part~IV \\
+65 & \codeid{os_closed_bounce_exact_criterion} & Exact closed ($k=+1$) cubic $f(R)$ bounce criterion and flat ($k=0$) obstruction & Part~IV \\
+66 & \codeid{pade_21_global_convexity_and_ds_force} & Global algebraic convexity ($h'>0, h''>0$) of the $[2/1]$ Pad\'e kernel & Part~IV \\
+67 & \codeid{misner_sharp_fR_mass_evolution_identity} & Exact Misner--Sharp mass non-conservation identity in $f(R)$ interior collapse & Part~IV \\
+68 & \codeid{dss_senovilla_double_layer_nogo_and_scalaron_cancellation} & Exact DSS/Senovilla double-layer No-Go ($\mathcal{P}_{\mathrm{DL}}=0 \iff f'_+=f'_-$) & Part~IV \\
+69 & \codeid{s4_spectral_mode_derivative_and_ds_stability} & Exact $S^4$ spectral mode derivative and Starobinsky--Faraoni de~Sitter stability & Part~IV \\
+70 & \codeid{s4_coleman_inhomogeneous_core_existence_and_rw_unitarity} & Smooth inhomogeneous $S^4$ core existence and Regge--Wheeler cavity unitarity & Part~IV \\
+71 & \codeid{sm_15weyl_charge_quantization_uniqueness} & Universal 15-Weyl six-anomaly hypercharge and electric-charge uniqueness & Part~IV \\
+72 & \codeid{sm_16weyl_b_minus_l_flat_direction} & 16-Weyl $(B-L)$ flat anomaly direction and Majorana mass restoration & Part~IV \\
+73 & \codeid{koide_algebraic_characterization} & Exact algebraic characterization of the Koide charged-lepton mass relation & Part~IV \\
+74 & \codeid{sm_electric_charges_and_one_loop_beta_functions} & Exact SM electric charges ($Q=T_3+Y$) and 1-loop gauge betas ($\frac{41}{10}, -\frac{19}{6}, -7$) & Part~IV \\
+75 & \codeid{so10_scalar_compensation_nogo_bound} & Universal $SO(10)$ scalar-compensation sensitivity No-Go $|\partial A_1/\partial\xi_0| \ge 792$ & Part~IV \\
+76 & \codeid{modular_z3_st_mobius_covariance_and_sm_casimir_supertrace} & Non-vacuous $\mathbb{Z}_3^{ST}$ M\"obius covariance over $\mathbb{C}=F\times F$ and $-A_0^{\mathrm{SM}} = +62$ & Part~IV \\
+77 & \codeid{a4_quark_determinant_syzygy_and_strong_cp_law} & Exact $A_4$ quark determinant syzygy $\det M_b=0$ and real-determinant $\bar{\theta}=0$ & Part~IV \\
 \midrule
 \multicolumn{4}{@{}p{15.8cm}@{}}{\textbf{\color{updNavy}Part V --- Quantum Standing-Wave Correlations, Bell/GHZ, EC-1, and No-Signaling (Ch.~11--12; $6$ theorems)}} \\
 \midrule
-72 & \codeid{chsh_classical_bound_exhaustive}$^\dagger$ & Exhaustive kernel-decided 16-case proof of the classical CHSH bound $|S|\le 2$ & Part~V \\
-73 & \codeid{tsirelson_sos_algebraic_identity} & Exact Tsirelson sum-of-squares algebraic decomposition of $8 - S^2$ & Part~V \\
-74 & \codeid{tsirelson_unit_bound} & Universal Tsirelson quantum ceiling $S^2 \le 8$ over any ordered field $F$ & Part~V \\
-75 & \codeid{ghz_mermin_64case_contradiction}$^\dagger$ & Exhaustive kernel-decided 64-case proof of the GHZ--Mermin contradiction & Part~V \\
-76 & \codeid{ec1_seven_empirical_bounds_and_markov_nogo} & Exact EC-1 seven-bound colored safety hierarchy ($>100\times$) vs.\ Markovian No-Go & Part~V \\
-77 & \codeid{quantum_no_signaling_partial_trace_invariance} & Universal quantum no-signaling theorem for arbitrary $(d_A, d_B, n_K)$ Kraus channels & Part~V \\
+78 & \codeid{chsh_classical_bound_exhaustive}$^\dagger$ & Exhaustive kernel-decided 16-case proof of the classical CHSH bound $|S|\le 2$ & Part~V \\
+79 & \codeid{tsirelson_sos_algebraic_identity} & Exact Tsirelson sum-of-squares algebraic decomposition of $8 - S^2$ & Part~V \\
+80 & \codeid{tsirelson_unit_bound} & Universal Tsirelson quantum ceiling $S^2 \le 8$ over any ordered field $F$ & Part~V \\
+81 & \codeid{ghz_mermin_64case_contradiction}$^\dagger$ & Exhaustive kernel-decided 64-case proof of the GHZ--Mermin contradiction & Part~V \\
+82 & \codeid{ec1_seven_empirical_bounds_and_markov_nogo} & Exact EC-1 seven-bound colored safety hierarchy ($>100\times$) vs.\ Markovian No-Go & Part~V \\
+83 & \codeid{quantum_no_signaling_partial_trace_invariance} & Universal quantum no-signaling theorem for arbitrary $(d_A, d_B, n_K)$ Kraus channels & Part~V \\
 \end{longtable}
 }
 
 {\scriptsize
 \setlength{\tabcolsep}{3.0pt}
 \begin{longtable}{@{}r>{\raggedright\arraybackslash}p{5.55cm}>{\raggedright\arraybackslash}p{6.55cm}cc@{}}
-\caption{Index of the $35$ \textbf{inherited companion UPD} programmatic declarations ($2$ \texttt{ExactQ}--\texttt{Rat} bridges + $33$ zero-axiom JSON ledger checks over $38$ JSON files) in \codeid{UPD_Monograph_All_Calculations_Ledger.lean} (\textbf{independent external audit open}).}
+\caption{Index of the $\vTwoSevenLeanLedgerThms$ \textbf{inherited companion UPD} programmatic declarations ($2$ \texttt{ExactQ}--\texttt{Rat} bridges + $\vTwoSevenLeanLedgerZeroAx$ zero-axiom JSON ledger checks over $41$ JSON files, $\vTwoSevenLeanLedgerChecks$ rational assertions) in \codeid{UPD_Monograph_All_Calculations_Ledger.lean} (\textbf{independent external audit open}).}
 \label{app:tab_upd_35_ledger}\\
 \toprule
 \textbf{\#} & \textbf{Exact Lean~4 Ledger Declaration} & \textbf{Audited Thresholds and Live JSON Scope} & \textbf{Axioms} & \textbf{UWVD Part} \\
@@ -1080,10 +1065,12 @@ Because UWVD is the Poincar\'e--Hodge dual wave--vortex representation of \emph{
 33 & \codeid{v28_seams_unified_tau_pmns_and_xi_ceiling_audit} & Frozen $\tau_q$ 15-observable lepton/PMNS/leptogenesis seam + shielded $\xi_{\mathrm{BS}}$ corridor & Zero & Part~III--IV \\
 34 & \codeid{ch10_ec1_all_7_bounds_and_3_markov_exclusions} & All $7$ colored-noise EC-1 safety margins ($>100\times$) vs.\ $3$ Markovian exclusions ($>10^4$) & Zero & Part~V \\
 35 & \codeid{ch11_foundational_audits_and_972_macro_parity} & Cross-stage macro count parity ($972/972$) and foundational crossover/CPT audits & Zero & Part~V \\
+36 & \codeid{canonical_single_action_camb_omega_a_and_khronon_audit} & Live $\rho_{\mathrm{IR}}(E)+\lambda=10^{-3}$ CAMB/DESI, GW-blind $\omega_a$, smooth $\vartheta^2$, joint $S_8=0.826$ & Zero & Part~III \\
+37 & \codeid{d4_symanzik_spacings_conformal_core_and_gp_nogo_audit} & $D_4$ two-shell Symanzik spacing, conformal $S^4$ core vs.\ $\mathrm{SM}+3\nu_R$, GP $|\Psi_1|^4$ no-go & Zero & Part~I \\
+38 & \codeid{canonical_h69_a0_sparc_gaia_lensing_kbc_audit} & Self-consistent $H_0=69.01$ ($a_0=1.0670\times 10^{-10}$) SPARC, Gaia~DR4, lensing \& KBC audit & Zero & Part~III \\
 \end{longtable}
 }
 
-% ==============================================================================
 \section{Step-by-Step Walkthroughs of Four Flagship Kernel-Verified Identities}
 \label{app:sec_key_proof_walkthroughs}
 
@@ -1181,13 +1168,11 @@ Identity~\codeid{uwvd_casimir_euler_maclaurin_exact_coefficient} verifies the ex
 \end{equation}
 reproducing the exact Casimir energy $E_{\mathrm{std}} = -\pi^2/(720 d^3)$ and force $F_{\mathrm{std}} = -\pi^2/(240 d^4)$~\cite{Bordag2001,Lamoreaux1997,Bressi2002} to $0.019\%$ ($\uwvdCasIrRatioE$) and $0.061\%$ ($\uwvdCasIrRatioF$) at $d/\sqrt{s_{\min}} = 20$ (Table~\ref{app:tab_newton_casimir}), with finite UV attraction peak $F_{\mathrm{peak}} = \uwvdCasPeakF$ at $d/\sqrt{s_{\min}} = \uwvdCasPeakD$ and strictly finite contact limits $E(0^+) = g(0)/(8\pi) = \sqrt{2}/64 \approx +0.02210$, $F(0^+) = I_{\mathrm{bulk}}/(4\pi^2) = 1/(8\pi^2) \approx +0.012665$ without infinite subtractions.
 
-% ==============================================================================
 \chapter{Standalone Computational Architecture and Deterministic Reproducibility Protocols}
 \label{app:reproducibility}
 
 Reproducibility in UWVD~v2.1 is enforced by construction rather than post-hoc documentation: every numerical table in Appendix~\ref{app:scorecard}, every macro in \codeid{numbers_uwvd_v2.tex}, and every Lean~4.36.0 identity and ledger check in Appendix~\ref{app:lean4_ledger} is emitted programmatically from self-contained deterministic engines with zero external folder dependencies and typeset directly into the final PDF without manual transcription.
 
-% ==============================================================================
 \section{End-to-End Standalone Computational Pipeline Map}
 \label{app:sec_pipeline_map}
 
@@ -1195,8 +1180,8 @@ The standalone UWVD~v2.1 release package is organized into five tightly coupled 
 \begin{enumerate}[leftmargin=1.8em,itemsep=2.5pt]
   \item \textbf{Stage~1 --- Core 3D/Curved DEC Engine (\codeid{voronoi_dec_engine.py}):} Constructs the $L=4$ ($128$ vertices) and $L=6$ ($432$ vertices) periodic 3D BCC Voronoi--Delaunay complexes and the exact regular 600-cell $S^3$ polytope ($120$ vertices, $720$ edges, $1200$ faces, $600$ tetrahedra) from first principles without external meshing libraries. Verifies circumcentric positive Hodge stars, exact nilpotency, Bloch--Floquet 3D isotropy, closed vortex ring topology ($d_2 n \equiv 0$, $\Lk = 1$, $\mathbb{Z}_3 = 120^\circ$), Whitney/N\'ed\'elec Beltrami--Hopfion eigenmodes, the symplectic BSW wave-packet refraction benchmark, and the $t=0.15$ 600-cell 1-form heat-trace shift (Experiments~1--5).
   \item \textbf{Stage~2 --- Standalone 10-Experiment Master Engine \& Macro Emitter (\codeid{verify_uwvd_v2_10exp_master.py}):} Imports Stage~1, executes Experiments~6--10 (Gauss linking and strictly gauge-invariant Faddeev--Niemi Derrick bypass across $|Q_H|\in\{1,2,3\}$; $L=48$ BCC DEC Green's-function $1/r$ consistency benchmark on $\uwvdNewtNv$ vertices via exact two-sublattice 3D FFT; symplectic Faddeev--Niemi radial breathing $\omega=\sqrt{2}$ and $-35\%$ shock survival; 4D $D_4$ 24-cell Euclidean $SO(4)$ vs.\ 4D hypercubic isotropy; and canonical double-quartic fakeon $F_{\mathrm{LW}}^{(2)}(k^2)$ Casimir UV saturation), reads bundled data files under \codeid{data/} (\codeid{eilers2019_table1_mw.json}, \codeid{cosmo_sn_desi_planck_audit.json}, DESI~DR2 BAO and SDSS~DR16 tables---zero external folder dependencies) with live \texttt{DOP853} NEC ODE verification, writes \codeid{data/results_uwvd_v2_master.json} (\texttt{standalone\_zero\_external\_paths = true}), renders four 300-DPI publication figures (\codeid{fig_uwvd_02_hopf_derrick_newton.png}, \codeid{fig_uwvd_03_milkyway_cosmo_audit.png}, \codeid{fig_uwvd_08_hopfion_breathing_4d_casimir.png}, and \codeid{fig_uwvd_09_600cell_spectrum_full.png}), and programmatically emits the $68$-macro \LaTeX{} file \codeid{latex/macros/numbers_uwvd_v2.tex}.
-  \item \textbf{Stage~3 --- Stratified Lean~4.36.0 Formal Verification (\codeid{formal_lean4/verify_uwvd_lean4.py}):} Compiles the standalone \texttt{import Std} UWVD Lean~4.36.0 modules---\codeid{formal_lean4/UWVD_Wave_Vortex_Formal_Proofs.lean} ($18$ universal ordered-field algebraic identities, $0$ \texttt{sorry}, $0$ custom axioms) and \codeid{formal_lean4/UWVD_Ledger_Checks.lean} ($4$ separate zero-axiom arithmetic ledger consistency checks, explicitly not counted as theorems)---writing \codeid{formal_lean4/uwvd_v2_lean4_report.json}. Optionally checks the $112$ inherited companion UPD theorems under \codeid{Formal_Lean4_Verification/} (whose independent external audit status is explicitly open).
-  \item \textbf{Stage~4 --- Deterministic Typesetting (\texttt{tectonic}):} Compiles \codeid{latex/UWVD_Wave_Vortex_Treatise_v2_EN.tex} using the Cambridge/Princeton preamble \codeid{latex/uwvd_preamble_en.tex}, all $17$ synchronized numerical macro ledgers in \codeid{latex/macros/}, the unified bibliography \codeid{latex/master_bib_en.tex}, all $12$ English treatise chapters, and Appendices~A--D.
+  \item \textbf{Stage~3 --- Stratified Lean~4.36.0 Formal Verification (\codeid{formal_lean4/verify_uwvd_lean4.py}):} Compiles the standalone \texttt{import Std} UWVD Lean~4.36.0 modules---\codeid{formal_lean4/UWVD_Wave_Vortex_Formal_Proofs.lean} ($18$ universal ordered-field algebraic identities, $0$ \texttt{sorry}, $0$ custom axioms) and \codeid{formal_lean4/UWVD_Ledger_Checks.lean} ($4$ separate zero-axiom arithmetic ledger consistency checks, explicitly not counted as theorems)---writing \codeid{formal_lean4/uwvd_v2_lean4_report.json}. Optionally checks the $\vTwoSevenLeanTotalThms$ inherited companion UPD theorems under \codeid{Formal_Lean4_Verification/} (whose independent external audit status is explicitly open).
+  \item \textbf{Stage~4 --- Deterministic Typesetting (\texttt{tectonic}):} Compiles \codeid{latex/UWVD_Wave_Vortex_Treatise_v2_EN.tex} using the Cambridge/Princeton preamble \codeid{latex/uwvd_preamble_en.tex}, all $18$ synchronized numerical macro ledgers in \codeid{latex/macros/}, the unified bibliography \codeid{latex/master_bib_en.tex}, all $12$ English treatise chapters, and Appendices~A--D.
   \item \textbf{Stage~5 --- Automated Release Hygiene \& Manifest Audit (\codeid{audit_uwvd_v2_400p.py}):} Performs a post-build verification gate checking: (i)~\texttt{ALL\_PASSED = true} and \texttt{standalone\_zero\_external\_paths = true} in \codeid{data/results_uwvd_v2_master.json} plus clean pass of \codeid{formal_lean4/uwvd_v2_lean4_report.json}; (ii)~zero undefined references, zero undefined citations, zero missing characters, and zero overfull hboxes exceeding $15\,\mathrm{pt}$ in \LaTeX{} logs and rendered PDFs; (iii)~strict English cleanliness (zero Cyrillic Unicode points across all international files), zero personal Windows paths, zero banned promotional terms, and zero external folder paths; (iv)~strict Zenodo Concept DOI compliance (zero retired identifiers); and (v)~generation of an LF-only (\texttt{\textbackslash n}, zero \texttt{\textbackslash r}) \codeid{MANIFEST_SHA256.txt} checksum ledger across all international deliverables.
 \end{enumerate}
 
@@ -1216,8 +1201,8 @@ Table~\ref{app:tab_pipeline_map} maps every executable component, input dependen
 \codeid{verify_uwvd_v2_10exp_master.py} & \codeid{voronoi_dec_engine.py} + bundled \codeid{data/} tables (0 external paths) & \codeid{data/results_uwvd_v2_master.json}, \codeid{numbers_uwvd_v2.tex} ($68$ macros), Figs.~2, 3, 8, 9 & $10/10$ DEC \texttt{PASS}; MW 38-bin + live \texttt{DOP853} NEC Pan+/DES \texttt{PASS}; runtime $\approx 29\,\mathrm{s}$ \\[3pt]
 \codeid{UWVD_Wave_Vortex_Formal_Proofs.lean} & Pure Lean~4.36.0 \texttt{import Std} & Kernel check of $18$ universal algebraic identities & Exit code~$0$, $0$ \texttt{sorry}, $0$ custom axioms (\texttt{Std-3} only; $\approx 22.4\,\mathrm{s}$) \\[3pt]
 \codeid{UWVD_Ledger_Checks.lean} & Pure Lean~4.36.0 \texttt{import Std} & Kernel check of $4$ arithmetic ledger checks (not counted as theorems) & Exit code~$0$, $0$ \texttt{sorry}, $4/4$ pure zero-axiom \texttt{decide} ($\approx 3.5\,\mathrm{s}$) \\[3pt]
-\codeid{Formal_Lean4_Verification/} & Pure Lean~4.36.0 \texttt{import Std} & Optional check of $112$ inherited companion UPD declarations & Inherited Companion UPD corpus ($77$ sym.\ + $35$ \texttt{ExactQ} ledgers); \textbf{external audit open} \\[3pt]
-\codeid{UWVD_Wave_Vortex_Treatise_v2_EN.tex} & Preamble, $17$ macro ledgers, Ch.~1--12, App.~A--D, \codeid{master_bib_en.tex} & Camera-ready English PDF monograph & Deterministic Tectonic build; zero undef.\ refs/citations; zero overfull $>15\,\mathrm{pt}$ \\[3pt]
+\codeid{Formal_Lean4_Verification/} & Pure Lean~4.36.0 \texttt{import Std} & Optional check of $\vTwoSevenLeanTotalThms$ inherited companion UPD declarations & Inherited Companion UPD corpus ($\vTwoSevenLeanSymThms$ sym.\ + $\vTwoSevenLeanLedgerThms$ \texttt{ExactQ} ledgers); \textbf{external audit open} \\[3pt]
+\codeid{UWVD_Wave_Vortex_Treatise_v2_EN.tex} & Preamble, $18$ macro ledgers, Ch.~1--12, App.~A--D, \codeid{master_bib_en.tex} & Camera-ready English PDF monograph & Deterministic Tectonic build; zero undef.\ refs/citations; zero overfull $>15\,\mathrm{pt}$ \\[3pt]
 \codeid{audit_uwvd_v2_400p.py} & Full workspace tree, JSONs, Lean report, TeX/PDF logs & Machine-readable pass/fail report + LF-only \codeid{MANIFEST_SHA256.txt} & Zero Cyrillic, zero local paths, zero retired DOIs, $10/10$ DEC + $18$ ids + $4$ checks \\
 \bottomrule
 \end{tabularx}
@@ -1225,7 +1210,6 @@ Table~\ref{app:tab_pipeline_map} maps every executable component, input dependen
 
 To prevent transcription drift across the extended treatise, \codeid{UWVD_Wave_Vortex_Treatise_v2_EN.tex} imports seventeen synchronized \LaTeX{} macro ledgers from \codeid{latex/macros/}, anchored by \codeid{numbers_uwvd_v2.tex} ($68$ live standalone UWVD DEC, Milky Way, and cosmology macros) together with topic-organized companion UPD numerical ledgers covering: (i)~core physical constants, UV fakeon ceilings, and Casimir tables; (ii)~4D $SU(3)$ Voronoi--Delaunay Dual-IV bootstrap gaps, 600-cell curved-space bounds, center-vortex loop brackets, and hadronic/neutron-star equation-of-state audits; (iii)~galactic SPARC RAR fits, live ESA Gaia~DR4 wide-binary tidal-coherence benchmarks, and horizon $S^2$ spectral mode counts; (iv)~massive-neutrino \texttt{CAMB} CMB/DESI~DR2 likelihoods, inflation shielding corridors, and QCD $C_3$ Tolman horizon-depletion GPU measurements; (v)~regular Kerr/Closure~III-SE black holes, $k=+1$ $f(R)$ bounces, DSS double-layer cancellation, and static $C^\infty$ $S^4$ core solitons; (vi)~Standard Model six-anomaly uniqueness, $SO(10)$ sensitivity audits, unified single-modulus $\tau_q$ quark--lepton flavor tables, and muon $(g-2)$ pulls; and (vii)~Bell/Tsirelson/GHZ no-signaling audits, IBM Heron~r2 hardware benchmarks, and the 21-channel superconducting Meissner cryo-XHV $^{208}\mathrm{Pb}$ QGEM noise budget. All stochastic components in companion modules operate under explicitly pinned pseudorandom seeds for bit-for-bit reproducibility.
 
-% ==============================================================================
 \section{Permanent Zenodo Concept DOI Registry and Corpus Provenance}
 \label{app:sec_concept_doi_registry}
 
@@ -1241,7 +1225,7 @@ All archival citations across UWVD adhere strictly to the \emph{Permanent Zenodo
 \toprule
 \textbf{Concept DOI} & \textbf{Work Title} & \textbf{Cite Key} & \textbf{Scope in UWVD} & \textbf{Primary Formal / Empirical Role} \\
 \midrule
-\href{https://doi.org/10.5281/zenodo.24747001}{\texttt{10.5281/zenodo.24747001}} & \emph{Unified Phase Dynamics of Feynman Path Contours} (Consolidated Living Monograph) & \cite{PavliukMonograph} & Parts~I--V & Dual path-contour master-functional $\mathbf{\Psi}[\Sigma]$, $112$ inherited companion UPD Lean~4 theorems (audit open) \\[4pt]
+\href{https://doi.org/10.5281/zenodo.24747001}{\texttt{10.5281/zenodo.24747001}} & \emph{Unified Phase Dynamics of Feynman Path Contours} (Consolidated Living Monograph) & \cite{PavliukMonograph} & Parts~I--V & Dual path-contour master-functional $\mathbf{\Psi}[\Sigma]$, $\vTwoSevenLeanTotalThms$ inherited companion UPD Lean~4 theorems (audit open) \\[4pt]
 \href{https://doi.org/10.5281/zenodo.24799502}{\texttt{10.5281/zenodo.24799502}} & \emph{Single-Action Emergent Gravity and Unimodular Vacuum Decoupling} & \cite{PavliukSAEG} & Part~I & Local single-metric UV action, fakeon unitarity, $G_{\mathrm{bare}}^{-1}\equiv 0$, $\Lambda_{\mathrm{bare}}\equiv 0$ \\[4pt]
 \href{https://doi.org/10.5281/zenodo.25141157}{\texttt{10.5281/zenodo.25141157}} & \emph{4D $SU(3)$ Yang--Mills on Voronoi--Delaunay Complexes: Dual-IV Bootstrap \& 600-Cell} & \cite{PavliukYM4D,PavliukVoronoiBootstrap2026} & Parts~I--II & Zero-MC $30$-digit \texttt{mpmath.iv} Dual-IV bootstrap, curved 600-cell $S^3\times S^1_\tau$ \\[4pt]
 \href{https://doi.org/10.5281/zenodo.24500936}{\texttt{10.5281/zenodo.24500936}} & \emph{On the Mass Spectrum of 4D $SU(3)$ Gauge Theory on Voronoi--Delaunay Complexes} & \cite{PavliukYMFoliated} & Part~II & 4D foliated Voronoi--Delaunay gauge spectrum and glueball mass extraction \\[4pt]
@@ -1256,7 +1240,6 @@ The public source repository hosting all Python verification suites, Lean~4.36.0
   \href{https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours}{\texttt{https://github.com/hrpavliuk-byte/Unified-Phase-Dynamics-Feynman-Path-Contours}}
 \end{center}
 
-% ==============================================================================
 \section{Exact Step-by-Step Deterministic Reproduction Protocols}
 \label{app:sec_repro_protocols}
 
@@ -1289,7 +1272,7 @@ Reads bundled \codeid{data/} tables (zero external paths), regenerates \codeid{d
 \begin{verbatim}
 python formal_lean4/verify_uwvd_lean4.py
 \end{verbatim}
-Invokes \codeid{lean formal_lean4/UWVD_Wave_Vortex_Formal_Proofs.lean} ($18$ universal ordered-field algebraic identities, \texttt{Std-3}) and \codeid{lean formal_lean4/UWVD_Ledger_Checks.lean} ($4$ separate zero-axiom arithmetic ledger checks, not counted as theorems), writing \codeid{formal_lean4/uwvd_v2_lean4_report.json} with exit code \texttt{0}, zero warnings, zero \texttt{sorry}, and zero custom axioms. To inspect the $112$ inherited companion UPD theorems (external audit open), optionally execute:
+Invokes \codeid{lean formal_lean4/UWVD_Wave_Vortex_Formal_Proofs.lean} ($18$ universal ordered-field algebraic identities, \texttt{Std-3}) and \codeid{lean formal_lean4/UWVD_Ledger_Checks.lean} ($4$ separate zero-axiom arithmetic ledger checks, not counted as theorems), writing \codeid{formal_lean4/uwvd_v2_lean4_report.json} with exit code \texttt{0}, zero warnings, zero \texttt{sorry}, and zero custom axioms. To inspect the $\vTwoSevenLeanTotalThms$ inherited companion UPD theorems (external audit open), optionally execute:
 \begin{verbatim}
 lean Formal_Lean4_Verification/UPD_Monograph_Formal_Proofs.lean
 lean Formal_Lean4_Verification/UPD_Monograph_All_Calculations_Ledger.lean
@@ -1311,5 +1294,5 @@ Verifies standalone \texttt{ALL\_PASSED=True}, $18$ algebraic identities + $4$ l
 \end{workedderivation}
 
 \begin{keyresult}{Release Acceptance Criteria and Archival Integrity Guarantee}
-A build of UWVD~v2.1 passes release quality control if and only if all five acceptance gates succeed simultaneously: (1)~\codeid{verify_uwvd_v2_10exp_master.py} exits with status \texttt{0}, \texttt{standalone\_zero\_external\_paths = true}, and \texttt{ALL\_PASSED = true} across all $10$ DEC benchmarks and bundled astrophysical/cosmological audits; (2)~\codeid{formal_lean4/verify_uwvd_lean4.py} confirms all $18$ universal ordered-field algebraic identities and $4$ separate zero-axiom ledger checks compile in Lean~4.36.0 with exit code \texttt{0}, zero \texttt{sorry}, and zero custom axioms (while the $112$ inherited companion UPD theorems remain explicitly labeled audit-open); (3)~\codeid{tectonic} produces \codeid{UWVD_Wave_Vortex_Treatise_v2_EN.pdf} with zero undefined cross-references, zero undefined citations, and zero overfull boxes exceeding $15\,\mathrm{pt}$; (4)~strict English international compliance holds with zero Cyrillic characters, zero personal Windows paths, and zero external folder dependencies; and (5)~every Zenodo DOI resolves as a permanent Concept DOI under CC-BY-4.0, recorded in LF-only \codeid{MANIFEST_SHA256.txt}.
+A build of UWVD~v2.1 passes release quality control if and only if all five acceptance gates succeed simultaneously: (1)~\codeid{verify_uwvd_v2_10exp_master.py} exits with status \texttt{0}, \texttt{standalone\_zero\_external\_paths = true}, and \texttt{ALL\_PASSED = true} across all $10$ DEC benchmarks and bundled astrophysical/cosmological audits; (2)~\codeid{formal_lean4/verify_uwvd_lean4.py} confirms all $18$ universal ordered-field algebraic identities and $4$ separate zero-axiom ledger checks compile in Lean~4.36.0 with exit code \texttt{0}, zero \texttt{sorry}, and zero custom axioms (while the $\vTwoSevenLeanTotalThms$ inherited companion UPD theorems remain explicitly labeled audit-open); (3)~\codeid{tectonic} produces \codeid{UWVD_Wave_Vortex_Treatise_v2_EN.pdf} with zero undefined cross-references, zero undefined citations, and zero overfull boxes exceeding $15\,\mathrm{pt}$; (4)~strict English international compliance holds with zero Cyrillic characters, zero personal Windows paths, and zero external folder dependencies; and (5)~every Zenodo DOI resolves as a permanent Concept DOI under CC-BY-4.0, recorded in LF-only \codeid{MANIFEST_SHA256.txt}.
 \end{keyresult}

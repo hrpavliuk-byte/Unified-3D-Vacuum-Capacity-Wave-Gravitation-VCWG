@@ -6,8 +6,8 @@
     "scipy": "1.18.1",
     "matplotlib": "3.11.2"
   },
-  "timestamp_utc": "2026-12-15T03:37:00+00:00",
-  "runtime_s": 31.43,
+  "timestamp_utc": "2026-12-20T01:55:42+00:00",
+  "runtime_s": 41.73,
   "exp1_dec_hodge": {
     "nV": 128,
     "nE": 896,
@@ -280,46 +280,46 @@
       "baryon_fitted_params": 0,
       "baryon_scale_factor": 1.0,
       "baryon_mass_1e10_Msun": 5.4,
-      "slope_5_25_km_s_kpc": -1.104,
-      "max_dev_8_25_vs_linear_pct": 11.09,
-      "dev_at_5kpc_vs_linear_pct": -14.73,
-      "chi2_38bins_stat_plus_3pct_sys": 391.93,
+      "slope_5_25_km_s_kpc": -1.089,
+      "max_dev_8_25_vs_linear_pct": 10.69,
+      "dev_at_5kpc_vs_linear_pct": -14.49,
+      "chi2_38bins_stat_plus_3pct_sys": 365.65,
       "v_grid_km_s": [
-        199.8,
-        204.1,
-        201.8,
-        197.5,
-        193.2,
-        189.7,
-        186.8,
-        184.6,
-        182.8
+        200.4,
+        204.8,
+        202.6,
+        198.3,
+        194.1,
+        190.6,
+        187.7,
+        185.5,
+        183.7
       ]
     },
     "fitted_baryon_norm_1param": {
       "DM_fitted_params": 0,
       "baryon_fitted_params": 1,
-      "baryon_scale_factor": 1.4083,
-      "baryon_mass_1e10_Msun": 7.605,
-      "pull_vs_McMillan2017_6p43_sigma": 1.87,
-      "slope_5_25_km_s_kpc": -1.579,
-      "slope_8_25_km_s_kpc": -1.761,
-      "pull_5_25_sys_only_sigma": 0.264,
-      "pull_5_25_stat_plus_sys_sigma": 0.258,
-      "max_two_sided_dev_8_25_pct": 0.93,
-      "dev_at_5kpc_vs_linear_pct": -2.52,
-      "chi2_38bins_stat_plus_3pct_sys": 11.71,
+      "baryon_scale_factor": 1.3871,
+      "baryon_mass_1e10_Msun": 7.491,
+      "pull_vs_McMillan2017_6p43_sigma": 1.68,
+      "slope_5_25_km_s_kpc": -1.536,
+      "slope_8_25_km_s_kpc": -1.724,
+      "pull_5_25_sys_only_sigma": 0.357,
+      "pull_5_25_stat_plus_sys_sigma": 0.349,
+      "max_two_sided_dev_8_25_pct": 0.97,
+      "dev_at_5kpc_vs_linear_pct": -2.86,
+      "chi2_38bins_stat_plus_3pct_sys": 11.41,
       "dof_38bins": 37,
-      "rms_38bins_km_s": 7.42,
+      "rms_38bins_km_s": 7.4,
       "v_grid_km_s": [
-        228.4,
-        231.0,
-        227.4,
-        221.3,
-        215.7,
-        211.1,
+        227.6,
+        230.5,
+        227.0,
+        221.0,
+        215.5,
+        211.0,
         207.4,
-        204.5,
+        204.6,
         202.2
       ],
       "v_eilers_linear_km_s": [
@@ -336,22 +336,22 @@
     },
     "solar_system_envelope_vs_nuD_audit": {
       "Earth": {
-        "y": 56933573.3,
-        "envelope_delta_g_m_s2": 5.207896794871462e-11,
-        "envelope_delta_g_over_g": 8.782164329090847e-09,
-        "nuD_log10_excess": -3276.9
+        "y": 55574912.8,
+        "envelope_delta_g_m_s2": 5.3352162357890493e-11,
+        "envelope_delta_g_over_g": 8.996865252797193e-09,
+        "nuD_log10_excess": -3237.6
       },
       "Saturn": {
-        "y": 620014.3,
-        "envelope_delta_g_m_s2": 5.207894729679195e-11,
-        "envelope_delta_g_over_g": 8.064326582069015e-07,
-        "nuD_log10_excess": -342.0
+        "y": 605218.3,
+        "envelope_delta_g_m_s2": 5.335214011292483e-11,
+        "envelope_delta_g_over_g": 8.261478083859686e-07,
+        "nuD_log10_excess": -337.9
       },
       "Neptune": {
-        "y": 62965.3,
-        "envelope_delta_g_m_s2": 5.207876152607713e-11,
-        "envelope_delta_g_over_g": 7.940844544140901e-06,
-        "nuD_log10_excess": -109.0
+        "y": 61462.7,
+        "envelope_delta_g_m_s2": 5.3351945139617005e-11,
+        "envelope_delta_g_over_g": 8.134976525298043e-06,
+        "nuD_log10_excess": -107.7
       }
     },
     "PASS": true

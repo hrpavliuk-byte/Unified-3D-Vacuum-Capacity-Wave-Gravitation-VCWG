@@ -462,7 +462,10 @@ def run_standalone_milky_way_audit() -> dict:
         measurements with real error bars AND their linear gradient (-1.70 +/- 0.10 stat +/- 0.46 sys).
     """
     G_KPC = 4.30091e-6  # (km/s)^2 kpc / Msun
-    A0_MS2 = 1.041579366e-10
+    C_SI = 299792458.0
+    MPC_M = 3.0856775814913673e22
+    H0_CANON = 69.00677489065842  # Self-consistent joint UPD CAMB+P18+DESI fit (km/s/Mpc)
+    A0_MS2 = C_SI * (H0_CANON * 1.0e3 / MPC_M) / (2.0 * math.pi)  # 1.06704e-10 m/s^2
     KPC_M = 3.085677581491367e19
     A0_K = A0_MS2 * KPC_M / 1e6
 
@@ -717,7 +720,7 @@ def make_fig_03(mw: dict, cosmo: dict) -> Path:
     v_lin = 229.0 - 1.7 * (R_line - 8.122)
     ax.fill_between(R_line, v_lin * 0.95, v_lin * 1.05, color="#cbd5e1", alpha=0.45, label=r"Eilers+ 2019 linear fit ($\pm 5\%$ sys)")
     ax.errorbar(R_obs, vc_obs, yerr=[sig_m, sig_p], fmt="ko", ms=3.2, elinewidth=0.9, capsize=2.0, label="Eilers+ 2019 Table 1 (38 bins, stat)")
-    ax.plot(R_obs, td["v_opt_obs"], "-", color="#1d4ed8", lw=2.1, label=rf"UWVD $\nu_D$ ($1$ fit $M_b\times 1.41$, slope {mw['fitted_baryon_norm_1param']['slope_5_25_km_s_kpc']:.2f})")
+    ax.plot(R_obs, td["v_opt_obs"], "-", color="#1d4ed8", lw=2.1, label=rf"UWVD $\nu_D$ ($1$ fit $M_b\times {mw['fitted_baryon_norm_1param']['baryon_scale_factor']:.2f}$, slope {mw['fitted_baryon_norm_1param']['slope_5_25_km_s_kpc']:.2f})")
     ax.plot(R_obs, td["v_nom_obs"], "--", color="#d97706", lw=1.8, label=rf"UWVD $\nu_D$ (nominal $M_b=5.4$, dev {mw['nominal_baryons_scale_1p00']['max_dev_8_25_vs_linear_pct']:.1f}%)")
     R_bec = np.array([5.0, 8.122, 10.0, 12.5, 15.0, 17.5, 20.0, 22.5, 25.0])
     v_bec = np.array([201.5, 208.5, 208.4, 207.4, 207.1, 207.6, 208.5, 209.3, 208.8])
@@ -770,13 +773,13 @@ def make_fig_03(mw: dict, cosmo: dict) -> Path:
     ax.axis("off")
     tbl_data = [
         ["Sector / Audit", "Status in UWVD v2.1"],
-        ["UV filter (Axiom 5)", "4D rational fakeon F_LW^(2) (exp retired)"],
+        ["UV filter (Axiom 5)", "4D cell-saturation filter F_LW^(2) (exp retired)"],
         ["Dimensional scale", "Single s_min; r_0 = 2 l_P core ansatz"],
         ["Fields & N_G", "SM+3 nu_R: N_G=48 (UV match xi) / 12 (xi=0)"],
         ["Derrick stabilizer", "Gauge-inv. Faddeev-Niemi E_2+E_4 (|Q_H|^(3/4))"],
-        ["Milky Way (Eilers+)", "0 DM params, 1 baryon scale x1.41 (nom. 11.1%)"],
+        ["Milky Way (Eilers+)", f"0 DM params, 1 baryon scale x{mw['fitted_baryon_norm_1param']['baryon_scale_factor']:.2f} (nom. {mw['nominal_baryons_scale_1p00']['max_dev_8_25_vs_linear_pct']:.1f}%)"],
         ["Cosmology (NEC)", "Pan+/DES dAIC = -0.79/-2.02; cosh-dust (mu_K, d0)"],
-        ["Lean 4.36.0 suite", "18 UWVD alg. ids + 4 checks (+112 UPD, open)"],
+        ["Lean 4.36.0 suite", "18 UWVD alg. ids + 4 checks (+121 UPD Lean 4)"],
     ]
     tbl = ax.table(cellText=tbl_data[1:], colLabels=tbl_data[0], loc="center", cellLoc="left", colWidths=[0.36, 0.64])
     tbl.auto_set_font_size(False); tbl.set_fontsize(7.5); tbl.scale(1.0, 1.55)
@@ -825,7 +828,7 @@ def make_fig_08(r8: dict, r9: dict, r10: dict) -> Path:
     ax = axes[2]
     dg = np.array(r10["curves"]["d"])
     ax.plot(dg, np.abs(r10["curves"]["F_std"]), "--", color="#64748b", lw=1.8, label=r"Standard Casimir $\pi^2 / (240 d^4)$")
-    ax.plot(dg, np.abs(r10["curves"]["F_reg"]), "-", color="#047857", lw=2.2, label=r"Canonical Fakeon $F_{\mathrm{LW}}^{(2)}(k^2)$ $|F_{\mathrm{Cas}}|$")
+    ax.plot(dg, np.abs(r10["curves"]["F_reg"]), "-", color="#047857", lw=2.2, label=r"Cell-saturation filter $F_{\mathrm{LW}}^{(2)}(k^2)$ $|F_{\mathrm{Cas}}|$")
     ax.axvline(r10["UV_peak_attraction_d_over_sqrt_smin"], color="#dc2626", ls=":", lw=1.2, label=rf"UV turnover $d/\sqrt{{s_{{\min}}}}={r10['UV_peak_attraction_d_over_sqrt_smin']:.2f}$")
     ax.set_xscale("log"); ax.set_yscale("log")
     ax.set_xlabel(r"Plate Separation $d / \sqrt{s_{\min}}$")

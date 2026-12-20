@@ -1,8 +1,3 @@
-% ==============================================================================
-% CHAPTER 3 (ENGLISH TREATISE EDITION --- UWVD v2.1)
-% Closed Topological Vortices, Chiral Beltrami Hopfions,
-% and the Global Bypass of Derrick's Theorem
-% ==============================================================================
 \chapter[Closed Topological Vortices, Chiral Beltrami Hopfions, and Derrick Bypass]{Closed Topological Vortices, Chiral Beltrami Hopfions, and the Global Bypass of Derrick's Theorem}
 \label{ch03:closed_vortices_hopfions_derrick}
 
@@ -39,7 +34,6 @@ attains a unique, globally stable, strictly convex non-perturbative minimum at $
 
 This chapter develops the complete mathematical, computational, and formal-proof architecture of closed topological vortices and chiral Beltrami Hopfions on Voronoi--Delaunay complexes. Section~\ref{ch03:sec_dual_cycles} establishes the discrete exterior calculus of dual Voronoi $1$-cycles on the periodic three-dimensional BCC complex, proves the exact topological prohibition of open flux tubes and monopoles, and constructs the explicit $\uwvdVortEdges$-dual-edge vortex ring of Experiment~3A. Section~\ref{ch03:sec_ampere_t3} solves the exact discrete Amp\`ere--Biot--Savart equation in Coulomb gauge on the compact three-torus $T^3$, proving analytically how Gauss--Stokes harmonic return-flux cancellation extracts exact integer linking ($\Lk = \uwvdVortLk$) and exact $\mathbb{Z}_3 = \uwvdZThreeDeg^\circ$ center-vortex Wilson holonomy (arithmetically cross-checked in zero-axiom Lean~4.36.0 Ledger Check~1). Section~\ref{ch03:sec_beltrami_hopfions} constructs the piecewise-constant Whitney--N\'ed\'elec $1$-form and $2$-form interpolation operators on BCC tetrahedra and diagonalizes the exact discrete helicity tensor $\mathcal{H}_{ab}$ in Experiment~3B, uncovering $6$ left-handed and $6$ right-handed chiral Beltrami Hopfion eigenmode pairs at $\pm \uwvdBeltramiVal$ versus continuum $\pm \uwvdBeltramiExact$. Section~\ref{ch03:sec_gauss_linking} derives the three-dimensional Gauss linking integral, Moffatt's writhe--twist--linking decomposition, and torus-knot invariants $T(p,q)$, illustrated numerically in Experiment~6A across $\Lk \in \{0, +1, -1, +2\}$. Section~\ref{ch03:sec_derrick_bypass} explains why local $(\mathbf{A}\cdot\mathbf{B})^2$ densities are rejected on gauge-invariance grounds, proves the Vakulenko--Kapitansky $|Q_H|^{3/4}$ Sobolev bound and the global non-perturbative bypass of Derrick's theorem for the strictly gauge-invariant Faddeev--Niemi functional $E_{\mathrm{FN}}(R; Q_H) = \alpha R + \beta_4 |Q_H|^{3/2}/R$ via exact $1:1$ virial equipartition and sum-of-squares factorization (verified over arbitrary ordered fields in Lean~4.36.0 algebraic Identities~9--12), and audits the collective-coordinate numerical consistency illustration of Experiment~6B across $|Q_H| = 1, 2, 3$. Section~\ref{ch03:sec_breathing_shocks} examines the 1D collective-coordinate radial breathing oscillator (explicitly framed as a collective-coordinate consistency illustration of $E_{\mathrm{FN}}(R)$, not a full 3D PDE derivation), proves the exact harmonic frequency relation $\omega_{\mathrm{FN}} = \sqrt{2\alpha/(M_{\mathrm{eff}} R_*)}$ and unconditional outward rebound under compression (Lean~4.36.0 algebraic Identities~13--14), and analyzes the symplectic Velocity--Verlet integration of Experiment~8 for both small perturbations ($\omega_{\mathrm{FN}} = \sqrt{2} = \uwvdBreathOmegaExact$, measured $\uwvdBreathOmega$, error $\uwvdBreathErrPct\%$) and severe $-35\%$ radial compression shocks ($R_{\min} = \uwvdShockRmin$, outer rebound $R_{\max} = \uwvdShockRmax$, nonlinear $\omega = \uwvdShockOmega$, symplectic energy drift $\uwvdShockDrift$). Finally, Section~\ref{ch03:sec_wep_vortices} proves the exact equality of inertial, passive gravitational, and active gravitational mass for closed topological vortex solitons---integrating the numerical consistency illustrations of wave-packet refraction (Experiment~4) and the discrete $1/r$ BCC DEC Green's function on $\uwvdNewtNv$ vertices (Experiment~7, cross-checked in zero-axiom Ledger Check~3)---before Section~\ref{ch03:sec_synthesis} summarizes all established results and transitions to non-Abelian $SU(3)_c$ center vortices in Chapter~\ref{ch04:su3_center_vortices_600cell}.
 
-% ==============================================================================
 \section{Cohomological Closure of Dual Voronoi 1-Cycles and the Prohibition of Open Flux}
 \label{ch03:sec_dual_cycles}
 
@@ -236,7 +230,6 @@ On the $L = 4$ BCC complex, the shortest azimuthally monotonic cycle has length 
 
 Notice that the $\uwvdVortEdges$-edge ring constructed above is \emph{not} a trivial pure-gauge coboundary $n = d_1 \chi$ of a globally smooth $1$-form on the complement of zero flux: rather, its vorticity $2$-form $2\pi n$ is localized strictly on the $\uwvdVortEdges$ primal triangles pierced by $\gamma^*$, while remaining strictly zero on all remaining $1536 - 12 = 1524$ triangles of the complex. Every primal closed loop threading the interior of the ring therefore detects a non-trivial topological circulation, as we now solve and prove in closed form.
 
-% ==============================================================================
 \section{Exact Discrete Amp\`ere--Biot--Savart Solver on \texorpdfstring{$T^3$}{T\textasciicircum 3} and Gauss--Stokes Harmonic Return Flux}
 \label{ch03:sec_ampere_t3}
 
@@ -376,7 +369,6 @@ $\mathbb{Z}_3$ Center Holonomy Jump & $\arg[W(C_{\mathrm{link}})W(C_{\mathrm{un}
   \label{ch03:fig_voronoi_wave_vortex}
 \end{figure}
 
-% ==============================================================================
 \section{Whitney--N\'ed\'elec 1-Form Interpolation and Chiral Beltrami Hopfion Eigenmodes (Experiment 3B)}
 \label{ch03:sec_beltrami_hopfions}
 
@@ -506,7 +498,6 @@ $7$--$12$ & Right-handed ($R$) & $+\uwvdBeltramiVal$ & $+\uwvdBeltramiExact$ & $
 
 The existence of exact discrete Beltrami eigenmodes on $(K_L, K_L^*)$ proves two foundational properties of the wave-vortex ontology: (i) chiral wave helicity is \emph{not} a fragile continuum artifact that gets destroyed by lattice discretization, and (ii) right-handed and left-handed helical wave packets arise symmetrically as parity-conjugate soliton--antisoliton pairs carrying opposite topological helicity $\pm \mathcal{H}$, directly providing the wave-theoretic prototype of particle--antiparticle helicity conjugation.
 
-% ==============================================================================
 \section{Three-Dimensional Gauss Linking Integrals, Torus Knots \texorpdfstring{$T(p,q)$}{T(p,q)}, and Topological Helicity Decomposition (Experiment 6A)}
 \label{ch03:sec_gauss_linking}
 
@@ -624,7 +615,6 @@ Trefoil fiber pair (analytical) & $T(2,3)$ & --- & $p q = 6$ & Self-linked singl
 \end{tabularx}
 \end{table}
 
-% ==============================================================================
 \section{Global Non-Perturbative Bypass of Derrick's Theorem and Quantized Soliton Rest Mass}
 \label{ch03:sec_derrick_bypass}
 
@@ -890,7 +880,6 @@ Look at the crucial physical corollary visible in the rightmost column of Table~
   \label{ch03:fig_hopf_derrick_newton}
 \end{figure}
 
-% ==============================================================================
 \section{Collective-Coordinate Breathing Modes and Survival of Severe \texorpdfstring{$-35\%$}{-35\%} Compression Shocks (Experiment 8)}
 \label{ch03:sec_breathing_shocks}
 
@@ -1038,7 +1027,6 @@ $-35\%$ shock energy drift $\max|\Delta E|/E_0$ & $\uwvdShockDrift$ & $0$ (sympl
   \label{ch03:fig_hopfion_breathing}
 \end{figure}
 
-% ==============================================================================
 \section{Inertial Mass, Gravitational Mass, and the Equivalence Principle for Closed Vortex Solitons (Experiments 4 and 7)}
 \label{ch03:sec_wep_vortices}
 
@@ -1150,7 +1138,6 @@ Exp~7: BCC $1/r^2$ Green's fn & $L=48$; $(\uwvdNewtNv, 1.55\mathrm{M}, 1.33\math
 \end{tabular}}
 \end{table}
 
-% ==============================================================================
 \section{Chapter 3 Synthesis and Transition to Non-Abelian \texorpdfstring{$SU(3)_c$}{SU(3)\_c} Center Vortices}
 \label{ch03:sec_synthesis}
 

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you cite this monograph or its standalone wave-vortex verification suite, please cite the permanent Zenodo Concept DOI below."
 title: "Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v2.1)"
-version: "4.0.0"
-date-released: "2026-12-15"
+version: "4.1.0"
+date-released: "2026-12-20"
 doi: "10.5281/zenodo.24966404"
 authors:
   - family-names: "Pavliuk"
@@ -31,5 +31,6 @@ keywords:
   - "Voronoi-Delaunay complexes"
   - "4D D4 lattice isotropy"
   - "Faddeev-Niemi Hopfions"
-  - "Double-quartic rational fakeon emergent gravity"
+  - "4D cell-occupancy saturation filter emergent gravity"
+  - "Two-field analytic rational tidal screen"
   - "Lean 4 formal verification"
