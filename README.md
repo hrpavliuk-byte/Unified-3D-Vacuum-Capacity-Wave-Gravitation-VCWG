@@ -7,9 +7,8 @@
 **Related Permanent Concept DOIs:**
 - Consolidated UPD Living Monograph: [10.5281/zenodo.24747001](https://doi.org/10.5281/zenodo.24747001)
 - Single-Action Emergent Gravity: [10.5281/zenodo.24799502](https://doi.org/10.5281/zenodo.24799502)
-- 4D $SU(3)$ Voronoi–Delaunay Dual-IV Bootstrap: [10.5281/zenodo.25141157](https://doi.org/10.5281/zenodo.25141157)
-- 4D Foliated Voronoi–Delaunay Spectrum: [10.5281/zenodo.24500936](https://doi.org/10.5281/zenodo.24500936)
-- Constructive 4D $SU(3)$ Loop-Space Mass Gap: [10.5281/zenodo.24315867](https://doi.org/10.5281/zenodo.24315867)
+- Universal Emergent Gravitation: [10.5281/zenodo.24348874](https://doi.org/10.5281/zenodo.24348874)
+- Experimentum Crucis 1 (Meissner-Trap & QGEM Protocol): [10.5281/zenodo.24339964](https://doi.org/10.5281/zenodo.24339964)
 
 ## Scope & Theoretical Foundations
 
