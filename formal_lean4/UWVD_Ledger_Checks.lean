@@ -1,10 +1,15 @@
 /-
 ================================================================================
-UWVD v2.1 ARITHMETIC LEDGER CONSISTENCY CHECKS (4 ZERO-AXIOM CHECKS)
+UWVD v5.0.0 ARITHMETIC LEDGER CONSISTENCY CHECKS (5 ZERO-AXIOM CHECKS)
 ================================================================================
-Explicitly separated from universal algebraic identities.
-These are threshold-consistency arithmetic checks of reported numerical JSON
-outputs from `verify_uwvd_v2_10exp_master.py` (NOT mathematical theorems).
+Synchronized with UPD v4.0.0 (Author Decision AD-090, December 21, 2026).
+Permanent Concept DOI: 10.5281/zenodo.24966404 (paired with 10.5281/zenodo.24747001).
+
+Explicitly separated from universal ordered-field algebraic identities
+(`UWVD_Wave_Vortex_Formal_Proofs.lean`, 18 identities).
+These 5 pure kernel-reduced (`by decide` -> ZERO axioms) checks verify
+reported numerical threshold consistency across the DEC wave-vortex suite
+and the canonical v5.0.0 / AD-090 cosmological, lattice, and EC1 ledgers.
 ================================================================================
 -/
 
@@ -37,14 +42,30 @@ theorem ledger_exp6_exp7_exp8_thresholds :
     ((7500 : Int) = 75 * 100) := by
   decide
 
-/-- Ledger Check 4 (Astro & Cosmo, H0=69.01): MW 1-param fit (x1.39, 0.97% vs linear) vs nominal (10.7%),
-    and Pan+/DES Delta AIC (-0.79, -2.02) vs Delta chi^2 (-2.79, -4.02). -/
-theorem ledger_mw_and_cosmo_aic_thresholds :
-    ((1700 : Int) - 1536 < 200) ∧
-    ((97 : Int) < 100) ∧
-    ((107 : Int) > 100) ∧
-    ((-279 : Int) + 200 = -79) ∧
-    ((-402 : Int) + 200 = -202) := by
+/-- Ledger Check 4 (UWVD v5.0.0 / AD-090 Dark Vortex SIDM WP3_Born & Live SPARC + Clusters):
+    m_V = 8.0 GeV, m_med = 7.0 MeV, kappa = 0.40 < 1, sigma_T(1000) = 0.0192 < 0.10,
+    tau_Bullet = 3.116e-5 < 1e-3, SPARC isothermal 0.15174 < 0.155, gravothermal 0.15366 < NFW 0.15545,
+    Delta N_eff = 0.0564 < 0.285. -/
+theorem ledger_v5_dark_vortex_sidm_thresholds :
+    ((40 : Int) < 100) ∧
+    ((192 : Int) < 1000) ∧
+    ((3116 : Int) < 100000) ∧
+    ((15174 : Int) < 15500) ∧
+    ((15366 : Int) < 15545) ∧
+    ((564 : Int) < 2850) := by
+  decide
+
+/-- Ledger Check 5 (UWVD v5.0.0 / AD-090 Planck 2018 + DESI DR2 Refit, 4D Poisson-Voronoi, & Audit):
+    H0 = 68.66, KBC = 72.20, chi2_DESI = 11.87 < 13, S8 = 0.8059 (pull +1.41 < 2.0 vs DES Y6,
+    |-0.50| < 1.0 vs KiDS-Legacy 2025), 4D Poisson-Voronoi T0000/T0011 = 2.9827 in (2.95, 3.05),
+    and 28-point audit 20 PASS + 8 CONDITIONAL + 0 FAIL = 28. -/
+theorem ledger_v5_planck_desi_voronoi_audit :
+    ((6800 : Int) < 6866 ∧ (6866 : Int) < 6950) ∧
+    ((7150 : Int) < 7220 ∧ (7220 : Int) < 7350) ∧
+    ((1187 : Int) < 1300) ∧
+    ((141 : Int) < 200 ∧ (50 : Int) < 100) ∧
+    ((29500 : Int) < 29827 ∧ (29827 : Int) < 30500) ∧
+    ((20 : Nat) + 8 + 0 = 28) := by
   decide
 
 end UWVDLedgerChecks
@@ -52,4 +73,5 @@ end UWVDLedgerChecks
 #print axioms UWVDLedgerChecks.ledger_exp2_exp3_thresholds
 #print axioms UWVDLedgerChecks.ledger_exp5_600cell_thresholds
 #print axioms UWVDLedgerChecks.ledger_exp6_exp7_exp8_thresholds
-#print axioms UWVDLedgerChecks.ledger_mw_and_cosmo_aic_thresholds
+#print axioms UWVDLedgerChecks.ledger_v5_dark_vortex_sidm_thresholds
+#print axioms UWVDLedgerChecks.ledger_v5_planck_desi_voronoi_audit

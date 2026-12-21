@@ -1,3 +1,6 @@
+% ==============================================================================
+% UWVD v5.0.0 MONOGRAPH PREAMBLE — ENGLISH EDITION (CAMBRIDGE / PRINCETON STYLE)
+% ==============================================================================
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
@@ -20,6 +23,7 @@
 
 \graphicspath{{../figures/}{figures/}}
 
+% --- Restrained Academic Palette (Classic Navy, Muted Gold, Charcoal Slate) ---
 \definecolor{updNavy}{HTML}{122C4F}
 \definecolor{updGold}{HTML}{9E7018}
 \definecolor{updSlate}{HTML}{4A596A}
@@ -32,11 +36,12 @@
   linkcolor=updNavy,
   citecolor=updTeal,
   urlcolor=updNavy,
-  pdftitle={Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v2.1)},
+  pdftitle={Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v5.0.0)},
   pdfauthor={H. Pavliuk (Hryhorii Pavliuk)},
   pdfsubject={Fundamental Physics, Discrete Exterior Calculus, Emergent Gravity, Closed Vortices, Cosmology}
 }
 
+% --- Classic Book Typography & Equation Sizing ---
 \setlength{\parskip}{0.38em}
 \setlength{\parindent}{1.4em}
 \renewcommand{\baselinestretch}{1.15}
@@ -47,11 +52,13 @@
 \AtBeginEnvironment{multline}{\small}
 \AtBeginEnvironment{gather}{\small}
 
+% Keep headings together with following text
 \let\updOrigSection\section
 \renewcommand{\section}{\Needspace{10\baselineskip}\updOrigSection}
 \let\updOrigSubsection\subsection
 \renewcommand{\subsection}{\Needspace{6\baselineskip}\updOrigSubsection}
 
+% --- Part, Chapter & Section Styling ---
 \titleformat{\part}[display]
   {\centering\normalfont\bfseries\color{updNavy}}
   {\Large\scshape\color{updGold}\partname~\thepart\\[0.6em]{\color{updGold}\rule{0.35\textwidth}{1.2pt}}}
@@ -80,6 +87,7 @@
   {\raggedright\normalfont\normalsize\bfseries\color{updNavy}}
   {\thesubsubsection}{0.5em}{}
 
+% --- Running Headers & Footers ---
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\scshape\color{updSlate}\nouppercase{\leftmark}}
@@ -92,6 +100,7 @@
   \renewcommand{\headrulewidth}{0pt}
 }
 
+% --- Academic Left-Rule Boxes ---
 \newtcolorbox{keyresult}[1]{
   breakable, enhanced,
   colback=updBoxBg, colframe=updNavy,
@@ -125,6 +134,7 @@
   attach title to upper={\par\vspace{3pt}}
 }
 
+% --- Theorem Environments ---
 \newtheorem{axiom}{Axiom}[chapter]
 \newtheorem{theorem}{Theorem}[chapter]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -137,6 +147,7 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
+% --- Common Wave-Vortex Math Shorthands ---
 \newcommand{\dd}{\mathrm{d}}
 \newcommand{\ee}{\mathrm{e}}
 \newcommand{\ii}{\mathrm{i}}

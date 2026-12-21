@@ -1,10 +1,19 @@
+% ==============================================================================
+% CHAPTER 2 --- UNIFIED WAVE-VORTEX DYNAMICS ON VORONOI-DELAUNAY COMPLEXES (UWVD v5.0.0)
+% 4D Covariant Rational Fakeon G_LW^(2) (BPS Elimination), Exact 3D BCC (4.88x)
+% & 4D D4 (24-Cell) Zero-O(k^4) Euclidean SO(4) Isotropy, BSW Refraction &
+% L=48 BCC Green's Function Benchmarks, Casimir UV Saturation via F_LW^(2),
+% Emergent Einstein Field Equations (SM + 3 nu_R), Gauge-Dominated UV Corridor,
+% and Raychaudhuri Focusing.
+% ==============================================================================
 \chapter[Covariant 4D Wave--Vortex Gravity, \texorpdfstring{$D_4$}{D\_4} Isotropy, and Emergent Einstein Dynamics]{Covariant Four-Dimensional Fakeon Completion, Exact \texorpdfstring{$D_4$}{D\_4} Voronoi--Delaunay Isotropy, Emergent Newtonian Attraction, Casimir Saturation, and Einstein Field Equations}
 \label{ch02:covariant_4d_isotropy_gravity}
 
+% ==============================================================================
 \section{Overcoming the Four Obstructions of Wave-Theoretic Gravity}
 \label{ch02:sec_opening}
 
-Chapter~\ref{ch01:ontology_dec_bsw} established the pure wave--vortex kinematics of \emph{Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes} (UWVD~v2.1): propagating discrete $p$-form wave cochains on circumcentric simplicial complexes, closed topological dual vortices ($d_2 n \equiv 0$), the conformal optical metric $n(x) = C(x)^{-2}$ ($\gamma_{\mathrm{PPN}} = \beta_{\mathrm{PPN}} = 1$), timeless Baierlein--Sharp--Wheeler (BSW) relational lapse minimization, and single-frame wave-clock / Quantum Galileo Equivalence Principle universality. Yet kinematics alone cannot constitute a complete theory of gravitation. Historically, every prior attempt to build gravity from a microscopic optical medium or a discrete space(time) lattice collapsed under four severe dynamical obstructions:
+Chapter~\ref{ch01:ontology_dec_bsw} established the pure wave--vortex kinematics of \emph{Unified Wave--Vortex Dynamics on Voronoi--Delaunay Complexes} (UWVD~v5.0.0, synchronized with UPD~v4.0.0): propagating discrete $p$-form wave cochains on circumcentric simplicial complexes, closed topological dual vortices ($d_2 n \equiv 0$), the conformal optical metric $n(x) = C(x)^{-2}$ ($\gamma_{\mathrm{PPN}} = \beta_{\mathrm{PPN}} = 1$), timeless Baierlein--Sharp--Wheeler (BSW) relational lapse minimization, and single-frame wave-clock / Quantum Galileo Equivalence Principle universality. Yet kinematics alone cannot constitute a complete theory of gravitation. Historically, every prior attempt to build gravity from a microscopic optical medium or a discrete space(time) lattice collapsed under four severe dynamical obstructions:
 
 \begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
   \item \textbf{The 3D BPS superluminal scalar pathology:} Whenever an ultraviolet wave cutoff or vacuum-capacity gradient is formulated solely on three-dimensional spatial slices---breaking four-dimensional spacetime covariance as in non-projectable Ho\v{r}ava--Lifshitz or heuristic 3D refractive-ether sketches---the foliation kinetic deformation $\lambda \neq 1$ and acceleration coupling $\alpha \neq 0$ excite an extra propagating scalar mode (the Blas--Pujol\`as--Sibiryakov, or BPS, mode) that either propagates superluminally, becomes strongly coupled in the infrared, or detunes tensor gravitational-wave speed away from $c_0$, violating the GW170817/GRB~170817A bound $|c_T/c_0 - 1| \lesssim 10^{-15}$~\cite{Abbott2017,Boran2018}.
@@ -15,6 +24,7 @@ Chapter~\ref{ch01:ontology_dec_bsw} established the pure wave--vortex kinematics
 
 This chapter resolves all four obstructions deductively, pairing closed analytical theorems (machine-checked in Lean~4.36.0 Identities~5--8 and~15, alongside arithmetic Ledger Checks~1--3) with five zero-mock numerical benchmarks (Experiments~2, 4, 7, 9, and~10 of \codeid{verify_uwvd_v2_10exp_master.py}). Section~\ref{ch02:sec_covariant_bps_fakeon} formulates the sole canonical covariant four-dimensional ultraviolet regulator---the double-quartic rational fakeon propagator $G_{\mathrm{LW}}^{(2)}(k)$ (auditing the retired entire exponential filter $\mathcal{E}(\Box)$ strictly as a historical counterexample)---proving algebraic elimination of the 3D BPS superluminal scalar ($\lambda \equiv 1, \alpha \equiv 0, c_T \equiv c_0$), the Lehmann--OS2 Hankel audit, the exact regular Newtonian core potential $V_{\mathrm{LW}}^{(2)}(r)$, all-loop $L \ge 2$ super-renormalizability, radiative pole-splitting stability, and optical-theorem unitarity. Section~\ref{ch02:sec_isotropy_bcc_d4} proves exact 3D BCC continuum dispersion stiffness and $4.88\times$ anisotropy suppression (Experiment~2, Lean Identity~5), followed by the centerpiece \textbf{exact zero-$\mathcal{O}(k^4)$ Euclidean $SO(4)$ isotropy theorem on the 4D $D_4$ (24-cell) Voronoi--Delaunay complex} (Experiment~9, Lean Identities~6--7: $\uwvdFourDFactor\times$ suppression at $|\mathbf{k}| = 1.5$ and $\uwvdFourDFactorLowK\times$ at $|\mathbf{k}| = 0.4$; passage to Lorentzian isotropy requires Wick rotation). Section~\ref{ch02:sec_refraction_newton} presents two numerical consistency benchmarks under explicit postulates: Live Experiment~4 (symplectic BSW wave-packet refraction and Shapiro lag around a prescribed capacity well $C_v$) and Live Experiment~7 (exact Bloch--Fourier inversion of the circumcentric BCC Poisson Green's function on $\uwvdNewtNv$ vertices, confirming $1/r$ consistency to slope $\uwvdNewtSlope$ and $\uwvdNewtAnisoPct\%$ isotropy; Ledger Check~3). Section~\ref{ch02:sec_casimir_uv} proves exact Euler--Maclaurin infrared Casimir recovery ($-1/720, -1/240$; Lean Identity~8) and finite ultraviolet saturation via the canonical rational fakeon filter $F_{\mathrm{LW}}^{(2)}(k^2)$ (Experiment~10), classifying sub-floor proper-time schemes across the derived benchmark core-radius ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$ ($\kappa_0 = 2$). Section~\ref{ch02:sec_emergent_einstein} derives the induced Einstein field equations at $G_{\mathrm{bare}}^{-1} \equiv 0$ via Schwinger--Seeley--DeWitt standing-wave variation for the official $\mathrm{SM} + 3\nu_R$ field content and its UV-matched $A_1^{\mathrm{tot}} = +1$ ($N_G = 48$) vs.\ uncompensated $\xi_H = 0$ ($A_1 = +4, N_G = 12$) branches (Lean Identity~15), Feynman--Deser spin-2 uniqueness, TEGR contortion equivalence, and the ghost-free gauge-dominated ultraviolet de~Sitter core and pre-inflationary $SO(10) \to \mathrm{SM}$ corridor. Finally, Section~\ref{ch02:sec_raychaudhuri_focusing} derives covariant Raychaudhuri wave focusing and Screening Law~I ($\mathcal{I}_{\mathrm{cov}}$), before Section~\ref{ch02:sec_synthesis} synthesizes Part~I and transitions to closed topological vortices in Part~II.
 
+% ==============================================================================
 \section{Covariant 4D Double-Quartic Rational Fakeon Completion \texorpdfstring{$G_{\mathrm{LW}}^{(2)}(k)$}{G\_LW\textasciicircum(2)(k)} and Elimination of the 3D BPS Scalar}
 \label{ch02:sec_covariant_bps_fakeon}
 
@@ -272,6 +282,7 @@ $G_{\mathrm{LW}} = [k^2(1+s_{\min}^2 k^4)]^{-1}$ & None & Yes & $1.25\times 10^{
 \end{tabular}}
 \end{table}
 
+% ==============================================================================
 \section{Exact 3D BCC Wave Isotropy (\texorpdfstring{$4.88\times$}{4.88x}) and the 4D \texorpdfstring{$D_4$}{D\_4} Zero-\texorpdfstring{$\mathcal{O}(k^4)$}{O(k\textasciicircum 4)} Isotropy Theorem}
 \label{ch02:sec_isotropy_bcc_d4}
 
@@ -522,6 +533,11 @@ On the four-dimensional $D_4$ root lattice with nearest-neighbor spacing $a$, tw
 \paragraph{Dual Ultraviolet-Floor Presentation.}
 Throughout this treatise, \emph{both} ultraviolet coherence floors are presented in parallel without declaring either exclusive: (i)~the postulated vacuum-depletion floor $r_0 = 2\ell_P$ ($\mu_{\mathrm{floor}} = M_{\mathrm{Pl}}/2 = \YmFloorRZeroMuGeV\,\mathrm{GeV}$) used across the macroscopic hierarchy and Chapter~\ref{ch09:regular_black_holes}, and (ii)~the derived $D_4$ two-shell Symanzik induced-gravity lattice spacing $a_{D_4} \in [\BrADFourUniLp, \BrADFourPosLp]\,\ell_P$ of Eq.~\eqref{ch02:eq_d4_spacings}, sitting within a factor of $\BrADFourPosToRDyn\times$ of the parameter-free dynamical conformal-scalar $S^4$ black-hole core radius $a_{\mathrm{dS}}^{\mathrm{dyn}} = \BrSmRDynLp\,\ell_P$ (Proposition~\ref{ch09:prop_s4_spectral_core}). Chapter~\ref{ch04:su3_center_vortices_600cell} (Table~\ref{ch04:tab_dual_uv_floors}) presents the pure-$SU(3)_c$ renormalization-group budget in parallel for both floors and confirms that the scalar glueball mass gap $\Delta_{0^{++}}$ is completely independent of the ultraviolet floor.
 
+\begin{remark}[Exact 4D Poisson--Voronoi Statistical Isotropy and Lorentzian Sprinkling Boundary]
+\label{ch02:rem_v5_poisson_voronoi_isotropy}
+Beyond crystalline 4D $D_4$ ($O(k^4)\equiv 0$ Euclidean isotropy), random four-dimensional Poisson--Voronoi complexes satisfy exact ensemble $SO(4)$ statistical isotropy, eliminating all radiatively generated dimension-4 hypercubic Lorentz-invariance-violating (LIV) counterterms identically. Direct Monte Carlo sampling of $N = 200{,}000$ isotropic 4D Voronoi edge orientations yields quartic moments $T_{0000} = 0.124589$ (exact $1/8 = 0.125$) and $T_{0011} = 0.041771$ (exact $1/24 = 0.041667$), giving the exact isotropy ratio $T_{0000}/T_{0011} = 2.9827$ (exact $3$) and vanishing anisotropy $\eta_{\mathrm{Vor}} = -0.000725$, compared to $\eta_{\mathbb{Z}^4} = 0.25$ on a hypercubic $\mathbb{Z}^4$ grid. Averaged over the $N_{\mathrm{cells}} = 6.605\times 10^{79}$ four-dimensional Planck cells inside a proton Compton four-volume, finite-volume Poisson statistical fluctuations are bounded by $\delta c_{\mathrm{fluct}} = 1.23\times 10^{-40}$, lying $10.9$ orders of magnitude below the Hughes--Drever experimental limit ($10^{-29}$); one-loop dimension-4 LIV induced by the covariant cell-saturation filter $F_{\mathrm{UV}}(\Box)$ vanishes identically ($0$), while dimension-6 ultraviolet shifts at ultra-high cosmic-ray energies ($10^{20}\,\mathrm{eV}$) remain $1.398\times 10^{-18}$. In strict epistemic transparency, however, constructing a non-perturbative Lorentzian $SO(3,1)$ causal sprinkling measure without an infinite lightcone-neighborhood cutoff~\cite{BombelliHensonSorkin2009} remains an active mathematical frontier, so the continuum Lorentzian extension is explicitly recorded as \emph{conditional}.
+\end{remark}
+
 \begin{figure}[!htbp]
   \centering
   \includegraphics[width=0.98\textwidth]{fig_uwvd_08_hopfion_breathing_4d_casimir.png}
@@ -529,6 +545,7 @@ Throughout this treatise, \emph{both} ultraviolet coherence floors are presented
   \label{ch02:fig_4d_casimir_panel}
 \end{figure}
 
+% ==============================================================================
 \section{Consistency Benchmarks: Symplectic BSW Wave-Packet Refraction and Discrete BCC \texorpdfstring{$1/r^2$}{1/r\textasciicircum 2} Poisson Green's Function}
 \label{ch02:sec_refraction_newton}
 
@@ -667,6 +684,7 @@ Exp~7 ($L=48$ BCC) & Max $1/r$ deviation / 3-axis aniso. & $< 1.0\%$ / $< 0.5\%$
   \label{ch02:fig_newton_bcc}
 \end{figure}
 
+% ==============================================================================
 \section{Discrete Casimir Wave-Channel UV Saturation via \texorpdfstring{$F_{\mathrm{LW}}^{(2)}(k^2)$}{F\_LW\textasciicircum(2)(k\textasciicircum 2)} and Sub-Floor Scheme Classification}
 \label{ch02:sec_casimir_uv}
 
@@ -804,6 +822,7 @@ $10.00$ & $-1.371\times 10^{-5}$ & $-1.371\times 10^{-5}$ & $-1.345\times 10^{-5
 
 \FloatBarrier
 
+% ==============================================================================
 \section{Emergent Einstein Field Equations from Standing-Wave Spectrum Variation and Gauge-Dominated UV Stability}
 \label{ch02:sec_emergent_einstein}
 
@@ -1006,8 +1025,25 @@ $SO(10)$ minimal $10_{\mathbb{C}}$ ($\xi = 0$) & $A_1 = -112.0$ & $H_{\min} = 1.
 
 \FloatBarrier
 
-\section{Covariant Raychaudhuri Wave Focusing and Infrared Screening Law~I}
+% ==============================================================================
+\section{Covariant Raychaudhuri Wave Focusing, Canonical UWVD v5.0 Master Action, and Infrared Unification}
 \label{ch02:sec_raychaudhuri_focusing}
+
+\begin{remark}[UWVD v5.0.0 / UPD v4.0.0 Canonical Master Action and Exact Ashoke Sen One-Loop Entropy]
+\label{ch02:rem_v5_canonical_action}
+In the canonical \textbf{UWVD v5.0.0 / UPD v4.0.0} unification (December~2026), all earlier v2.x infrared modified-gravity scalar extensions---specifically the khronon foliation field $\Theta_{\mathrm{Kh}}$, local/non-local tidal screen $\mathcal{S}_{\mathrm{rat}}(\omega_a^4)$, scalar $\cosh$-dust $\Theta_{\mathrm{dust}}$, and Raychaudhuri Screening Law~I below---are formally retired to historical archive status. The complete continuum gravitational and matter action takes the strictly covariant, ghost-free form
+\begin{equation}
+\begin{aligned}
+  S_{\mathrm{UPD}}^{\mathrm{v4}}
+  \;=\;& \frac{c_0^3}{16\pi G_{\mathrm{ind}}}\int \dd^4 x\,\sqrt{-g}\!
+         \left[R - 2\Lambda + C_{\mu\nu\rho\sigma} F_{\mathrm{UV}}(\Box) C^{\mu\nu\rho\sigma}
+         - \frac{1}{3} R F_{\mathrm{UV}}(\Box) R\right] \\
+       & + S_{\mathrm{SM}}[g_{\mu\nu},\psi] + S_{\mathrm{dark}}[g_{\mu\nu}, V, A'_d],
+\end{aligned}
+  \label{ch02:eq_v5_master_action}
+\end{equation}
+where $F_{\mathrm{UV}}(\Box) \equiv F_{\mathrm{LW}}^{(2)}(\Box) = (1 + s_{\min}^2 \Box^2)^{-2}$ is the 4D cell-occupancy / saturation filter (quantized via the Anselmi average-continuation contour; Euclidean OS2 held by the discrete Voronoi floor), $S_{\mathrm{SM}}$ couples minimally to the single emergent optical metric $C(x)$ ($g_{\mathrm{lens}} \equiv g_{\mathrm{dyn}}$, $c_{\mathrm{GW}} \equiv c_\gamma$, $N_g = 3 \Rightarrow A_1 = +1 > 0$), and $S_{\mathrm{dark}}[g_{\mu\nu}, V, A'_d]$ denotes the hidden-sector, strictly $\mathcal{G}_{\mathrm{SM}}$-singlet ($\epsilon \equiv 0$) Born Yukawa Asymmetric SIDM dark topological vortex sector developed in Chapters~6--7 (working hypothesis; calibrated benchmark \codeid{WP3_Born}: $m_V = 8.0\,\mathrm{GeV}, m_{\mathrm{med}} = 7.0\,\mathrm{MeV}, \alpha_d = 3.5\times 10^{-4}$). Retiring all massless infrared khronon and dust scalars immediately restores exact vacuum Lorentz invariance ($\alpha_1 = \alpha_2 = 0$, $Q_2 = 0$) and ensures that the massive $8.0\,\mathrm{GeV}$ dark vortices decouple exponentially at astrophysical black-hole horizons ($m_V r_s \sim 10^{20} \Rightarrow \ee^{-m_V r_s} \to 0$), yielding the \textbf{exact pure-GR Ashoke Sen one-loop logarithmic black-hole entropy coefficient}~\cite{Sen2012}: $c_{\log} = +106/45$ (mixed ensemble) and $+77/90$ ($J=0$ singlet), while transparently recording that the leading Bekenstein--Hawking area law $A/(4\ell_P^2)$ remains calibrated via $N_G = 48$ ($r_0 = 2\ell_P$; Chapter~9). The covariant Raychaudhuri focusing equation~\eqref{ch02:eq_raychaudhuri}--\eqref{ch02:eq_raychaudhuri_source} remains universally valid in UWVD~v5.0.0; the Screening Law~I paragraphs immediately following it are preserved strictly as historical v2.x documentation.
+\end{remark}
 
 The emergent unimodular Einstein equations~\eqref{ch01:eq_unimodular_eom} govern how local energy density bends spacetime curvature, but in a pure wave--vortex ontology the direct geometric observable of gravity is the \textbf{focusing or defocusing of congruences of wave-front normals}---precisely what the optical deflection of Experiment~4 exhibited on a 3D BCC mesh. Let $\Theta(x)$ be the global relational wave phase on the curved manifold $\mathcal{M}$, defining the hypersurface-orthogonal unit timelike wave-front four-velocity $u_\mu \equiv \partial_\mu\Theta / \sqrt{-g^{\alpha\beta}\partial_\alpha\Theta\partial_\beta\Theta}$ ($u_\mu u^\mu = -1$, zero vorticity $\omega_{\mu\nu} \equiv 0$) with expansion scalar $\theta \equiv \nabla_\mu u^\mu$, shear tensor $\sigma_{\mu\nu} \equiv h_{(\mu}{}^\alpha h_{\nu)}{}^\beta \nabla_\alpha u_\beta - \frac{1}{3}\theta h_{\mu\nu}$ ($h_{\mu\nu} \equiv g_{\mu\nu} + u_\mu u_\nu$), and four-acceleration $a_\mu \equiv u^\nu\nabla_\nu u_\mu$.
 
@@ -1082,6 +1118,7 @@ Linear 3D PM / Galaxies & $\sim 10^{-224}$ & Transitions to RAR & Law~I: $4\pi E
 
 \FloatBarrier
 
+% ==============================================================================
 \section{Chapter 2 Synthesis, Lean 4.36.0 Algebraic Identities \& Ledger Checks, and Bridge to Part II}
 \label{ch02:sec_synthesis}
 
@@ -1120,8 +1157,8 @@ LC~3 & \codeid{ledger_exp6_exp7_exp8_thresholds} & Sec.~\ref{ch02:subsec_exp7_ne
 \end{itemize}
 \end{keyresult}
 
-\begin{scopecomment}{Open Frontiers Recorded at the Close of Part I}
-Maintaining strict scientific transparency, three open theoretical boundaries remain recorded at the end of Part~I: (i)~a fully non-perturbative all-orders continuum proof of curved-space fakeon unitarity beyond perturbative loop orders (physically superseded above $\mu_{\mathrm{floor}}$ by the OS2-positive discrete Voronoi floor parametrized by the derived benchmark ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, $\kappa_0 = 2$); (ii)~microscopic derivation of the ultraviolet matching condition maintaining canonical $A_1^{\mathrm{tot}}(M_{\mathrm{UV}}) = +1$ ($N_G = 48$) for official $\mathrm{SM}+3\nu_R$ ($\xi_H(M_{\mathrm{UV}}) = 1/8$ or gauged $U(1)_{B-L}$ $\xi_{\Phi_R}^* = 1/12$, plus $\Delta A_1^{\mathrm{heavy}}(M_{\mathrm{UV}}) = 0$ above $SO(10)$ thresholds) directly from the discrete Voronoi action; and (iii)~observational resolution of the $H_0^{\mathrm{loc}}$ fork between JWST TRGB/JAGB ($69.85$, matched zero-parameter by Covariant Law~I at $\VTwoThreeLawOneKbcHZero$) and SH0ES Cepheids ($73.04$).
+\begin{scopecomment}{Open Frontiers Recorded at the Close of Part I (UWVD v5.0.0)}
+Maintaining strict scientific transparency, three open theoretical boundaries remain recorded at the end of Part~I: (i)~a fully non-perturbative all-orders continuum proof of curved-space Anselmi-contour unitarity beyond perturbative loop orders (physically superseded above $\mu_{\mathrm{floor}}$ by the OS2-positive discrete Voronoi floor parametrized by the derived benchmark ansatz $r_0 = 2\ell_P = 2\sqrt{N_G s_{\min}}$, $\kappa_0 = 2$); (ii)~constructing a non-perturbative Lorentzian $SO(3,1)$ causal sprinkling measure extending the exact Euclidean 4D Poisson--Voronoi statistical isotropy ($T_{0000}/T_{0011} = 2.9827$, $\delta c_{\mathrm{fluct}} = 1.23\times 10^{-40} \ll 10^{-29}$) without a lightcone-neighborhood cutoff~\cite{BombelliHensonSorkin2009}; and (iii)~microscopic derivation of the ultraviolet matching condition maintaining canonical $A_1^{\mathrm{tot}}(M_{\mathrm{UV}}) = +1$ ($N_G = 48$, which calibrates $A/(4\ell_P^2)$ alongside the exact $+106/45$ Ashoke Sen logarithmic coefficient~\cite{Sen2012}) for official $\mathrm{SM}+3\nu_R$ directly from the discrete Voronoi action.
 \end{scopecomment}
 
 Part~I has shown how smooth emergent spacetime geometry, relativistic optical refraction, and Einstein's field equations crystallize from propagating $p$-form waves on circumcentric 3D BCC and 4D $D_4$ Voronoi--Delaunay complexes. Yet one foundational mystery still awaits microscopic construction: \emph{what are the localized massive bodies that source vacuum capacity depletion $C(x)$ in the first place, why do they never collapse into singularities under Derrick's theorem, and how do closed topological vortices generate color confinement, the $SU(3)_c$ glueball mass gap, and hadronic mass?} We turn to that exact wave--vortex theory of matter in Part~II, beginning in Chapter~3 with closed dual vortex rings ($d_2 n \equiv 0$), chiral Beltrami Hopfions, global non-perturbative bypass of Derrick's theorem, and $-35\%$ collapse-shock survival.

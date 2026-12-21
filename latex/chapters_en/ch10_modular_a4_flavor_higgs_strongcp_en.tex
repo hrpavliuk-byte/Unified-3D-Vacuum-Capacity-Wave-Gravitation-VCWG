@@ -5,6 +5,7 @@ A deductive wave--vortex architecture anchored to propagating discrete $p$-form 
 
 In UWVD, the matter and flavor sectors are not added as arbitrary external polynomials on a flat continuum background. By discrete Poincar\'e--Hodge duality on $(K, K^*)$ (connecting autonomously to our companion loop-space monograph~\cite{PavliukMonograph,PavliukSAEG}), gauge connections live as discrete $1$-cochains along primal Delaunay edges while quantized matter excitations localize as chiral zero modes bound to strictly closed dual Voronoi vortex cycles ($d_2 n \equiv 0$, $\Lk = \uwvdVortLk$, $\mathbb{Z}_3 = \uwvdZThreeDeg^\circ$, stabilized globally against 3D Derrick collapse by the strictly gauge-invariant Faddeev--Niemi curvature functional $E_{\mathrm{FN}}[\mathbf{n}] = E_2 + E_4$ obeying Vakulenko--Kapitansky scaling $E_* \propto |Q_H|^{3/4}$; Chapter~3, Experiments~3, 6, and~8). Remarkably, the elementary 3-simplex dual to a vertex of a circumcentric Voronoi tessellation is a regular tetrahedron whose discrete rotational symmetry group is the alternating group $A_4 \simeq \Gamma_3 \equiv PSL(2,\mathbb{Z})/\Gamma(3)$---the exact finite modular symmetry group whose $\mathbb{Z}_3^{ST}$-symmetric vortex winding sectors unify all three generations of quarks and leptons at a single Casimir-stabilized modulus $\tau_q$. Throughout this chapter, we maintain strict epistemic transparency between Lean~4.36.0 algebraic identities, deterministic numerical closures, naturalness parameterizations, experimental tensions (notably $\delta_{\mathrm{CP}}$ in the single-modulus $\tau_q$ branch), and open ultraviolet frontiers such as the two-loop finite electroweak hierarchy residual.
 
+% ==============================================================================
 \section{Topological Anomaly Uniqueness, \texorpdfstring{$B-L$}{B-L} Flat Direction, and Three-Generation Selection}
 \label{ch10:sec_anomaly_charge_generations}
 
@@ -104,6 +105,7 @@ simultaneously unlocking the minimal Kobayashi--Maskawa CP-violating phase ($n_{
 
 Crucially, as audited quantitatively in Chapter~2 (Lean~4.36.0 Identity~15, \codeid{uwvd_induced_gravity_supertrace_and_uv_matching}) and Section~\ref{ch10:sec_so10_nogo}, because the double-quartic induced-gravity loop integral is ultraviolet-dominated near $M_{\mathrm{UV}}$, heavy sub-cutoff fields ($\nu_R$ at $M_R$, Pati--Salam or $SO(10)$ multiplets at $M_{\mathrm{GUT}}$) do not decouple by mass alone. Specifically, adjoining the three Type-I seesaw right-handed neutrinos ($\mathrm{SM}+3\nu_R$, $N_W = 48$) shifts the uncompensated minimal-coupling supertrace from $A_1^{(15)} = +1$ ($N_G = 48$) to $A_1^{(16)} = 4 + 48 - 48 = +4 \implies N_G = 48/A_1 = 12$ at $\xi_H = 0$. Preserving the canonical channel budget $N_G = 48$ ($A_1 = +1$) in the presence of $3\nu_R$ therefore requires an explicit UV matching condition: non-minimal Higgs curvature coupling $\xi_H(M_{\mathrm{UV}}) = \RevXiHReqFrac = \RevXiHReqDec$ in pure $\mathrm{SM}+3\nu_R$ ($4(1 - 6/8) + 48 - 48 = +1$); with an additional complex seesaw singlet $\Phi_R$ ($N_{s,\Phi} = 2$), the matching line $24\xi_H + 12\xi_\Phi = 5$ (equal coupling $\xi_H = \xi_\Phi = \RevXiEqCpxFrac$); with a real singlet ($N_{s,\Phi} = 1$), $24\xi_H + 6\xi_\Phi = 4$ (equal coupling $\RevXiEqRealFrac$); or gauged $U(1)_{B-L}$ ($\mathrm{SM}+3\nu_R+Z'_{B-L}+\Phi_R$, $N_v = 13$, $N_{s,\Phi_R} = 2$) with $\xi_{\Phi_R} = 1/12$ at minimal $\xi_H = 0$ ($4 + 2(1 - 6/12) + 48 - 52 = +1$). Preserving $A_1(3, \xi_H) > 0$ at low energy requires $\xi_H < 1/24$ for $15$ Weyl states (or $\xi_H < 1/6$ for $16$ Weyl states), while retaining $A_1^{\mathrm{tot}}(M_{\mathrm{UV}}) = +1$ above unified thresholds imposes the sharp structural trade-off proved in Section~\ref{ch10:subsec_so10_nogo_proof}.
 
+% ==============================================================================
 \section{Electroweak Vortex-Holonomy Higgs Condensate, Two-Loop Running, and the \texorpdfstring{$\xi$}{xi}-Shielding Ceiling}
 \label{ch10:sec_electroweak_higgs_xi}
 
@@ -264,6 +266,7 @@ Koide vs.\ Quarks & $Q_{\mathrm{pole}} = \pTwentyThreeQLepPole$ ($m_e\;\pTwentyT
   \label{ch10:fig_higgs_flavor}
 \end{figure}
 
+% ==============================================================================
 \section{Modular \texorpdfstring{$A_4$}{A\_4} Dual-Voronoi Vortex Flavor Unification, Algebraic Koide Law, and the Unified Modulus \texorpdfstring{$\tau_q$}{tau\_q}}
 \label{ch10:sec_modular_a4_flavor}
 
@@ -489,6 +492,7 @@ Finally, unbroken tetrahedral $A_4$ tri-bimaximal (TBM) mixing~\cite{HarrisonPer
   \label{ch10:fig_neutrinos}
 \end{figure}
 
+% ==============================================================================
 \section{Strong CP Problem: Center-Vortex Parity, Exact \texorpdfstring{$A_4$}{A\_4} Quark-Determinant Syzygy (\texorpdfstring{$\bar{\theta} \equiv 0$}{theta-bar = 0}), and Nelson--Barr Safeguard}
 \label{ch10:sec_strong_cp_syzygy}
 
@@ -596,6 +600,7 @@ carrying an $\mathcal{O}(1)$ CKM phase. Direct $4\times 4$ singular-value decomp
   \label{ch10:fig_strong_cp}
 \end{figure}
 
+% ==============================================================================
 \section{Primordial Baryogenesis and Muon \texorpdfstring{$(g-2)$}{(g-2)} Hadronic Wave-Loop Decoupling}
 \label{ch10:sec_baryogenesis_muon_g2}
 
@@ -711,6 +716,7 @@ Superseded WP20 Dispersive HVP & $116591810 \times 10^{-11}$ & $43 \times 10^{-1
   \label{ch10:fig_muon_g2}
 \end{figure}
 
+% ==============================================================================
 \section{Complete 11-Chain \texorpdfstring{$SO(10)$}{SO(10)} Scalar-Compensation No-Go Proof and Gauge Killing-Weight Unification}
 \label{ch10:sec_so10_nogo}
 
@@ -906,6 +912,7 @@ $\tau_p(p \to e^+\pi^0)$ [yr] & $D$-broken $SO(10) \to \mathrm{PS}$ & $10^{\VTwo
 \end{tabularx}
 \end{table}
 
+% ==============================================================================
 \section{Chapter Synthesis and Lean~4.36.0 Algebraic Verification Ledger}
 \label{ch10:sec_synthesis}
 

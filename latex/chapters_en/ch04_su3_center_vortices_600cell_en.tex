@@ -1,3 +1,8 @@
+% ==============================================================================
+% CHAPTER 4 (ENGLISH TREATISE EDITION --- UWVD v2.1)
+% SU(3)_c Dual Center Vortices, Non-Perturbative Mass Gap,
+% and Curved 600-Cell S^3 Spectral Induced Gravity
+% ==============================================================================
 \chapter[\texorpdfstring{$SU(3)_c$}{SU(3)\_c} Dual Center Vortices, Mass Gap, and Curved 600-Cell \texorpdfstring{$S^3$}{S\textasciicircum 3} Induced Gravity]{$SU(3)_c$ Dual Center Vortices, Non-Perturbative Mass Gap, and Curved 600-Cell $S^3$ Spectral Induced Gravity}
 \label{ch04:su3_center_vortices_600cell}
 
@@ -45,6 +50,7 @@ In particular, the fundamental quark triplet $\mathbf{3} = (1,0)$ carries $(d, C
 
 This chapter unifies the complete non-perturbative $SU(3)_c$ wave-vortex confinement architecture and curved $600$-cell $S^3$ spectral emergent gravity into a single rigorous, transparent exposition, separating rigorously proved finite-cutoff and zero-sampling theorems from phenomenological models, finite-volume audits, and explicitly open analytical boundaries. Section~\ref{ch04:sec_os_axioms_measure} verifies the Osterwalder--Schrader axioms OS0--OS4 without Ostrogradsky ghosts, audits the canonical 4D double-quartic rational fakeon continuum regulator $F_{\mathrm{LW}}^{(2)}$ ($G_{\mathrm{LW}}^{(2)}$) against the retired OS2 counterexample $\mathcal{E}_2$, constructs the local Menotti--Onofri heat-kernel and foliated 4D Voronoi--Delaunay measures, proves mid-link reflection positivity (OS2), the discrete non-Abelian Bianchi identity, 3D Hamiltonian Gauss-law commutativity, and the conditional spectral-gap theorem, and quantifies two orders of magnitude of $SO(4)$/$SO(3)$ rotational isotropy restoration. Section~\ref{ch04:sec_z3_vortices} derives $\mathbb{Z}_3$ center-vortex area-law confinement ($\sigma = \frac{3}{2}\rho_v$), asymptotic adjoint screening ($\sigma_{\mathbf{8}}^{\mathrm{vortex}} \equiv 0$), dual $z^* = 4$ vortex percolation, and the algebraic $1/R_v^6$ local-invisibility and $SU(3)$ deltoid harmonic obstruction theorems audited across three continuum spacings. Section~\ref{ch04:sec_dual_iv_bootstrap} develops the strictly deterministic, $0\%$-Monte-Carlo, $30$-digit \codeid{mpmath.iv} Dual-IV Conic SDP bootstrap on bounded-geometry Delone ensembles $\mathcal{E}_{\mathrm{BCC}}(\epsilon)$ and the curved 4D regular $600$-cell $S^3\times S^1_\tau$~\cite{PavliukVoronoiBootstrap2026,PavliukYM4D} (Permanent Concept DOI \href{https://doi.org/10.5281/zenodo.25141157}{\texttt{10.5281/zenodo.25141157}}), proving $25\%$ simplicial Hessian sharpening, $+99.7\%$ Bakry--\'Emery LSI doubling, zero-sampling infinite-volume spectral gaps through $\beta = 0.5868$, and spatial Creutz area-law bounds. Section~\ref{ch04:sec_rg_anchor_crossover} derives the three-loop quark-decoupling anchor from PDG~2024 $\alpha_s^{(5)}(M_Z)$, the ultraviolet anti-screening $a_2$ shift, the finite dyadic step budget from the benchmark phenomenological floor ansatz $r_0 = 2\ell_P$ ($\kappa_0 = 2$ under the single fundamental scale $s_{\min}$), the electric--magnetic vortex energy sign flip at $\beta_* = \sqrt{8/3}$, and the full Koteck\'y--Preiss / Ba\l{}aban / $4^4$--$6^4$ heat-bath Monte Carlo crossover dissection. Section~\ref{ch04:sec_gross_ooguri_glueball} proves the Gross--Ooguri OS2 violation of classical minimal surfaces, quantizes the relativistic closed Nambu--Goto wave ring with finite-core L\"uscher regularization, establishes the two-sided glueball mass bracket $\YmLoopDeltaLuescher < \YmLoopDeltaLattice < \YmLoopDeltaNgTwo < \YmLoopDeltaNgOct\,\mathrm{GeV}$, and solves the two-gluon Casimir Salpeter equation and two-loop RG bridge. Sections~\ref{ch04:sec_600cell_spectral_gravity} and~\ref{ch04:sec_sign_flip_gind} then execute the exhaustive analytical and numerical derivation of \textbf{Experiment~5: Direct Curved 600-Cell $S^3$ Spectral Emergent Gravity}---presenting all $8$ non-zero $0$-form shells ($119$ modes) and the first $12$ transverse $1$-form shells from \codeid{results_uwvd_v2_master.json}, the $t$-dependent $1$-form vs.\ $0$-form heat-trace shift at $t = 0.15$ ($\uwvdSixScreenPct\%$) alongside the $+10.6\%$ discrete lowest $1$-form eigenvalue offset ($4.4223$ vs.\ continuum $4.0$), the continuum supertrace sign flip and explicit UV-matched $N_G = 48$ reconciliation ($A_1 = -32 \to +1$ in minimal SM, $+4 \implies N_G = 12$ in uncompensated $\mathrm{SM}+3\nu_R$, and $A_1^{\mathrm{tot}} = +1 \implies N_G = 48$ via $\xi_H = 1/8$ or $\xi_{\Phi_R} = 1/12$), the purely discrete curved-DEC sign flip ($-5.289 \to +0.038 \to +0.521$), and volume-preserving metric-anisotropy stability (Lean~4.36.0 algebraic Identity~15 and zero-axiom Ledger Check~2).
 
+% ==============================================================================
 \section{Osterwalder--Schrader Axioms OS0--OS4, Ghost-Free Regulators, and Foliated 4D Voronoi--Delaunay Reflection Positivity}
 \label{ch04:sec_os_axioms_measure}
 
@@ -253,6 +259,7 @@ $1.0$ & $\PtwCubeOne$ & $\PtwVorOne$ & $\PtwGainOne\times$ & $\PtoCubeOne$ & $\P
   \label{ch04:fig_p20_voronoi_4d}
 \end{figure}
 
+% ==============================================================================
 \section{\texorpdfstring{$\mathbb{Z}_3$}{Z\_3} Center-Vortex Worldsheets, \texorpdfstring{$120^\circ$}{120 deg} Linking, \texorpdfstring{$1/R_v^6$}{1/R\_v\textasciicircum 6} Invisibility, and Deltoid Obstruction}
 \label{ch04:sec_z3_vortices}
 
@@ -351,6 +358,7 @@ $24^4, \beta=6.20$ ($0.068\,\mathrm{fm}$) & $(24, 8)$ [$0.544\,\mathrm{fm}$] & $
   \label{ch04:fig_p21_voronoi_3d}
 \end{figure}
 
+% ==============================================================================
 \section{Zero-Monte-Carlo 4D Voronoi--Delaunay Dual-IV Conic SDP Bootstrap (\texttt{10.5281/zenodo.25141157})}
 \label{ch04:sec_dual_iv_bootstrap}
 
@@ -447,6 +455,7 @@ Zero-VEV $2^{++}$ / Macro-rhombus & Not cert.\ / 39 (FP64) & $2^{++}$ to $0.60$;
   \label{ch04:fig_vd_infinite_gap}
 \end{figure}
 
+% ==============================================================================
 \section{Three-Loop Quark-Decoupling Anchor, Anti-Screening \texorpdfstring{$a_2$}{a\_2} Shift, Finite Dyadic Blocking, and Crossover Dissection}
 \label{ch04:sec_rg_anchor_crossover}
 
@@ -584,6 +593,7 @@ Derived $a_{D_4} = \YmFloorDFourUniLp\,\ell_P$ ($\alpha = \tfrac{3}{4}$) & $\YmF
 Because four-dimensional Abelian $U(1)$ gauge theory transitions into a massless Coulomb phase ($\Delta = 0$) above $\beta_c \approx 1.01$ despite sharing the identical benchmark phenomenological floor ansatz $a_{\min} = r_0 = 2\ell_P$ ($\kappa_0 = 2$ under the single scale $s_{\min}$), finiteness of the dyadic blocking count ($\YmFiniteKKp$ steps) does not by itself prove $\Delta > 0$ analytically in infinite volume. Physically and numerically, $4\mathrm{D}$ $SU(3)_c$ displays a smooth crossover across $\beta \in [\FtBetaKpCond, \YmQuarkBetaRZero]$ with finite specific heat, zero latent heat, and positive heat-kernel transfer weight everywhere ($\min c_{\mathrm{fund}} = \PtwoBridgeCFundMin > 0$), while closing the uniform-in-$a$ analytical crossover lemma $\mathcal{L}_{\mathrm{cross}}$ strictly without Monte Carlo or Migdal--Kadanoff approximations remains an explicitly open mathematical frontier.
 \end{scopecomment}
 
+% ==============================================================================
 \section{Gross--Ooguri OS2 Violation, Nambu--Goto Wave-Ring Quantization, Two-Sided Glueball Bracket, and Salpeter Spectroscopy}
 \label{ch04:sec_gross_ooguri_glueball}
 
@@ -737,6 +747,7 @@ Two-loop RG bridge $\mu_{\mathrm{conf}}/\Lambda_{\overline{\mathrm{MS}}}$ & $\Pt
   \label{ch04:fig_p02_ym_r4}
 \end{figure}
 
+% ==============================================================================
 \section{Experiment 5: Direct Curved 600-Cell \texorpdfstring{$S^3$}{S\textasciicircum 3} Spectral Emergent Gravity and Complete Eigenvalue Shell Anatomy}
 \label{ch04:sec_600cell_spectral_gravity}
 
@@ -939,6 +950,7 @@ We emphasize explicitly (per scope discipline) that $\uwvdSixScreenPct\%$ is a \
   \label{ch04:fig_600cell_spectrum}
 \end{figure}
 
+% ==============================================================================
 \section{The Spectral Induced-Gravity Sign Flip (\texorpdfstring{$G_{\mathrm{bare}} \equiv 0 \implies G_{\mathrm{ind}} > 0$}{G\_bare = 0 => G\_ind > 0}): Supertrace, UV Matching for \texorpdfstring{$N_G = 48$}{N\_G = 48}, and Metric Stability}
 \label{ch04:sec_sign_flip_gind}
 
@@ -1053,6 +1065,7 @@ Pause to appreciate both the physical sign flip and the transparent UV-matching 
 
 \FloatBarrier
 
+% ==============================================================================
 \section{Chapter 4 Synthesis, Verified Boundaries, and Transition to Hadronic Y-Junctions}
 \label{ch04:sec_synthesis}
 

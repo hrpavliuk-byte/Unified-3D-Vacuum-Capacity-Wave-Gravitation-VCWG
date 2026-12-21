@@ -13,6 +13,7 @@ Replacing a central singularity by a regular de~Sitter core---a geometric progra
 
 This chapter constructs and audits the complete strong-field wave-saturation hierarchy of UWVD, translating every companion path-contour result~\cite{PavliukMonograph,PavliukSAEG} into autonomous standing-wave and Voronoi--Delaunay DEC physics while maintaining strict programmatic synchronization across all numerical ledgers and Lean~4.36.0 algebraic checks. Section~\ref{ch09:sec_saturation_bochner} establishes the bridge from DEC vacuum wave-capacity saturation and 600-cell 1-form Bochner repulsion to static regular wave-core invariants, the Hayward benchmark, and the anisotropic wave-fluid energy-condition theorem. Section~\ref{ch09:sec_s4_spectral_soliton} computes the exact one-loop Euclidean $S^4$ standing-wave spectral action without free parameters, derives the spontaneous conformal-Higgs de~Sitter core, and constructs the globally smooth $C^\infty$ radially inhomogeneous Coleman--$S^4$ spectral soliton core ($\mathcal{P}_{\mathrm{DL}} \equiv 0$, $[\partial_n R] \equiv 0$). Section~\ref{ch09:sec_pade_collapse_dss} bridges the spectral action to the globally convex $[2/1]$ Pad\'e $f(R)$ effective theory, maps the 2D initial-data dynamical collapse basins, proves the exact Misner--Sharp $f(R)$ mass-flux law, and executes the Deruelle--Sasaki--Sendouda / Senovilla double-layer cancellation audit. Section~\ref{ch09:sec_closure_iiise_kerr} constructs the $C^\infty$ Closure~III-SE degenerate triple-root inner horizon ($\kappa_- \equiv 0$, Lean~4.36.0 Identity~18 \codeid{uwvd_regular_bh_closure_iii_se_zero_kappa}), audits nonlinear Barrab\`es--Israel--Ori cross-flow saturation, and extends the construction to entire pole-free regular rotating Kerr wave cores. Section~\ref{ch09:sec_qnm_echoes} develops linearized Regge--Wheeler and Zerilli perturbation theory, proves vacuum Darboux isospectrality, establishes the NEC no-go exclusion of naive horizonless exponential-throat optical metrics, verifies exact Wronskian scattering unitarity $|R_{\mathrm{BH}}|^2 + |T_{\mathrm{BH}}|^2 = 1$ via direct \texttt{DOP853} integration, derives superradiantly stable Boltzmann core reflectivity, and forecasts falsifiable gravitational-wave echo templates for the Einstein Telescope~\cite{Maggiore2020} and LISA~\cite{LISA2017}. Finally, Section~\ref{ch09:sec_page_curve} derives regular black-hole wave thermodynamics, greybody Hawking evaporation, micro-black-hole thermal quenching, and the unitary two-boundary standing-wave Page curve.
 
+% ==============================================================================
 \section{Strong-Field Wave-Capacity Saturation, 1-Form Bochner Repulsion, and the Hayward Benchmark}
 \label{ch09:sec_saturation_bochner}
 
@@ -255,6 +256,7 @@ Suppose instead that the inner horizon is an \emph{odd-order triple root} (Closu
 For every physical radiative multipole ($p \ge 7$), $3 - p \le -4 < 0$, so $T_{VV} \to 0$ smoothly as $v \to \infty$: setting $\kappa_- \equiv 0$ extinguishes exponential Poisson--Israel blueshift identically~\cite{CarballoRubio2022}.
 \end{workedderivation}
 
+% ==============================================================================
 \section{Exact Non-Perturbative \texorpdfstring{$S^4$}{S\textasciicircum 4} Standing-Wave Spectral Core and Inhomogeneous Coleman Soliton}
 \label{ch09:sec_s4_spectral_soliton}
 
@@ -355,6 +357,7 @@ Auditing Eq.~\eqref{ch09:eq_coleman_ode} deterministically via high-precision \t
   \item \textbf{Horizon-cavity stabilization under Misner--Sharp backreaction:} Confining the scalar curvature profile inside a finite Dirichlet cavity stabilizes the breathing mode ($\omega_0^2 > 0$) whenever the cavity radius satisfies $R_{\mathrm{cav}} < R_{\mathrm{crit}} = \vTwoEightBThreeRCrit\,M_{\mathrm{UV}}^{-1}$. Turning on self-consistent Misner--Sharp metric backreaction $f(r) = 1 - 2 m(r)/r$ with the exact de~Sitter scale $r_{\mathrm{dS}}^{\mathrm{hor}} = \vTwoEightBThreeRdSHor\,M_{\mathrm{UV}}^{-1}$ forms an inner Killing horizon at $r_- = \vTwoEightBThreeRMinusLow\text{--}\vTwoEightBThreeRMinusHigh\,M_{\mathrm{UV}}^{-1} \ll R_{\mathrm{crit}}$ for central amplitudes $u_0 \in [0.95, 0.99]$. The spacelike core cavity therefore sits nearly fivefold inside the Sturm--Liouville stabilization ceiling, while the transition exterior to $r_-$ resides inside the dynamical trapped black-hole interior rather than static $\mathbb{R}^3$.
 \end{enumerate}
 
+% ==============================================================================
 \section{Pad\'e~\texorpdfstring{$[2/1]$}{[2/1]} Global Convexity, Dynamical Collapse Basins, and DSS--Senovilla Junction Cancellation}
 \label{ch09:sec_pade_collapse_dss}
 
@@ -490,6 +493,7 @@ Sel.\ $\dot{R}_0{=}0$ rad.\ ($w{=}\frac{1}{3}, \rho_0{=}80$) & $\vTwoSevenDssZer
   \label{ch09:fig_fR_dss_junction}
 \end{figure}
 
+% ==============================================================================
 \section{Closure~III-SE Degenerate Triple-Root Inner Horizon (\texorpdfstring{$\kappa_- \equiv 0$}{kappa\_- = 0}) and Regular Rotating Kerr Wave Cores}
 \label{ch09:sec_closure_iiise_kerr}
 
@@ -741,6 +745,7 @@ Solving the linear triple-root system~\eqref{ch09:eq_kerr_triple_conds} for $(A,
   \label{ch09:fig_kerr_bh}
 \end{figure}
 
+% ==============================================================================
 \section{Linear Wave Perturbations, Regge--Wheeler/Zerilli Integration, Unitarity, and Quasinormal Echoes}
 \label{ch09:sec_qnm_echoes}
 
@@ -1010,6 +1015,7 @@ M87* (proper) & $(6.5\times 10^9,\,0,\,0.00428)$ & $\QnmMEightSevenDtPropYr\,\ma
   \label{ch09:fig_qnm_echoes}
 \end{figure}
 
+% ==============================================================================
 \section{Wave Thermodynamics, Greybody Evaporation, and the Unitary Two-Boundary Page Curve}
 \label{ch09:sec_page_curve}
 
@@ -1037,9 +1043,9 @@ Because the effective saturated wave density $\rho(r; M)$ depends implicitly on 
 \end{equation}
 For macroscopic astrophysical black holes ($M \gg M_{\mathrm{crit}}$), the integral correction is negligible: a non-spinning $10\,M_\odot$ black hole carries $r_g = \BhTenRgKm\,\mathrm{km}$, $T_H = \BhTenTH\,\mathrm{K}$, $S_{\mathrm{BH}}/k_B = \BhTenSBH$, and evaporation lifetime $t_{\mathrm{evap}} = \BhTenTevapYr\,\mathrm{yr}$, obeying the exact classical first law $\dd M = T_H\,\dd S_{\mathrm{BH}}$ with negative heat capacity $C_V = \partial M/\partial T_H < 0$. As Hawking emission shrinks $M$ toward the Planckian extremal ceiling $M_{\mathrm{crit}}$, however, $T_H(M)$ reaches a finite maximum at $M = M_{T_{\max}}$ ($\mu_{T_{\max}} = \BhMuTMax$ in Hayward), where $C_V$ flips sign discontinuously from negative to a thermodynamically stable positive-$C_V$ remnant branch ($M_{\mathrm{crit}} \le M < M_{T_{\max}}$) cooling smoothly to $T_H \to 0$.
 
-\begin{remark}[Conditional One-Loop Infrared Black-Hole Entropy Estimate (Ashoke Sen Test)]
+\begin{remark}[Exact One-Loop Infrared Black-Hole Entropy in UWVD v5.0.0 (Ashoke Sen Test)]
 \label{ch09:rem_sen_clog_conditional}
-For universal one-loop logarithmic corrections $\Delta S_{\mathrm{BH}} = c_{\log}\ln(A_+/\ell_P^2)$ on Euclidean Schwarzschild ($\chi = 2$), the heavy complex poles of the ultraviolet 4D cell-saturation filter $F_{\mathrm{LW}}^{(2)}$ decouple exponentially ($\mathcal{O}(\ee^{-M_{\mathrm{UV}}r_+}) \equiv 0$), while the emergent spin-$2$ graviton sector yields $+106/45$ (mixed ensemble) and $+77/90$ ($J=0$ singlet). Each massless relativistic infrared scalar contributes $+1/90$. After the two-field infrared split $(\Theta_{\mathrm{Kh}}, \Theta_{\mathrm{dust}})$ (Chapter~6--7), both scalars propagate, giving the leading $+2$-scalar estimate $c_{\log} = \AdEightyNineSenMixTwo$ ($+2.3778$, mixed) and $\AdEightyNineSenSingTwo$ ($+0.8778$, $J=0$ singlet), with the $+1$-scalar values $\AdEightyNineSenMixOne$ ($+2.3667$) and $\AdEightyNineSenSingOne$ ($+0.8667$) retained as the alternative if $\Theta_{\mathrm{Kh}}$ stays purely elliptic at the horizon. This estimate is strictly \emph{conditional}: non-relativistic sound speeds ($c_{s,\mathrm{dust}} \ll c_0$, $c_{S,\mathrm{Kh}} \neq c_0$) break standard relativistic acoustic heat-kernel periodicity $\beta_E = 4\pi r_+/c_0$ at the horizon, and the leading area coefficient $A_+/(4\ell_P^2)$ rests on the benchmark core-cell ansatz $r_0 = 2\ell_P$.
+For universal one-loop logarithmic corrections $\Delta S_{\mathrm{BH}} = c_{\log}\ln(A_+/\ell_P^2)$ on Euclidean Schwarzschild ($\chi = 2$)~\cite{Sen2012}, the heavy complex poles of the ultraviolet 4D cell-saturation filter $F_{\mathrm{LW}}^{(2)}$ decouple exponentially ($\mathcal{O}(\ee^{-M_{\mathrm{UV}}r_+}) \equiv 0$). In \textbf{UWVD v5.0.0 / UPD v4.0.0}, retiring the massless infrared khronon and $\cosh$-dust scalars of historical v2.x leaves the emergent spin-$2$ graviton sector as the sole massless gravitational field, while the massive $m_V = 8.0\,\mathrm{GeV}$ dark topological vortices decouple exponentially ($m_V r_+ \sim 10^{20} \Rightarrow \ee^{-m_V r_+} \equiv 0$). Consequently, UWVD~v5.0.0 reproduces the \textbf{exact pure-GR Ashoke Sen one-loop logarithmic coefficient}: $c_{\log} = +106/45$ (mixed ensemble) and $+77/90$ ($J=0$ singlet), eliminating the earlier v2.x $+2$-scalar mismatch ($\AdEightyNineSenMixTwo$ / $\AdEightyNineSenSingTwo$, retained solely for historical v2.x comparison). The overall black-hole entropy audit remains transparently \emph{conditional} solely because the leading Bekenstein--Hawking area coefficient $A_+/(4\ell_P^2)$ continues to rely on the $N_G = 48$ ($r_0 = 2\ell_P$) cell-area calibration.
 \end{remark}
 
 \subsection{Greybody Hawking Flux, Unitary Two-Boundary Page Curve, and Micro-BH Quenching}
@@ -1074,6 +1080,7 @@ At the final Planckian stage of evaporation, adaptive \texttt{RK45} integration 
 
 In modern semiclassical gravity, the Page turnover~\eqref{ch09:eq_page_time} is realized via quantum extremal surfaces and entanglement islands extremizing $S_{\mathrm{gen}}(\mathcal{I}) = \frac{A(\partial\mathcal{I})}{4 G_{\mathrm{ind}}\hbar} + S_{\mathrm{bulk}}(\mathcal{R} \cup \mathcal{I})$~\cite{Almheiri2019,Penington2020}, while discrete area quantization imprints discrete spectral lines on Hawking radiation~\cite{Bekenstein1995}. Within UWVD~v2.1, removing the central spacelike singularity via the smooth $S^4$ standing-wave core eliminates the causal boundary on which quantum phase information would otherwise be destroyed: outgoing Hawking modes at $\mathscr{I}^+$ and interior partner modes trapped inside the regular Closure~III-SE core form coherent \emph{two-boundary standing-wave correlations} across the intact Voronoi--Delaunay complex (directly paralleling the two-boundary standing-wave entanglement architecture analyzed for laboratory Bell and QGEM tests in Chapter~11). We state candidly, however, that computing both the exact microscopic discrete-DEC replica-wormhole / standing-wave island functional and the one-loop logarithmic area-entropy coefficient $\Delta S_{\mathrm{BH}} \propto \ln(A/\ell_P^2)$ (Sen's quantum-entropy heat-kernel benchmark) under the 4D cell-saturation filter $F_{\mathrm{LW}}^{(2)}$ from first principles remains an open non-perturbative frontier.
 
+% ==============================================================================
 \section{Chapter Synthesis and Lean~4.36.0 Algebraic Verification Ledger}
 \label{ch09:sec_synthesis}
 

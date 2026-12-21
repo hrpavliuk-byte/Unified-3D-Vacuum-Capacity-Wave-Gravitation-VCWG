@@ -30,11 +30,18 @@ import pymupdf
 
 ROOT = Path(__file__).resolve().parent
 LATEX_DIR = ROOT / "latex"
-RETIRED_DOIS = ("2422" + "6129", "2510" + "7529")
+RETIRED_DOIS = (("2422" + "6129"), "25107529")
 CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
-WINPATH_RE = re.compile(r"[A-Za-z]:\\Us" + r"ers\\|C:/Us" + r"ers/")
+WINPATH_RE = re.compile(r"[A-Za-z]:\\Users\\|C:/Users/")
 HYPE_RE = re.compile(r"\b(miracle|miraculous|triumph|triumphs|monumental)\b", re.I)
-INTERNAL_TAG_RE = re.compile(r"WIP|Local Master", re.I)
+INTERNAL_TAG_RE = re.compile(
+    r"(?:\bAD-\d{2,3}\b|\bD-(?:023|4[0-9]{2})\b|\bRev\s+\d{2,3}\b|\bWIP\b|"
+    r"\[(?:ANSATZ|HYPOTHESIS|POSTULATE|DERIVED|OPEN|BENCHMARK|MODEL|\u0410\u041d\u0417\u0410\u0426|\u0413\u0418\u041f\u041e\u0422\u0415\u0417\u0410|\u041f\u041e\u0421\u0422\u0423\u041b\u0410\u0422|\u0412\u042b\u0412\u0415\u0414\u0415\u041d\u041e|\u041e\u0422\u041a\u0420\u042b\u0422\u041e)\]|"
+    r"AUTHOR_DECISIONS|TO_CLAUDE|TO_ANTIGRAVITY|Collab_Claude|"
+    r"Canon Ruling|Author Ruling|Local Master|STRICTLY LOCAL ONLY|"
+    r"\.gemini|branch4_open_problems|papers_28)",
+    re.I,
+)
 
 
 def audit_tex_log(log_path: Path) -> dict:
@@ -201,7 +208,7 @@ def main() -> int:
     master_calc = json.loads((ROOT / "data" / "results_uwvd_v2_master.json").read_text(encoding="utf-8"))
 
     summary = {
-        "edition": "UWVD v2.1 (Comprehensive Standalone Edition)",
+        "edition": "UWVD v5.0.0 (Synchronized with UPD v4.0.0)",
         "master_calc_standalone_ALL_PASSED": bool(master_calc["ALL_PASSED"] and master_calc.get("standalone_zero_external_paths")),
         "lean4_uwvd_18id_4checks_ALL_PASSED": lean_uwvd["ALL_PASSED"],
         "lean4_uwvd_algebraic_identities": lean_uwvd["uwvd_universal_algebraic_identities"],

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Standalone Lean 4.36.0 verifier for UWVD v2.1:
+Standalone Lean 4.36.0 verifier for UWVD v5.0.0 (synchronized with UPD v4.0.0 / AD-090):
   1. formal_lean4/UWVD_Wave_Vortex_Formal_Proofs.lean  (18 universal ordered-field algebraic identities)
-  2. formal_lean4/UWVD_Ledger_Checks.lean              (4 zero-axiom arithmetic ledger consistency checks)
+  2. formal_lean4/UWVD_Ledger_Checks.lean              (5 zero-axiom arithmetic ledger consistency checks)
 Writes LF-only formal_lean4/uwvd_v2_lean4_report.json.
 """
 from __future__ import annotations
@@ -85,7 +85,8 @@ def main() -> int:
         "warning_count": r_id["warning_count"] + r_lg["warning_count"],
         "error_count": r_id["error_count"] + r_lg["error_count"],
         "bad_axioms": r_id["bad_axioms"] + r_lg["bad_axioms"],
-        "ALL_PASSED": bool(r_id["PASS"] and r_lg["PASS"] and r_id["audited_declarations"] == 18 and r_lg["audited_declarations"] == 4),
+        "edition": "UWVD v5.0.0 (synchronized with UPD v4.0.0 / AD-090)",
+        "ALL_PASSED": bool(r_id["PASS"] and r_lg["PASS"] and r_id["audited_declarations"] == 18 and r_lg["audited_declarations"] == 5),
     }
     (FDIR / "uwvd_v2_lean4_report.json").write_bytes((json.dumps(rep, indent=2) + "\n").encode("utf-8"))
     print(json.dumps(rep, indent=2))

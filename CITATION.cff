@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you cite this monograph or its standalone wave-vortex verification suite, please cite the permanent Zenodo Concept DOI below."
-title: "Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v2.1)"
-version: "4.1.0"
-date-released: "2026-12-20"
+message: "If you cite this monograph or its wave-vortex verification suite, please cite the permanent Zenodo Concept DOI below."
+title: "Unified Wave-Vortex Dynamics on Voronoi-Delaunay Complexes (UWVD v5.0.0)"
+version: "5.0.0"
+date-released: "2026-12-21"
 doi: "10.5281/zenodo.24966404"
 authors:
   - family-names: "Pavliuk"
@@ -12,28 +12,13 @@ authors:
 license: "CC-BY-4.0"
 repository-code: "https://github.com/hrpavliuk-byte/Unified-3D-Vacuum-Capacity-Wave-Gravitation-VCWG"
 url: "https://doi.org/10.5281/zenodo.24966404"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24966404"
-    description: "Permanent Zenodo Concept DOI (always resolves to latest version)"
-  - type: doi
-    value: "10.5281/zenodo.24747001"
-    description: "Related Consolidated UPD Living Monograph (Permanent Concept DOI)"
-  - type: doi
-    value: "10.5281/zenodo.24799502"
-    description: "Related Single-Action Emergent Gravity (Permanent Concept DOI)"
-  - type: doi
-    value: "10.5281/zenodo.24348874"
-    description: "Related Universal Emergent Gravitation (Permanent Concept DOI)"
-  - type: doi
-    value: "10.5281/zenodo.24339964"
-    description: "Related Experimentum Crucis 1 (Permanent Concept DOI)"
 keywords:
   - "Unified Wave-Vortex Dynamics"
   - "Discrete Exterior Calculus"
   - "Voronoi-Delaunay complexes"
-  - "4D D4 lattice isotropy"
+  - "4D Poisson-Voronoi statistical isotropy"
   - "Faddeev-Niemi Hopfions"
-  - "4D cell-occupancy saturation filter emergent gravity"
-  - "Two-field analytic rational tidal screen"
+  - "4D cell-saturation filter"
+  - "Unitary Experimentum Crucis 1"
+  - "Asymmetric self-interacting dark matter"
   - "Lean 4 formal verification"
